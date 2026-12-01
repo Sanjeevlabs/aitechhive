@@ -1,5 +1,19 @@
 [
   {
+    "id": "2026-11-30-us-court-ai-lawyer-regulation",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-11-30T23:59:00Z",
+    "headline": "US judge rejects lawyer's courtroom use of AI to answer legal questions",
+    "plain_english": "A US federal judge refused to permit a lawyer to rely on AI-generated answers during oral arguments in court, citing accuracy and authentication concerns. The ruling sets precedent for judicial skepticism of AI-assisted legal work without human verification.",
+    "why_it_matters": "Establishes judicial guardrails on AI use in regulated legal/compliance work; signals courts will require auditability and human accountability; pressures BFSI compliance teams to validate AI-generated legal analysis before filing or attestation.",
+    "source": {
+      "name": "Reuters · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMXF1ZWtzSm4ydkdXcmk3WG1jVkVJZmgzTl9nWDdLQ1A0T2pQenVkdlEwS19NZklVNVE0U1NpYWlZazJYejE5MDhDQTJXaWFZa0tXUFBpa0stbjNQb1pFMnJsRWx1d09kU25OTVJSaE5aQ0FnSWtNeDhUYThZRDJONDFYQV9xeEE1S04wTm84LTlkLTVuSU42SUVqdktmVVEydnh4OWVXWmpHQQ"
+    }
+  },
+  {
     "id": "2026-11-30-boe-ai-financing-stability",
     "category": "regulation",
     "jurisdiction": "UK",
@@ -144,17 +158,41 @@
     }
   },
   {
-    "id": "2026-11-28-fed-job-growth-inflation-focus",
-    "category": "regulation",
+    "id": "2026-12-01-aws-financial-services-ai-deployment",
+    "category": "deployment",
     "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-28T21:00:00.000Z",
-    "headline": "Steady US job growth expected to keep Federal Reserve focused on inflation risk",
-    "plain_english": "US labor market resilience continues to signal persistent inflation, keeping the Fed's policy stance restrictive despite recent rate cuts. Affects BFSI funding availability and AI spend prioritization.",
-    "why_it_matters": "Sustained high rates defer non-essential capex; BFSI risk and compliance teams may delay GenAI rollouts until funding environment improves.",
+    "severity": "med",
+    "published_at": "2026-12-01T00:01:00Z",
+    "headline": "AWS launches pre-built AI workplace for financial services workflows",
+    "plain_english": "Amazon Web Services released a financial services industry catalogue for Quick AI, bundling pre-built plugins, agents, and connectors to domain-specific data. Enables rapid deployment of AI assistants for banking, trading, compliance, and risk workflows without custom integration.",
+    "why_it_matters": "Lowers barrier to AI adoption for mid-market and regional banks; accelerates shift from custom AI builds to vendor-managed platforms; creates new competitive pressure on incumbent BFSI software providers (e.g., Temenos, Fiserv).",
+    "jargon": [
+      {
+        "term": "Agent",
+        "def": "An AI system that can perceive its environment, reason over data, and take actions (like querying databases or triggering workflows) with minimal human intervention."
+      },
+      {
+        "term": "Connector",
+        "def": "A pre-built integration module that links an AI system to external data sources or services (e.g., market data feeds, customer systems) without custom coding."
+      }
+    ],
     "source": {
-      "name": "Bloomberg · 2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+      "name": "Finextra · 2026-12-01",
+      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+  },
+  {
+    "id": "2026-11-30-ahnlab-security-ai-deployment",
+    "category": "deployment",
+    "jurisdiction": "APAC",
+    "severity": "med",
+    "published_at": "2026-11-30T23:59:35Z",
+    "headline": "AhnLab AI security platform reduces threat analysis time by 90 percent",
+    "plain_english": "AhnLab launched an AI-powered security analysis platform that cuts malware and threat analysis from 160 minutes to 16 minutes per incident. Deployed for financial institution defense; demonstrates concrete productivity gain in infosec operations.",
+    "why_it_matters": "Real-world proof that AI significantly compresses BFSI SOC dwell time and improves incident response; supports ROI case for security AI budgets; raises baseline expectations for threat detection speed across the industry.",
+    "source": {
+      "name": "머니투데이 · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBGR0lFNFlkMnFLRVg3OE1UeW42Ui16endEUWszSG5YUkVDemZXYmNzak9qV0Z5LU91QmJuUFNETFdWR1BWMm1FSmZ4N3NSejNBQ21oUkRFRmp5OUN0WWx3V2QzbnFoRkVGS1pF"
     }
   },
   {
@@ -291,40 +329,6 @@
     "source": {
       "name": "Kalkine · 2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVVlhS0ktbnk0blZGM3NpVFdfWVc4N2hiczNBN1pJNFJuX2R5ZUlyTTZZOEVnRm9xOUF4WldpWms4aXE4Z0JvRHVIY2JhbjRNbjVfUEZub2FZMmtOQm13YkRpRUd0MktVX3dPdHRVTWRaUDVmenZfcDFwOWVqZmJRY3dRdjdwSi1uU3BHVEw1aG9wd2N6OXdndV95T200Xzh5d3YycnpmZElRdjhNcC1vN0hETDItVVFtNXdrdDljMDJqVXZyWW9aN3otMDlkd2UwR1RhQ1h5Y2llNVd5ZjNzTTk1ZVYzYXk1OG5V"
-    }
-  },
-  {
-    "id": "2026-11-27-shuttle-fca-ai-agents",
-    "category": "deployment",
-    "jurisdiction": "UK",
-    "severity": "med",
-    "published_at": "2026-11-27T00:01:00Z",
-    "headline": "Shuttle secures FCA authorisation to deploy AI agents for cross-border startup fundraising",
-    "plain_english": "Irish fintech Shuttle has won UK regulatory approval to operate AI agents that help startups raise capital across borders. This marks the first FCA green light for autonomous AI agents in capital-markets workflow, setting a precedent for how UK regulators view agent autonomy in regulated functions.",
-    "why_it_matters": "FCA authorisation signals regulatory comfort with AI agents handling advisory/execution roles in investment processes. Expect more fintechs to file similar applications; also raises bar for incumbent investment platforms to integrate autonomous tools.",
-    "jargon": [
-      {
-        "term": "AI agents",
-        "def": "Autonomous software that can perceive context, make decisions, and take actions (like routing deal flow) without real-time human intervention."
-      }
-    ],
-    "source": {
-      "name": "Finextra · 2026-11-27",
-      "url": "https://www.finextra.com/newsarticle/48824/shuttle-secures-fca-authorisation-to-help-startups-raise-capital-across-borders"
-    }
-  },
-  {
-    "id": "2026-11-27-datapro-ai-fraud-detection",
-    "category": "deployment",
-    "jurisdiction": "APAC",
-    "severity": "low",
-    "published_at": "2026-11-27T01:21:51Z",
-    "headline": "DataPro deploys AI technology to strengthen financial checks and curb fraud in Nigeria",
-    "plain_english": "DataPro has launched an AI-powered system to enhance financial due diligence and fraud detection in Nigerian financial services. The deployment tightens compliance workflows at a time when emerging-market fintechs are under pressure to implement stronger Know-Your-Customer controls.",
-    "why_it_matters": "Signals uptick in AI-driven KYC/AML adoption outside developed markets. As regulators in emerging economies tighten BFSI oversight (see RBI, CBN actions), platforms that embed AI-native compliance tools gain cost and speed advantage over manual-heavy incumbents.",
-    "source": {
-      "name": "The Sun Nigeria · 2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNVlXbmtZamEwUU5ObjZJcVIyZHV3ZXVON3ZkM3JwNS1mbFdOaXFOaDdMWmxNdmRnSXJoNkE2M0ZMOHkyWW1sZnVsNUY5aGt0TnZ2TkJ1UmVXNlFjLVpzV3RpeDVuZHgwSXVDTEM5aFRUWjFZVTFzYXlmQ0IwejJMbG4zS19jb3UtYlIzWjhvMDZwUFp1"
     }
   },
   {
@@ -1062,6 +1066,34 @@
     }
   },
   {
+    "id": "2026-12-01-anthropic-ipo-frontier",
+    "category": "frontier",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-01T00:11:00Z",
+    "headline": "Anthropic begins public trading in record IPO despite AI sector volatility",
+    "plain_english": "Anthropic, the frontier AI lab behind Claude, has gone public in what sources describe as a record-sized IPO. The debut occurs amid ongoing concerns about AI valuation sustainability and regulatory uncertainty in the sector.",
+    "why_it_matters": "Major AI lab going public signals venture capital confidence in AI commercialization; sets precedent for how frontier models are valued and regulated as public entities; will shape investor appetite for other AI-centric BFSI solutions.",
+    "source": {
+      "name": "KWCH · 2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzlxVkVGNUUxQ3lCcDM5UGNpSDhDSWd3VDZGYjQtZUp4NjJ3RTMtTkJfOVUyYVBnTzluSFdNMVpBNzMwaWFFcHIzalVkeTFxQUh5aXJlOWVRbzJfdzY4Q3JFamRIWGJ6WUQtcS04WmlsRWozdjU4bXBfcVhjRHltQjExSDZzempsYlNZT1RDWWI2TklCcDFNOWMwNDVLS3paMmNZdUF1SGxyYy1rLTVZTg"
+    }
+  },
+  {
+    "id": "2026-12-01-openai-crypto-research-frontier",
+    "category": "frontier",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-11-30T23:02:00Z",
+    "headline": "OpenAI restricts researcher work on cryptography-breaking mathematics",
+    "plain_english": "OpenAI has instructed its research team to avoid publishing or pursuing work on mathematical techniques that could break cryptographic systems. The move reflects concern over dual-use AI risks and national security implications of frontier model capabilities.",
+    "why_it_matters": "Signals internal risk governance at frontier labs; foreshadows regulatory pressure on AI research safety; affects BFSI infosec strategies as encryption-breaking AI becomes a material threat model requiring mitigation.",
+    "source": {
+      "name": "The Information · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B"
+    }
+  },
+  {
     "id": "2026-11-30-enact-intelligence-physical-ai",
     "category": "frontier",
     "jurisdiction": "Global",
@@ -1185,35 +1217,6 @@
       "name": "Speaks Media · 2026-11-28",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUEQyMTdLb0Z3S1AwcnBjSF8ySTZGQUc5cTcyTW4tYzJJcVRtdTJpWS1PVVpFd1YxQWtWSzQxcWRpNE9uQnN3Vm0wMnc0MHk0cEZ1ODNPUzd6dlAyMGEzMGs3dGNDRjdyanVvN2lGSTVocUFOLUQ1dGlNSnp3WE9VckxfdUV0SW14U2I0RnF1SQ"
     }
-  },
-  {
-    "id": "2026-11-28-ai-breakthroughs-openai-deepmind",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-28T14:00:00Z",
-    "headline": "Frontier AI labs race to release reasoning and multimodal models as competition intensifies",
-    "plain_english": "OpenAI, DeepMind, Anthropic, and others are aggressively releasing new model variants (reasoning models, multimodal systems capable of vision + text). Each lab is competing for enterprise adoption; BFSI is a key early-adopter segment for high-value use cases like document analysis and trade research.",
-    "why_it_matters": "BFSI procurement teams will face explosion of model choices in 2026. Comparative eval frameworks and benchmarking become critical. Expect vendor consolidation around 2-3 dominant platforms; long-tail models fade. Early adopters gain cost/capability edge.",
-    "source": {
-      "name": "OpenAI, DeepMind announcements · 2026-11-28",
-      "url": "https://www.openai.com"
-    }
-  },
-  {
-    "id": "2026-11-27-lian-ipo-london",
-    "category": "frontier",
-    "jurisdiction": "UK",
-    "severity": "med",
-    "published_at": "2026-11-27T11:49:21.000Z",
-    "headline": "AI data-center developer LIAN plans $500M London IPO",
-    "plain_english": "LIAN, a specialist in building data centers for AI workloads, is pursuing a £500M ($500M equiv.) IPO on the London Stock Exchange. Signals growing institutional appetite for AI infrastructure capital raises.",
-    "why_it_matters": "Demonstrates mainstream capital markets' confidence in AI compute infrastructure as a durable, defensible asset class—not just hype. BFSI asset managers tracking infrastructure-as-a-service parity with cloud.",
-    "source": {
-      "name": "Bloomberg · 2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXBRTGlkT1ByU1RmQXNuWFFvcUlzLW5Yclczdm9pQWM0SXZUZWhrT014Q1E4T2xtSkxlMlVqVXgtSlpJXzFwNTFRQ2ZUekZ0WmQ2cThac3VldzFKT2phcWl3Vk5CMUNBRTU0aVB6NUlYdHNEeDdpSUUtSXBSbVlXc3gwZllMRWJqQ3NfNGdmRUFjWDFRQ0RCR2E5WXRSZEZ3QWNOYUNZM2c1dWhEUjc2b0ZGUQ"
-    },
-    "amount": "$500M"
   },
   {
     "id": "2026-11-30-bitcoin-quantum-fear",
@@ -1590,6 +1593,83 @@
       "name": "CNBC · 2026-11-20",
       "url": "https://www.cnbc.com/2026/11/20/softbank-ai-tech-stocks-slide-anthropic-debut.html"
     }
+  },
+  {
+    "id": "2026-11-28-fed-job-growth-inflation-focus",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "low",
+    "published_at": "2026-11-28T21:00:00.000Z",
+    "headline": "Steady US job growth expected to keep Federal Reserve focused on inflation risk",
+    "plain_english": "US labor market resilience continues to signal persistent inflation, keeping the Fed's policy stance restrictive despite recent rate cuts. Affects BFSI funding availability and AI spend prioritization.",
+    "why_it_matters": "Sustained high rates defer non-essential capex; BFSI risk and compliance teams may delay GenAI rollouts until funding environment improves.",
+    "source": {
+      "name": "Bloomberg · 2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5"
+    }
+  },
+  {
+    "id": "2026-11-27-shuttle-fca-ai-agents",
+    "category": "deployment",
+    "jurisdiction": "UK",
+    "severity": "med",
+    "published_at": "2026-11-27T00:01:00Z",
+    "headline": "Shuttle secures FCA authorisation to deploy AI agents for cross-border startup fundraising",
+    "plain_english": "Irish fintech Shuttle has won UK regulatory approval to operate AI agents that help startups raise capital across borders. This marks the first FCA green light for autonomous AI agents in capital-markets workflow, setting a precedent for how UK regulators view agent autonomy in regulated functions.",
+    "why_it_matters": "FCA authorisation signals regulatory comfort with AI agents handling advisory/execution roles in investment processes. Expect more fintechs to file similar applications; also raises bar for incumbent investment platforms to integrate autonomous tools.",
+    "jargon": [
+      {
+        "term": "AI agents",
+        "def": "Autonomous software that can perceive context, make decisions, and take actions (like routing deal flow) without real-time human intervention."
+      }
+    ],
+    "source": {
+      "name": "Finextra · 2026-11-27",
+      "url": "https://www.finextra.com/newsarticle/48824/shuttle-secures-fca-authorisation-to-help-startups-raise-capital-across-borders"
+    }
+  },
+  {
+    "id": "2026-11-27-datapro-ai-fraud-detection",
+    "category": "deployment",
+    "jurisdiction": "APAC",
+    "severity": "low",
+    "published_at": "2026-11-27T01:21:51Z",
+    "headline": "DataPro deploys AI technology to strengthen financial checks and curb fraud in Nigeria",
+    "plain_english": "DataPro has launched an AI-powered system to enhance financial due diligence and fraud detection in Nigerian financial services. The deployment tightens compliance workflows at a time when emerging-market fintechs are under pressure to implement stronger Know-Your-Customer controls.",
+    "why_it_matters": "Signals uptick in AI-driven KYC/AML adoption outside developed markets. As regulators in emerging economies tighten BFSI oversight (see RBI, CBN actions), platforms that embed AI-native compliance tools gain cost and speed advantage over manual-heavy incumbents.",
+    "source": {
+      "name": "The Sun Nigeria · 2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNVlXbmtZamEwUU5ObjZJcVIyZHV3ZXVON3ZkM3JwNS1mbFdOaXFOaDdMWmxNdmRnSXJoNkE2M0ZMOHkyWW1sZnVsNUY5aGt0TnZ2TkJ1UmVXNlFjLVpzV3RpeDVuZHgwSXVDTEM5aFRUWjFZVTFzYXlmQ0IwejJMbG4zS19jb3UtYlIzWjhvMDZwUFp1"
+    }
+  },
+  {
+    "id": "2026-11-28-ai-breakthroughs-openai-deepmind",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-11-28T14:00:00Z",
+    "headline": "Frontier AI labs race to release reasoning and multimodal models as competition intensifies",
+    "plain_english": "OpenAI, DeepMind, Anthropic, and others are aggressively releasing new model variants (reasoning models, multimodal systems capable of vision + text). Each lab is competing for enterprise adoption; BFSI is a key early-adopter segment for high-value use cases like document analysis and trade research.",
+    "why_it_matters": "BFSI procurement teams will face explosion of model choices in 2026. Comparative eval frameworks and benchmarking become critical. Expect vendor consolidation around 2-3 dominant platforms; long-tail models fade. Early adopters gain cost/capability edge.",
+    "source": {
+      "name": "OpenAI, DeepMind announcements · 2026-11-28",
+      "url": "https://www.openai.com"
+    }
+  },
+  {
+    "id": "2026-11-27-lian-ipo-london",
+    "category": "frontier",
+    "jurisdiction": "UK",
+    "severity": "med",
+    "published_at": "2026-11-27T11:49:21.000Z",
+    "headline": "AI data-center developer LIAN plans $500M London IPO",
+    "plain_english": "LIAN, a specialist in building data centers for AI workloads, is pursuing a £500M ($500M equiv.) IPO on the London Stock Exchange. Signals growing institutional appetite for AI infrastructure capital raises.",
+    "why_it_matters": "Demonstrates mainstream capital markets' confidence in AI compute infrastructure as a durable, defensible asset class—not just hype. BFSI asset managers tracking infrastructure-as-a-service parity with cloud.",
+    "source": {
+      "name": "Bloomberg · 2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLXBRTGlkT1ByU1RmQXNuWFFvcUlzLW5Yclczdm9pQWM0SXZUZWhrT014Q1E4T2xtSkxlMlVqVXgtSlpJXzFwNTFRQ2ZUekZ0WmQ2cThac3VldzFKT2phcWl3Vk5CMUNBRTU0aVB6NUlYdHNEeDdpSUUtSXBSbVlXc3gwZllMRWJqQ3NfNGdmRUFjWDFRQ0RCR2E5WXRSZEZ3QWNOYUNZM2c1dWhEUjc2b0ZGUQ"
+    },
+    "amount": "$500M"
   },
   {
     "id": "2026-11-28-boe-ai-financing-stability",
@@ -3779,26 +3859,6 @@
     "source": {
       "name": "CNBC · 2026-11-18",
       "url": "https://www.cnbc.com/2026/11/18/nvidia-cramer-anthropic-ipo-ceo.html"
-    }
-  },
-  {
-    "id": "2026-10-31-apple-ceo-ai-strategy",
-    "category": "learner",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-10-31T21:41:00Z",
-    "headline": "Apple CEO: company does not ship AI for AI's sake",
-    "plain_english": "Apple's CEO reiterated that the firm deploys AI only where it solves concrete user problems, rejecting the industry trend of adding AI features without clear ROI. This reflects a 'fit-for-purpose' deployment philosophy.",
-    "why_it_matters": "Echoes enterprise BFSI sentiment: AI pilots must show measurable lift (risk reduction, cost savings, revenue) or stall. Aligns with mature risk/compliance teams' demands for explainability and business case rigor.",
-    "jargon": [
-      {
-        "term": "AI for AI's sake",
-        "def": "Adding AI capabilities to products or services without clear business or user benefit; driven by hype rather than need"
-      }
-    ],
-    "source": {
-      "name": "TechCrunch · 2026-10-31",
-      "url": "https://techcrunch.com/2026/10/31/apple-ceo-says-the-company-doesnt-want-to-ship-ai-for-ais-sake/"
     }
   },
   {
@@ -7960,22 +8020,6 @@
     }
   },
   {
-    "id": "2026-10-31-openai-fundraising-20b",
-    "category": "vendor",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-10-31T19:56:23Z",
-    "headline": "OpenAI pares fundraising goal to $20 billion in latest capital round",
-    "plain_english": "OpenAI has reduced its fundraising target to up to $20 billion in an ongoing round. The company's valuation cap remains in flux as the deal has not yet closed.",
-    "why_it_matters": "Downward revision signals investor caution on AI capex ROI; affects LLM funding appetite across fintech stack and may tighten enterprise AI deployment budgets in 2027.",
-    "source": {
-      "name": "CNBC · 2026-10-31",
-      "url": "https://www.cnbc.com/2026/10/31/openai-fundraising-20-billion-valuation.html"
-    },
-    "amount": "$20B",
-    "round": "Series (ongoing)"
-  },
-  {
     "id": "2026-11-01-citi-board-appointment-insight",
     "category": "insight",
     "jurisdiction": "US",
@@ -8142,22 +8186,6 @@
     }
   },
   {
-    "id": "2026-10-31-binance-hack-coverage-90pct",
-    "category": "insight",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-10-31T22:27:56Z",
-    "headline": "Binance says 90% of $6.3 billion hack losses now covered; plans withdrawal resumption",
-    "plain_english": "Binance has restored backing for 90% of assets affected by a $6.3 billion hack and plans to resume customer withdrawals Sunday, subject to security checks. Full recovery timeline remains unclear.",
-    "why_it_matters": "Demonstrates custodial risk in retail-facing crypto infrastructure; BFSI firms eyeing crypto custody or exchange partnerships must stress-test similar reserve-fund mechanics.",
-    "stat_value": "90%",
-    "stat_label": "of hack losses covered by Binance",
-    "source": {
-      "name": "CNBC · 2026-10-31",
-      "url": "https://www.cnbc.com/2026/10/31/binance-hack-asset-coverage-withdrawals.html"
-    }
-  },
-  {
     "id": "2026-11-01-china-chip-cxmt-frontier",
     "category": "frontier",
     "jurisdiction": "APAC",
@@ -8278,20 +8306,6 @@
     }
   },
   {
-    "id": "2026-10-31-carlyle-kkr-distressed-loans",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-10-31T19:00:00Z",
-    "headline": "Carlyle, KKR position to acquire distressed loans amid credit market stress",
-    "plain_english": "Carlyle and KKR are preparing to deploy capital into discounted loan portfolios, signaling expectation of credit deterioration. This reflects macro headwinds and opportunity for alternative asset managers.",
-    "why_it_matters": "Signals heightened credit risk in BFSI loan books; compliance/risk teams should stress-test LLM-driven credit models for recession scenarios and prepare for asset quality downgrades in 2027.",
-    "source": {
-      "name": "Bloomberg · 2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUXZsR0NQUWhPNGYyRE5lYkx4MmVsTGxIR1pJcGxVYzJONWVja1VBZGxDcDlJcFVINHZNVDZEVmRsdXc3dkwxSHJib3hXcU1qc2taZEE5M0JqSlpMZFphRWhTMnM2SDBITGQtT1A0ZTdVVlduem4xbGMtRy1NejEzNGJZbktuR0NvV1IxcUZ2ZWJ2VGx2QUV6cTk3cnlXdGp4aFpuMHMwSHhQQklJUW5TYWNHYw"
-    }
-  },
-  {
     "id": "2026-11-01-frontier-ai-global-race",
     "category": "frontier",
     "jurisdiction": "Global",
@@ -8303,26 +8317,6 @@
     "source": {
       "name": "News of Bahrain · 2026-11-01",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM3gwbEI0YXBRWEl1bXNpazI1V3VwS1VVNnJid3hobXNrMHVfZGRud3k1TW01bUk0eWVFRUN1NjlmeE9PMUM5U0hMNnQ2MXRnbDZILWxlRUk2WVMydzBUNFBCOWVESWJVRW1HekJrTGxPSXplOW82WEp6SThOcndfeUJCVmFBVVdMRzJzeHh0QUM1Tll6Tmc"
-    }
-  },
-  {
-    "id": "2026-10-31-quad-supply-chain-export",
-    "category": "regulation",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-10-31T18:41:19Z",
-    "headline": "Quad (US, Japan, India, Australia) ministers align on supply-chain resilience, criticize export restrictions",
-    "plain_english": "Indo-Pacific Quad nations issued joint statement on semiconductor and tech supply-chain security, explicitly opposing 'arbitrary' export controls (indirect critique of US/China chip restrictions). Signals geopolitical pressure on AI infrastructure sourcing.",
-    "why_it_matters": "Foreshadows potential trade bloc fragmentation in AI chip supply; BFSI firms must diversify compute sourcing and hedge against US-China tech decoupling; affects capex for AI model training.",
-    "jargon": [
-      {
-        "term": "Export restrictions",
-        "def": "Government controls limiting sale or transfer of sensitive goods (semiconductors, AI tools) to specified countries or entities"
-      }
-    ],
-    "source": {
-      "name": "Reuters · 2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcjhmcnV5dnZWRFFnSkw0WUF5b3hld3Q2RmhYWjAzYVM4STJWUno1b1ZMMmpzMUZseDltNkgxZWdlbWdJQTVjZ2FoMVptRkZfdUlxcnZZMlpORXRoQTFCM1pBRjhrdU05Q1dQbU54WE5wejBhQnpmdjh4SF85RkVQMnViNTE4eWpyeU9FVF9feGpNTEpvQmpjbXhGSHZwMFlycmdTT1ZTQ0hWQQ"
     }
   },
   {
@@ -8362,46 +8356,6 @@
     "scale": {
       "metric": "employees",
       "value": "300000"
-    }
-  },
-  {
-    "id": "2026-10-31-anthropic-claude-reverse-engineering",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-10-31T20:05:28Z",
-    "headline": "Anthropic blocks Claude from reverse-engineering video games",
-    "plain_english": "Anthropic has implemented safeguards to prevent Claude AI from reverse-engineering video games. The measure reflects broader efforts to constrain model capabilities in specialized domains.",
-    "why_it_matters": "Demonstrates frontier lab willingness to gate model behaviors; signals template for BFSI guardrails (preventing code generation for fraud schemes, unauthorized trading strategies).",
-    "jargon": [
-      {
-        "term": "Reverse-engineering",
-        "def": "Extracting rules and logic from compiled software by analyzing outputs and inputs"
-      }
-    ],
-    "source": {
-      "name": "Mashable · 2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOa0V2cUVWOVl0eFNNN0tEVjluRlliOHR0MkVQbXdWaERXUzhTSFZfend2OTVmZldaT3k0b3pINTlacGEtdmNXV243bnZUbXFqVW1sZ3ZnT2t2REdyaENNOEJuS3ZlV3VwbGhxZEZnYTJKa2NlOHRTd1RubTZuVlA2bElhQ24yS2VvLWV6MlBMU0RnOU9nSGRjaXhQNG9DVmly"
-    }
-  },
-  {
-    "id": "2026-10-31-xai-naacp-pollution-lawsuit",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-10-31T20:12:37Z",
-    "headline": "Judge allows NAACP suit against xAI data center to proceed under Clean Air Act",
-    "plain_english": "A federal judge has rejected xAI's motion to dismiss an NAACP lawsuit alleging Clean Air Act violations from the Colossus data center under construction in Southaven, Mississippi. The case can now move toward discovery.",
-    "why_it_matters": "Sets regulatory precedent for AI infrastructure liability; signals ESG/environmental enforcement risk for BFSI firms hosting LLM workloads or funding AI capex in regulated air-quality zones.",
-    "jargon": [
-      {
-        "term": "Clean Air Act",
-        "def": "US federal law setting air quality standards; violations trigger civil penalties and injunctions against industrial operations"
-      }
-    ],
-    "source": {
-      "name": "CNBC · 2026-10-31",
-      "url": "https://www.cnbc.com/2026/10/31/xai-naacp-clean-air-act-lawsuit-dismissal.html"
     }
   },
   {
@@ -8458,24 +8412,6 @@
     "source": {
       "name": "Fortune · 2026-11-01",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBGWWxDUG9rQmxoVE0wdzFhMjBzMG12dHBXZzJBVjk5SUFmX2J2ZnZFOGNPd2k3ZEdVRVR1MUdIQ1NKN1JaV1N5ZUJ2R3BTUjVDbC1SMkY5MXJ4Z1p6d3V1TFd3"
-    }
-  },
-  {
-    "id": "2026-10-31-blackrock-aladdin-vp-hiring",
-    "category": "deployment",
-    "jurisdiction": "UK",
-    "severity": "low",
-    "published_at": "2026-10-31T20:04:58Z",
-    "headline": "BlackRock hiring VP-level Business Development Manager for Aladdin in London",
-    "plain_english": "BlackRock is recruiting a VP to lead client business development for Aladdin, its enterprise AI/risk platform, based in London. Role signals expansion of Aladdin's European footprint and BFSI demand for AI-native portfolio analytics.",
-    "why_it_matters": "Indicates sustained enterprise appetite for AI-augmented asset management platforms; signals BFSI hiring pivot from generalist IT to AI product/platform talent.",
-    "scale": {
-      "metric": "markets",
-      "value": "Europe (London hub)"
-    },
-    "source": {
-      "name": "Totaljobs (BlackRock job board) · 2026-10-31",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWDdJNVNfWXFiSDJWN2t6ZWZoLVVxRHR6Mk93ZmxPQVJLeDgxN0dyQURybEQzZWRPQm4zSS1fSXcxTGdaNFgzRVppamRQd3AzVXE4a2FiQS1zZUp4U1lwbnUwZXVBLUx1bU1SS2FEd1lRbEtrOUZUZ09ybWNyZnBSWFl5Z2g3Um5jWWh6WkRoQ0FGd3RMN0tGc25zMUdlN0ZCNEVoX3FRY0I0aEtm"
     }
   }
 ]
