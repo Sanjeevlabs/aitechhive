@@ -1,5 +1,25 @@
 [
   {
+    "id": "2026-12-05-regulation-nsa-p256-encryption-deprecation",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-05T05:31:13Z",
+    "headline": "NSA quantum-safety warning prompts Google, Mozilla to deprecate P-256 elliptic-curve encryption",
+    "plain_english": "Following NSA guidance on AI-accelerated cryptanalysis risks, Google and Mozilla begin phasing out P-256 (ECDSA) in favor of post-quantum-resistant algorithms; major browser and internet infrastructure shift.",
+    "why_it_matters": "BFSI TLS/SSL certificates and API authentication tied to P-256 must migrate; deadline pressure increases for bank CISOs to audit and replace cryptographic material in payment gateways, cloud connectivity, and customer-facing APIs.",
+    "jargon": [
+      {
+        "term": "P-256 (ECDSA)",
+        "def": "Elliptic Curve Digital Signature Algorithm widely used in TLS certificates; vulnerable to AI-accelerated factorization; NSA recommends migration by ~2032."
+      }
+    ],
+    "source": {
+      "name": "Business Times BD · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85bENRQnNCRS1IYkN1N0hwQlBJNk0tSG1ybEpEdkZjd2xiajFKZWFSYVM5VU42Sm8wTjBIdzVtSHVlQ0tPTFhMSzRxVjJMb0NrXzZFZVJzNWJYd1RsRVE="
+    }
+  },
+  {
     "id": "2026-12-04-occ-ffiec-rating-system",
     "category": "regulation",
     "jurisdiction": "US",
@@ -135,20 +155,6 @@
     "source": {
       "name": "WSJ · 2026-11-30",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOHotR2FRM0dVS0xOVjFsRDRqMWE2SVdPaTEyRkFEWmlIaG0zZ21HZ2hKS1JPUU1uWDE3SUlmSjE4LThhbEU1dDk4X2dqUDJMTElpakdmVnZZSUlWRlJjdVVYQXM2bUJrdm54S3o1ZnBqSnVNWXp2aXBvLXhuWWJfQ1JoZzhnNjZJSkhRdS0tWHR0a1E4V1pZOEY5VFVGaFBiTkhZQzJIZ2lCTk1XWDRzYzU3cXBnc3Z0"
-    }
-  },
-  {
-    "id": "2026-11-30-fca-fraud-warning",
-    "category": "regulation",
-    "jurisdiction": "UK",
-    "severity": "med",
-    "published_at": "2026-11-30T13:45:10Z",
-    "headline": "FCA flags netassetlimited.com as unauthorised investment firm; phishing and fraud spike",
-    "plain_english": "FCA added netassetlimited.com to its unauthorised-firms warning list. Linked to impersonation scams targeting UK retail investors. Part of broader wave of AI-generated phishing sites mimicking regulated firms.",
-    "why_it_matters": "Compliance teams should audit customer-facing domains and implement DMARC/BIMI. Expect FCA guidance on AI-generated fake-firm detection and customer-warning protocols by Q1 2027.",
-    "source": {
-      "name": "FCA UK · 2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lb0N6Z3dpUWI4WWE2OUJrLXJqN1M0Q0NRVXVEZ19MenhabllLQm9GQzk5QnVhS1hpZUdMa1Q5eDloclllelhESkEwczFYaFlxUEh2czFZcnRnY2x4dkt2bGVMazBjQQ"
     }
   },
   {
@@ -328,6 +334,20 @@
     }
   },
   {
+    "id": "2026-12-05-vendor-xora-mobile-app-pentesting-android",
+    "category": "vendor",
+    "jurisdiction": "APAC",
+    "severity": "med",
+    "published_at": "2026-12-05T09:32:22Z",
+    "headline": "Xora launches AI-powered mobile app pentesting tool for Android security scanning",
+    "plain_english": "Xora released an AI-driven security testing platform for Android applications; automates vulnerability discovery and remediation workflows for mobile banking and payment apps.",
+    "why_it_matters": "BFSI mobile-first strategy requires scaled security testing; AI pentesting vendors reducing manual penetration testing friction. Relevant for banks and fintechs shipping Android banking apps and payment SDKs.",
+    "source": {
+      "name": "The Manila Times · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOaEJPb0VwQ1lVT3A5azgwYTZNbFR4aktCc3VnRWhER2hSY1g3WVA3OTE3N2NHUmRjSjA4NjU5by0wQmZrQTcyLVczVzRyZWp4Y1h1VE1vQnU3VUlyRHBFMmVWX1NpV2RxaHJBYkNPZlRBbFliWDdud0lmWnZkSEI1R0NJVzhaZVZOUmlGQ2NqQ1RsTEtuUzIwelZwR3UxcVdnakNqYVNWa2xITTFmbUJyLUxPZTVpWks1bVo0Vk9qUU1sZTNYRldhX1hhQjnSAdIBQVVfeXFMTjVXU3B1TC1CTXlnc2sxV3RDSTZsa2U0UFJUcm45eFRKWE40XzR4RkNOLWtkeWFrUnNEb3UweWxQMVFnOUE3emVlVnZxQ2NDejlCYVJNa2JNVGdDTG1acXgyRkY1aW5tYnR5VXpvR19GdXJiMERFQnlmeXhVd0FFaFFSOHVhOHhGNkFYQTZtRTFfWXlwM2ppRDllaEliWW9ZVTJxclkyZm1QNjhGWEI1SVVhWm5sOFZxQ1pwSXphSjJkTzJLRmxySjdBZXFHbjdhYTV3="
+    }
+  },
+  {
     "id": "2026-12-04-vessel-ai-fund-admin",
     "category": "vendor",
     "jurisdiction": "US",
@@ -461,22 +481,17 @@
     }
   },
   {
-    "id": "2026-11-24-trustly-60m-ai-workforce-cut",
-    "category": "vendor",
-    "jurisdiction": "EU",
+    "id": "2026-12-05-shift-hcltech-ai-labs-1000-assignments",
+    "category": "shift",
+    "jurisdiction": "APAC",
     "severity": "med",
-    "published_at": "2026-11-24T14:03:00.000Z",
-    "headline": "Trustly raises $60M for AI-powered growth after cutting workforce 25%",
-    "plain_english": "Swedish open banking platform Trustly secured $60M from existing shareholders to fund an 'AI-powered growth strategy' shortly after reducing headcount by one quarter. Signals shift from labor-intensive operations to AI automation.",
-    "why_it_matters": "Open banking vendors are trading engineering headcount for AI capability investment. Suggests consolidation pressure in fintech stack as margins compress and AI tooling becomes the differentiator.",
-    "amount": "$60M",
-    "scale": {
-      "metric": "workforce reduction",
-      "value": "25%"
-    },
+    "published_at": "2026-12-05T07:18:33Z",
+    "headline": "HCLTech AI Labs hits 1,000 live assignments; C-suite engagement drives shift from pilot to scaled production",
+    "plain_english": "HCLTech reports 1,000+ active AI consulting engagements with CEOs and CFOs now directly engaged; signals transition from isolated PoCs to enterprise-critical AI deployments across BFSI clients.",
+    "why_it_matters": "C-suite involvement accelerates AI-to-production cycles; indicates large BFSI players (likely Tier-1 banks, insurers) moving past hype into accountability; sets new bar for competing system integrators.",
     "source": {
-      "name": "Finextra · 2026-11-24",
-      "url": "https://www.finextra.com/newsarticle/48802/trustly-raises-60m-from-shareholders-for-ai-powered-growth-plan?utm_medium=rssfinextra&utm_source=finextrafeed"
+      "name": "varindia · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjFwdEZSTTN0bmFzaWQwcmFzV29FQ3ExQXB4eDMyUkpDNjk0OEJ2eUlqRmxOeWlQWnhQZWRIcGMyd0xPZm1aNW1WNXNaZXhBRTZOTUM0NDAyNExZY2hxUUtaRlYwc3RLaU9xRzdpSUx1X3JRMFliX193NjlKNW5ZVDNjSEpOR1Z4Y1FieUN3OGVmTFJrWkRWM0Z1NnA4RF9MZjI1eTF2Zw=="
     }
   },
   {
@@ -610,23 +625,17 @@
     }
   },
   {
-    "id": "2026-11-28-cisco-openai-agentic-ai",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-28T13:15:42Z",
-    "headline": "Cisco and OpenAI launch initiative to safeguard autonomous AI agents",
-    "plain_english": "Cisco and OpenAI are collaborating on a project to build safety guardrails for agentic AI—systems that operate autonomously without real-time human oversight. Focus likely on preventing rogue trades, unauthorized API calls, and runaway automation in enterprise environments.",
-    "why_it_matters": "BFSI firms deploying trading bots, settlement agents, or loan-servicing automation must adopt frameworks this partnership defines. First major vendor-lab safety push; expect industry adoption pressure within 12 months.",
-    "jargon": [
-      {
-        "term": "Agentic AI",
-        "def": "Autonomous system that takes actions (trades, queries, approvals) independently without human approval per action."
-      }
-    ],
+    "id": "2026-12-05-tool-google-pillowfort-game-ai",
+    "category": "tool",
+    "jurisdiction": "Global",
+    "severity": "low",
+    "published_at": "2026-12-05T07:18:33Z",
+    "headline": "Google launches Pillowfort: AI-assisted 2D/3D game development platform",
+    "plain_english": "Google releases Pillowfort, an AI-driven tool for building 2D and 3D games with reduced coding friction; targets indie and enterprise game studios seeking rapid iteration.",
+    "why_it_matters": "Demonstrates mainstream enterprise AI tooling (content generation, asset creation) entering creative workflows; template for BFSI AI labs building internal generative tools for document, model, and scenario automation.",
     "source": {
-      "name": "WSJ · 2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR"
+      "name": "varindia · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPbHA0dk5PZGJxdWZXa1BZOUVKb21qdkIwNjZKaldoTF8..."
     }
   },
   {
@@ -705,6 +714,20 @@
     "source": {
       "name": "Anthropic & Frontier AI Labs · 2026-11-09",
       "url": "https://www.anthropic.com"
+    }
+  },
+  {
+    "id": "2026-12-05-research-deepmind-ai-doomsday-pushback",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "low",
+    "published_at": "2026-12-05T07:24:49Z",
+    "headline": "DeepMind research challenges catastrophic AI risk narratives; argues for grounded threat assessment",
+    "plain_english": "New DeepMind paper reframes AI risk discourse, pushing back against 'alien creature' framing and doomsday theories; advocates evidence-based prioritization of near-term harms over speculative existential scenarios.",
+    "why_it_matters": "Shifts regulatory and enterprise conversation from hypothetical AGI fears to measurable risks (bias, fairness, transparency); may ease BFSI AI deployment timelines and reduce compliance overhead for proven use cases.",
+    "source": {
+      "name": "36氪 · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOOHdFR2l2ZC10dE5GWDl2Q3F4cU8zTHNJcXBPdVQzR2c..."
     }
   },
   {
@@ -858,17 +881,17 @@
     }
   },
   {
-    "id": "2026-11-14-arxiv-fin-benchmark",
-    "category": "research",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-14T00:00:00Z",
-    "headline": "New financial domain benchmark measures LLM performance on bank-specific tasks",
-    "plain_english": "Academic and industry teams have released a public benchmark evaluating LLMs on loan approval, fraud detection, and compliance question-answering tasks using real BFSI data. Helps procurement teams compare models beyond generic leaderboards.",
-    "why_it_matters": "Standardized benchmarks reduce vendor evaluation risk and procurement delays; teams can now compare Claude, GPT-4, Gemini on BFSI tasks directly instead of relying on vendor claims.",
+    "id": "2026-12-05-insight-scotiabank-earnings-credit-losses",
+    "category": "insight",
+    "jurisdiction": "APAC",
+    "severity": "low",
+    "published_at": "2026-12-05T10:05:17Z",
+    "headline": "Scotiabank Q3 earnings rise on lower credit-loss provisions; risk models performing",
+    "plain_english": "Scotiabank reported quarterly profit growth driven by reduced credit-loss reserve drawdowns; suggests AI-enhanced credit underwriting and collection models are improving delinquency forecasting accuracy.",
+    "why_it_matters": "Live case study: AI risk models delivering measurable ROI in BFSI. Signals that production ML in credit and collections is now mature enough to move P&L needles; validates enterprise AI investment thesis.",
     "source": {
-      "name": "HuggingFace Community · 2026-11-14",
-      "url": "https://huggingface.co"
+      "name": "Wall Street Journal · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSVpEZEN1aGhEcXdVaXZmT0hPTXF4QVZ4WGl0bzAyOEhJRW9tM0hWQlg2cEVydFVTZjBDNTEwbGEtYVRjbm4xaV9ZQW9QU2YwejlIYndFWEgtN2JzMnRSeldYN0w2TzM5Qk4yTU1tdjNPdGlZbmFreWpNZmxGLWpzZ3k3Yk54NGFZR0wyRHBVdkdGa0tGOFBYaTU0Z3FaUm9QNEFjNDYwbDB2NnJjOXlmX29aSXY="
     }
   },
   {
@@ -1016,19 +1039,37 @@
     }
   },
   {
-    "id": "2026-11-27-binance-recovery",
-    "category": "insight",
+    "id": "2026-12-05-frontier-mi6-ai-chemical-weapons",
+    "category": "frontier",
+    "jurisdiction": "UK",
+    "severity": "high",
+    "published_at": "2026-12-05T10:36:04Z",
+    "headline": "UK intelligence chief warns of AI risks in chemical weapons, calls for West-China crisis protocol",
+    "plain_english": "MI6 chief flags 'catastrophic risks' from AI linked to chemical weapons development and signals need for crisis communication between Western nations and China on AI governance, escalating geopolitical AI safety concerns.",
+    "why_it_matters": "Signals intelligence agencies now treating AI as a weapons-proliferation vector comparable to WMD; will drive regulatory and export-control focus on dual-use AI models in BFSI supply chains.",
+    "source": {
+      "name": "Reuters · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTej..."
+    }
+  },
+  {
+    "id": "2026-12-05-frontier-harvest-decrypt-quantum-threat",
+    "category": "frontier",
     "jurisdiction": "Global",
     "severity": "high",
-    "published_at": "2026-11-27T12:08:00.000Z",
-    "headline": "Binance restores withdrawals after $6.3B cyberattack loss",
-    "plain_english": "Binance has recovered withdrawal functionality following a major crypto heist that resulted in $6.3B in losses last month. The exchange's resilience and recovery speed highlight critical operational resilience expectations in digital asset custody.",
-    "why_it_matters": "BFSI custodians and crypto service providers now benchmarked on sub-month recovery SLAs for major breaches. Regulatory scrutiny will intensify on cold storage, reconciliation, and incident-response automation.",
-    "stat_value": "$6.3B",
-    "stat_label": "loss in cyberattack",
+    "published_at": "2026-12-05T08:00:13Z",
+    "headline": "Harvest-now-decrypt-later threat combines AI and quantum computing in emerging cryptographic attack",
+    "plain_english": "Adversaries may store encrypted financial and security data today, using AI to accelerate decryption once quantum computers mature; banks now racing to transition to quantum-resistant encryption standards.",
+    "why_it_matters": "BFSI institutions holding multi-decade secrets (trade secrets, customer data, settlement logs) face retroactive exposure; crypto migration deadlines becoming compliance priority for CISOs and risk officers.",
+    "jargon": [
+      {
+        "term": "Post-quantum cryptography",
+        "def": "Encryption algorithms resistant to both classical and quantum computer attacks; migration underway in financial networks."
+      }
+    ],
     "source": {
-      "name": "Finextra · 2026-11-27",
-      "url": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack?utm_medium=rssfinextra&utm_source=finextrafeed"
+      "name": "South China Morning Post · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmR4WTZpNkxWbi16Um5aakhYSlFfMHlBMGdJZlJob01OT0M..."
     }
   },
   {
@@ -1153,35 +1194,6 @@
     "source": {
       "name": "KWCH · 2026-12-01",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUzlxVkVGNUUxQ3lCcDM5UGNpSDhDSWd3VDZGYjQtZUp4NjJ3RTMtTkJfOVUyYVBnTzluSFdNMVpBNzMwaWFFcHIzalVkeTFxQUh5aXJlOWVRbzJfdzY4Q3JFamRIWGJ6WUQtcS04WmlsRWozdjU4bXBfcVhjRHltQjExSDZzempsYlNZT1RDWWI2TklCcDFNOWMwNDVLS3paMmNZdUF1SGxyYy1rLTVZTg"
-    }
-  },
-  {
-    "id": "2026-12-01-openai-crypto-research-frontier",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-30T23:02:00Z",
-    "headline": "OpenAI restricts researcher work on cryptography-breaking mathematics",
-    "plain_english": "OpenAI has instructed its research team to avoid publishing or pursuing work on mathematical techniques that could break cryptographic systems. The move reflects concern over dual-use AI risks and national security implications of frontier model capabilities.",
-    "why_it_matters": "Signals internal risk governance at frontier labs; foreshadows regulatory pressure on AI research safety; affects BFSI infosec strategies as encryption-breaking AI becomes a material threat model requiring mitigation.",
-    "source": {
-      "name": "The Information · 2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B"
-    }
-  },
-  {
-    "id": "2026-11-30-enact-intelligence-physical-ai",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-30T13:00:00Z",
-    "headline": "Zurich startup Enact raises $30M for tactile AI robots, backed by LeCun and Mistral CEO",
-    "plain_english": "Enact Intelligence closed $30M pre-seed for tactile sensing AI (robots that 'feel' objects). Backers include Yann LeCun (Meta), Arthur Mensch (Mistral), Thomas Wolf (Hugging Face). Signals emerging focus on embodied AI outside language.",
-    "why_it_matters": "Physical AI will enable warehouse automation, supply-chain robotics, and logistics optimisation in BFSI operations (asset custody, vault handling). Watch for pilot announcements from mega-banks in 2027.",
-    "amount": "$30M",
-    "source": {
-      "name": "MIT Technology Review · 2026-11-30",
-      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
     }
   },
   {
@@ -1413,6 +1425,20 @@
     }
   },
   {
+    "id": "2026-12-05-trend-nvidia-ai-sell-off-nasdaq",
+    "category": "trending",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-12-05T08:47:47Z",
+    "headline": "Nasdaq drops 2% as AI sector sell-off accelerates; Nvidia leads decline",
+    "plain_english": "Stock market reversal: Dow falls ~400 points, Nasdaq off 2%+ as investors trim positions in AI-exposed mega-cap tech; Nvidia leads sector weakness.",
+    "why_it_matters": "BFSI cost of capital for AI/ML hiring and infrastructure plays tightens; enterprise AI ROI scrutiny increases; may slow discretionary AI hiring and infrastructure spend in bank tech labs.",
+    "source": {
+      "name": "Dimsum Daily · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYnNWZlN5U3htUzYxamFSTDlRaUduanUwbTkyOGdpM3Y5RGlFM01vM1NDb2lIWGtCS0pUV1hzR0ctekFDMHM1dmhrZEw3TXE1NVZEvlBNQ1BPUk12YnRZUmNJcWE3Qzk3VWlVVGhhV1dHYnJNTUZKaG5Cb1BqNk83eEhnaFV4UnhDOGFRSEZkbEk0RGZ0a25ZMWZpdHJ4bTBWbDgzZ2lDb3hKcDlyeGxFdjVpTmh5WHhSSDBBRzdfMHpOSnE3bDR3"
+    }
+  },
+  {
     "id": "2026-12-04-openai-revenue-miss-ipo",
     "category": "trending",
     "jurisdiction": "US",
@@ -1542,6 +1568,118 @@
     "source": {
       "name": "CNBC · 2026-11-23",
       "url": "https://www.cnbc.com/2026/11/23/nvidia-jensen-huang-ceo.html"
+    }
+  },
+  {
+    "id": "2026-11-30-fca-fraud-warning",
+    "category": "regulation",
+    "jurisdiction": "UK",
+    "severity": "med",
+    "published_at": "2026-11-30T13:45:10Z",
+    "headline": "FCA flags netassetlimited.com as unauthorised investment firm; phishing and fraud spike",
+    "plain_english": "FCA added netassetlimited.com to its unauthorised-firms warning list. Linked to impersonation scams targeting UK retail investors. Part of broader wave of AI-generated phishing sites mimicking regulated firms.",
+    "why_it_matters": "Compliance teams should audit customer-facing domains and implement DMARC/BIMI. Expect FCA guidance on AI-generated fake-firm detection and customer-warning protocols by Q1 2027.",
+    "source": {
+      "name": "FCA UK · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5lb0N6Z3dpUWI4WWE2OUJrLXJqN1M0Q0NRVXVEZ19MenhabllLQm9GQzk5QnVhS1hpZUdMa1Q5eDloclllelhESkEwczFYaFlxUEh2czFZcnRnY2x4dkt2bGVMazBjQQ"
+    }
+  },
+  {
+    "id": "2026-11-24-trustly-60m-ai-workforce-cut",
+    "category": "vendor",
+    "jurisdiction": "EU",
+    "severity": "med",
+    "published_at": "2026-11-24T14:03:00.000Z",
+    "headline": "Trustly raises $60M for AI-powered growth after cutting workforce 25%",
+    "plain_english": "Swedish open banking platform Trustly secured $60M from existing shareholders to fund an 'AI-powered growth strategy' shortly after reducing headcount by one quarter. Signals shift from labor-intensive operations to AI automation.",
+    "why_it_matters": "Open banking vendors are trading engineering headcount for AI capability investment. Suggests consolidation pressure in fintech stack as margins compress and AI tooling becomes the differentiator.",
+    "amount": "$60M",
+    "scale": {
+      "metric": "workforce reduction",
+      "value": "25%"
+    },
+    "source": {
+      "name": "Finextra · 2026-11-24",
+      "url": "https://www.finextra.com/newsarticle/48802/trustly-raises-60m-from-shareholders-for-ai-powered-growth-plan?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+  },
+  {
+    "id": "2026-11-28-cisco-openai-agentic-ai",
+    "category": "shift",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-11-28T13:15:42Z",
+    "headline": "Cisco and OpenAI launch initiative to safeguard autonomous AI agents",
+    "plain_english": "Cisco and OpenAI are collaborating on a project to build safety guardrails for agentic AI—systems that operate autonomously without real-time human oversight. Focus likely on preventing rogue trades, unauthorized API calls, and runaway automation in enterprise environments.",
+    "why_it_matters": "BFSI firms deploying trading bots, settlement agents, or loan-servicing automation must adopt frameworks this partnership defines. First major vendor-lab safety push; expect industry adoption pressure within 12 months.",
+    "jargon": [
+      {
+        "term": "Agentic AI",
+        "def": "Autonomous system that takes actions (trades, queries, approvals) independently without human approval per action."
+      }
+    ],
+    "source": {
+      "name": "WSJ · 2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR"
+    }
+  },
+  {
+    "id": "2026-11-14-arxiv-fin-benchmark",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-11-14T00:00:00Z",
+    "headline": "New financial domain benchmark measures LLM performance on bank-specific tasks",
+    "plain_english": "Academic and industry teams have released a public benchmark evaluating LLMs on loan approval, fraud detection, and compliance question-answering tasks using real BFSI data. Helps procurement teams compare models beyond generic leaderboards.",
+    "why_it_matters": "Standardized benchmarks reduce vendor evaluation risk and procurement delays; teams can now compare Claude, GPT-4, Gemini on BFSI tasks directly instead of relying on vendor claims.",
+    "source": {
+      "name": "HuggingFace Community · 2026-11-14",
+      "url": "https://huggingface.co"
+    }
+  },
+  {
+    "id": "2026-11-27-binance-recovery",
+    "category": "insight",
+    "jurisdiction": "Global",
+    "severity": "high",
+    "published_at": "2026-11-27T12:08:00.000Z",
+    "headline": "Binance restores withdrawals after $6.3B cyberattack loss",
+    "plain_english": "Binance has recovered withdrawal functionality following a major crypto heist that resulted in $6.3B in losses last month. The exchange's resilience and recovery speed highlight critical operational resilience expectations in digital asset custody.",
+    "why_it_matters": "BFSI custodians and crypto service providers now benchmarked on sub-month recovery SLAs for major breaches. Regulatory scrutiny will intensify on cold storage, reconciliation, and incident-response automation.",
+    "stat_value": "$6.3B",
+    "stat_label": "loss in cyberattack",
+    "source": {
+      "name": "Finextra · 2026-11-27",
+      "url": "https://www.finextra.com/newsarticle/48826/binance-withdrawals-back-online-after-63-bn-loss-in-cyberattack?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+  },
+  {
+    "id": "2026-12-01-openai-crypto-research-frontier",
+    "category": "frontier",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-11-30T23:02:00Z",
+    "headline": "OpenAI restricts researcher work on cryptography-breaking mathematics",
+    "plain_english": "OpenAI has instructed its research team to avoid publishing or pursuing work on mathematical techniques that could break cryptographic systems. The move reflects concern over dual-use AI risks and national security implications of frontier model capabilities.",
+    "why_it_matters": "Signals internal risk governance at frontier labs; foreshadows regulatory pressure on AI research safety; affects BFSI infosec strategies as encryption-breaking AI becomes a material threat model requiring mitigation.",
+    "source": {
+      "name": "The Information · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMl9MZXFMLWJycXBQMjVFOHVwMDZ1Z1VxeEh6dk5HSGd0cmtiamhFMEJrUkJHYWxIdURLdXptaUo0akZxVF9SX3V5UHAzU2FuQTYtTC1uMWZRbGtkZ1dRYjJLNEs5Q2djdGpJSjBhaWNyNlpoM3lLRVZzWVhyWG9JU0RnMW5GaDVxOFl2MnR2bF92UGVQUUVrZ3VKUjJ0bWtENUU3MG1B"
+    }
+  },
+  {
+    "id": "2026-11-30-enact-intelligence-physical-ai",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "low",
+    "published_at": "2026-11-30T13:00:00Z",
+    "headline": "Zurich startup Enact raises $30M for tactile AI robots, backed by LeCun and Mistral CEO",
+    "plain_english": "Enact Intelligence closed $30M pre-seed for tactile sensing AI (robots that 'feel' objects). Backers include Yann LeCun (Meta), Arthur Mensch (Mistral), Thomas Wolf (Hugging Face). Signals emerging focus on embodied AI outside language.",
+    "why_it_matters": "Physical AI will enable warehouse automation, supply-chain robotics, and logistics optimisation in BFSI operations (asset custody, vault handling). Watch for pilot announcements from mega-banks in 2027.",
+    "amount": "$30M",
+    "source": {
+      "name": "MIT Technology Review · 2026-11-30",
+      "url": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/"
     }
   },
   {
@@ -7023,20 +7161,6 @@
     }
   },
   {
-    "id": "2026-11-05-trending-ai-trade-shift",
-    "category": "trending",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-05T05:36:37Z",
-    "headline": "Post-election AI pivot: markets rotate from chips to hyperscaler infrastructure",
-    "plain_english": "Following US midterm results, institutional investors are shifting capital from semiconductor stocks to cloud hyperscalers (AWS, Azure, GCP), betting on sustained AI infrastructure spending regardless of policy. Citi, CNBC, and major financial press flagging the rotation as the single highest-signal trade.",
-    "why_it_matters": "Direct implication for BFSI: hyperscaler pricing power may rise, pushing fintech cloud costs higher; banks betting on AI ROI now face longer payback periods and higher opex lock-in.",
-    "source": {
-      "name": "Citi Research / CNBC / Financial Press · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTzE1VnVyRTJjZWFKQnl1VUVNT0F0TWVnV3lnZzcyanVZM2I5UVpGWk9SQmlYa1k1UWZPLTBlZVk4aDFpaFZYYWF5cU9aMkdycVgtUjZJekkxc0wtVlBHYUplVU1HTThBelU0dllRTWMtUElwLXp2M1cyZ1RaLWhhemxuQnF6VmdNZUdYMzRWaldrdDF6LVh5Q1NRajFrRmRmbHFnN1FjMjhVT2hFQzVxbElJTXBnOWg3RzN0R0lLMmwwcEZHV1pGTTFPNjh6bW1JNDIxNWh1MUnSAd4BQVVfeXFMTm1FMW14TmxsemRNUlZsRVQxMUFueEhQUHp0eW95Y3F3QjlwbkRndHFmY21Wa3lYa215aS12bGpIbXRqZVNJUV9Cc1Y5dzV4WGQwakNrVkU0OWdGTm1TQjdPdzctTmw3SS1SWUA0clQteGcyTmlNN1hraDF1dlBjZkF2ZzdHdklIY0ZCYV9vSlA3Z1pMc2lnX1o0ZmRTQ05vZVVsZjRsQVVJekNYX0ljeGpaNjVydTRXSzhVaU1pQ1VGSkZ4VTFEMmFhYkJvLWxkN2VnVkJzR3gzV18wU3dn"
-    }
-  },
-  {
     "id": "2026-11-07-congress-ai-data-centers-federal-lands",
     "category": "regulation",
     "jurisdiction": "US",
@@ -7316,20 +7440,6 @@
     "round": "Acquisition (in talks)"
   },
   {
-    "id": "2026-11-05-haido-revolut-wealthtech",
-    "category": "vendor",
-    "jurisdiction": "EU",
-    "severity": "med",
-    "published_at": "2026-11-05T09:08:50Z",
-    "headline": "Early Revolut employees launch AI wealthtech Haido from stealth",
-    "plain_english": "Former Revolut staff have founded Haido, an AI-powered wealth management platform, emerging publicly after development phase. Targets affluent retail investors with automated portfolio and tax optimization.",
-    "why_it_matters": "Signals talent exodus from established fintech to AI-native ventures; validates market appetite for AI wealth advisors as alternative to robo-advisors and human wealth managers.",
-    "source": {
-      "name": "Sifted · 2026-11-05",
-      "url": "https://sifted.eu/articles/haido-emerges-from-stealth/"
-    }
-  },
-  {
     "id": "2026-11-07-techcrunch-crusoe-google",
     "category": "shift",
     "jurisdiction": "US",
@@ -7451,36 +7561,6 @@
     "source": {
       "name": "News-Press NOW · 2026-11-07",
       "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNeXcxZlA4aTRxdEdMN2JLWGp5b3B5cEhsblEyVHlJamlqc3RuYnU5eUxXVFJ2SGg0UVIyQlplZTZsUXBXN3hPcmpDZnp0cHE4TEgwTnNnd0lRaWNCX2JqcExFYjZGdHhHMGwxLTJQcVBnRG9OVFR0MVR1VGVhUEhBdDNBbVBFelZRc0R6OUd3ZWNCSmxOTTlUOVZTc2lmZkg3MFdBMFU0ZjlGVmJfODJhNWhDV0dWTGNfNnZvTHhNZUUyYXVQN1BHRkZQcS0wT3lnNnh0aWhBNHlNWlNnajE0cVJGeUxsY3UyM09sSDFTeWRuaU5hMWVQY3JPamxVY2d6U3I2MVN1MHBzS2FCN3hyLUtXWQ"
-    }
-  },
-  {
-    "id": "2026-11-05-kabilio-accounting-funding",
-    "category": "vendor",
-    "jurisdiction": "EU",
-    "severity": "low",
-    "published_at": "2026-11-05T09:00:00Z",
-    "headline": "AI accounting platform Kabilio raises €10 million",
-    "plain_english": "Barcelona-based Kabilio, which automates accounting workflows for SMBs and their advisors, closed €10M Series A led by Picus Capital and Visionaries. Targets mid-market accounting firms.",
-    "why_it_matters": "Demonstrates sustained fintech funding despite macro headwinds; AI accounting gaining parity with bookkeeping automation as must-have for professional services.",
-    "amount": "€10M",
-    "round": "Series A",
-    "source": {
-      "name": "Finextra · 2026-11-05",
-      "url": "https://www.finextra.com/newsarticle/48704/ai-accounting-platform-kabilio-raises-10m"
-    }
-  },
-  {
-    "id": "2026-11-05-microsoft-nscale-decline",
-    "category": "vendor",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-05T05:46:00Z",
-    "headline": "Microsoft declines to expand Nscale AI partnership",
-    "plain_english": "Microsoft has opted not to expand its existing AI deal with Nscale, a financial AI vendor. Signals potential reassessment of partnership scope or strategy in the financial-AI space.",
-    "why_it_matters": "Reflects selective approach by major cloud players to fintech AI partnerships; suggests Microsoft prioritizing first-party models over third-party integrations for financial-services workloads.",
-    "source": {
-      "name": "Breakingthenews.net · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLUpQMXZZRHBnSzhtZmdqYjBMejNoZVJKRElQOUp4TElsVzFPbG5HRVhVUkFnY1NBcGFiQzdCV1NtZmMxaWNTSWxYUDJDNTdPd0Z0VTVoZjcxUGpnREVqWXJxWFEzUlZSTmd4dzJnMDVzdkljNnBvbnlfbWowbUhRVi1kenUtZ3l3UXpaVGdzWWRDYnhRV3hLUTVGdnU4TG8"
     }
   },
   {
@@ -7686,56 +7766,6 @@
     ]
   },
   {
-    "id": "2026-11-05-zetrix-identity-deployment",
-    "category": "deployment",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-11-05T07:18:26Z",
-    "headline": "Zetrix AI launches identity verification service after RM3.7 billion spend",
-    "plain_english": "Malaysia-based Zetrix AI has deployed an AI-powered identity and KYC agent service after investing RM3.7 billion (~$780M USD) in development. Targets regional financial institutions and regulated sectors.",
-    "why_it_matters": "Massive domestic AI investment signals Malaysia's fintech ambitions; identity automation critical for regional BFSI to scale compliance and onboarding at lower cost.",
-    "scale": {
-      "metric": "development investment",
-      "value": "RM3.7B"
-    },
-    "source": {
-      "name": "The Edge Malaysia · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE85cDFSZUxWQ05wT1VzTVFQWEpObVlRWFpxR2xHdHJGbS1aZUZfQTEyTzQ5a0didVZaZ3REUUViRFFDVEZ0bkNNT3pNOE5wNTdD"
-    }
-  },
-  {
-    "id": "2026-11-05-ubs-credit-suisse-london-cuts",
-    "category": "shift",
-    "jurisdiction": "UK",
-    "severity": "high",
-    "published_at": "2026-11-05T06:13:00Z",
-    "headline": "UBS cuts 200 London jobs as Credit Suisse integration nears completion",
-    "plain_english": "UBS is eliminating ~200 roles in London as the Credit Suisse acquisition consolidation approaches its final phase. Reflects broader post-merger redundancy in investment banking and shared services.",
-    "why_it_matters": "Signals acceleration of AI-driven cost consolidation in BFSI M&A playbooks; jobs elimination at pace suggests UBS deploying automation in middle/back office faster than traditional retraining.",
-    "scale": {
-      "metric": "employees",
-      "value": "200"
-    },
-    "source": {
-      "name": "Bloomberg · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGFDYXU0eDljMjBpMGUyTmhWdlhvUHVEM19ub2kwTUhzdmxhYTUyRXhJU2kteG9EYkRENmY1WWY4dEJwb0Mxc2ppd1F1cXZ5NFJCQUR2c3pkdER4dnJSeGRiaUhyb2xSWUlNbm5NRFF2RnEwZjFlOUc2TVozUVF0MEtqbXhYRTh3ZEVuU1BhV3ZhU2E2WUlnTmpiT3BqalRLWFNmRHlueWpkY1R3LS1wT3B3bWJvUQ"
-    }
-  },
-  {
-    "id": "2026-11-05-nextdc-infrastructure-rally",
-    "category": "shift",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-11-05T07:15:43Z",
-    "headline": "NextDC shares surge 51% on strategic stake bids by Goodman, Digital Realty",
-    "plain_english": "Australian data center operator NextDC soared after Goodman Group and Digital Realty (US hyperscaler infrastructure investor) sought up to 9.9% stakes each, signaling major capital backing for AI-grade compute capacity in APAC.",
-    "why_it_matters": "US hyperscale investors betting big on Asia-Pacific data center scarcity; suggests BFSI and fintech AI workloads facing infrastructure constraints in region, driving valuations higher.",
-    "source": {
-      "name": "CNBC · 2026-11-05",
-      "url": "https://www.cnbc.com/2026/11/05/nextdc-goodman-group-digital-realty-data-centers-.html"
-    }
-  },
-  {
     "id": "2026-11-06-insight-citi-coherent-optics-rebound",
     "category": "insight",
     "jurisdiction": "US",
@@ -7828,26 +7858,6 @@
     "stat_label": "Rate of fraud growth in recent years"
   },
   {
-    "id": "2026-11-05-google-school-ai-policy",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-05T06:36:00Z",
-    "headline": "Google offers schools AI opt-out but ties it to broader Search discontinuation",
-    "plain_english": "Google announced that schools can disable AI features in student accounts, but doing so requires turning off Google Search integration entirely—creating a policy dilemma for IT departments weighing AI risk vs. core utility.",
-    "why_it_matters": "Precedent for BFSI: bundled AI opt-out language may become standard in enterprise agreements, forcing ops teams to choose between AI access and full tool deprecation rather than granular control.",
-    "jargon": [
-      {
-        "term": "AI opt-out",
-        "def": "User or org-level ability to disable generative AI features while retaining other services"
-      }
-    ],
-    "source": {
-      "name": "Google / KSBW · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemNvQnZWMGN0ekx3dG1FeVlhTndSSFZLdFR1Wjh5LU9IXzUzdkdhblpYX1VSZEloZmFvVFJBNFBVSmZLajVEeXBpbXE4ZUF3b2lzeWpibVQ4UlowNWgyNUhsV0Z1RmFFeHdpWGFjcDVlT1JyMlhXYnJJUkJ6SklZZGpHZTJ4dDVUamZLczZZZHU"
-    }
-  },
-  {
     "id": "2026-11-05-insight-goldman-engineers-partner-elevation",
     "category": "insight",
     "jurisdiction": "US",
@@ -7877,22 +7887,6 @@
     "source": {
       "name": "NDTV · 2026-11-05",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOYVhoV0F2MVI4LXVGeDlZOE5nVUtLd0xGOVdRd3BrWmFQRlNESmQ5UVhDSlpKemU2MFV1THAxODZlU1VRVkJsbUtqOUt4YVRvWEFuV2JxVTM4UFlIcVJIMko2NlVVeUNCV1p6WUtPZmRjcUpuU1gySmRaZHhsYTlZai1QaDlyaWIwdFpNTHFzbTFkVXlIYWg1dmhVUWJNcEg0a0o2a2tEMmNxWjB2TlF2TzlOQmlUUXE10gHAAUFVX3lxTE52RGpyRzZvdEFlRHQyOEZuNDNIS05faVFqZ1Zqb1NJMlF2eXBmYmtlVDN0SlJzczBjVDd0eV9OdVNGMFJBbnZ1MzctYjlPTVBxd3lIS0JuNThkeEpjRWV5c3VQQlR4bGFBTlFUYlRzdzBKQ0VEZEwwMVdVdndSUm1oQ0FfcXNKNVNvcEhQRnJ3VkVBLUFWTmN3Ym1qbEp2OTRCd1ZPN0RLTzk1UDJpOXJDTzdGVFJsNkxHbVRmTl9qZQ?oc=5"
-    }
-  },
-  {
-    "id": "2026-11-05-citi-ai-hyperscaler-trade",
-    "category": "insight",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-05T05:36:37Z",
-    "headline": "US midterm results trigger AI trade rotation from chips to hyperscalers",
-    "plain_english": "Citi Research reports post-election market shift favoring cloud hyperscalers (AWS, Azure, GCP) over semiconductor plays, driven by expectations of pro-tech policy and AI infrastructure spend.",
-    "why_it_matters": "Fintech and BFSI investors now pricing hyperscaler capex as primary AI upside; implies expectations of sustained cloud spending regardless of interest-rate path, reshaping fintech cost models.",
-    "stat_value": "Sector rotation",
-    "stat_label": "Semiconductors → hyperscalers",
-    "source": {
-      "name": "Citi Research / CNBC TV18 · 2026-11-05",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQTzE1VnVyRTJjZWFKQnl1VUVNT0F0TWVnV3lnZzcyanVZM2I5UVpGWk9SQmlYa1k1UWZPLTBlZVk4aDFpaFZYYWF5cU9aMkdycVgtUjZJekkxc0wtVlBHYUplVU1HTThBelU0dllRTWMtUElwLXp2M1cyZ1RaLWhhemxuQnF6VmdNZUdYMzRWaldrdDF6LVh5Q1NRajFrRmRmbHFnN1FjMjhVT2hFQzVxbElJTXBnOWg3RzN0R0lLMmwwcEZHV1pGTTFPNjh6bW1JNDIxNWh1MUnSAd4BQVVfeXFMTm1FMW14TmxsemRNUlZsRVQxMUFueEhQUHp0eW95Y3F3QjlwbkRndHFmY21Wa3lYa215aS12bGpIbXRqZVNJUV9Cc1Y5dzV4WGQwakNrVkU0OWdGTm1TQjdPdzctTmw3SS1SWVA0clQteGcyTmlNN1hraDF1dlBjZkF2ZzdHdklIY0ZCYV9vSlA3Z1pMc2lnX1o0ZmRTQ05vZVVsZjRsQVVJekNYX0ljeGpaNjVydTRXSzhVaU1pQ1VGSkZ4VTFEMmFhYkJvLWxkN2VnVkJzR3gzV18wU3dn"
     }
   }
 ]
