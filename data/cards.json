@@ -1,5 +1,39 @@
 [
   {
+    "id": "2026-12-06-nsa-ai-cryptography-restrictions",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-06T20:29:04Z",
+    "headline": "NSA weighs restrictions on AI-powered cryptography research",
+    "plain_english": "US National Security Agency is considering whether to impose security clearance requirements and other restrictions on researchers and companies developing AI systems for encryption work, citing national security concerns.",
+    "why_it_matters": "If implemented, clearance mandates would slow BFSI AI-crypto research pipelines, create talent friction, and potentially fragment US fintech advantage in AI-driven compliance and risk systems.",
+    "jargon": [
+      {
+        "term": "AI-powered cryptography",
+        "def": "Machine learning systems used to design, verify, or break encryption algorithms; critical for fintech compliance automation and secure data handling."
+      }
+    ],
+    "source": {
+      "name": "Reuters · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ"
+    }
+  },
+  {
+    "id": "2026-12-06-nvidia-investigation-cleared",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "low",
+    "published_at": "2026-12-06T20:23:06Z",
+    "headline": "US Attorney General says no evidence Nvidia or CEO committed crimes, probe continues",
+    "plain_english": "Attorney General Todd Blanche stated Nvidia and Jensen Huang have not committed crimes based on current evidence, though investigations remain active. This followed Huang's Senate testimony on AI regulation.",
+    "why_it_matters": "Clears near-term regulatory risk for BFSI customers procuring Nvidia AI chips and services; ongoing scrutiny still poses reputational risk and potential export-control changes.",
+    "source": {
+      "name": "CNBC · 2026-12-06",
+      "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+    }
+  },
+  {
     "id": "2026-12-05-regulation-fbi-ai-cyberattacks",
     "category": "regulation",
     "jurisdiction": "US",
@@ -121,40 +155,6 @@
     "source": {
       "name": "TechCrunch · 2026-12-03",
       "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/"
-    }
-  },
-  {
-    "id": "2026-12-03-warren-nvidia-breakup",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-03T15:48:02Z",
-    "headline": "Senator Warren calls for Nvidia breakup, citing chip sales to China and alleged deception",
-    "plain_english": "Sen. Elizabeth Warren (D-MA) demanded lawmakers consider breaking up Nvidia, alleging the company concealed China chip sales, misled regulators, and exploited ties to the Trump administration to shape AI policy in its favor.",
-    "why_it_matters": "First major antitrust threat to chip sector from prominent Senate voice; forces Nvidia into defensive posture ahead of 2027 and signals Congress may weaponize AI supply-chain controversy for broader tech regulation.",
-    "source": {
-      "name": "TechCrunch · 2026-12-03",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
-    }
-  },
-  {
-    "id": "2026-12-03-quantum-crypto-nsa-warning",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-03T15:00:11Z",
-    "headline": "Tech giants urge post-quantum encryption adoption following NSA cryptographic breakthrough",
-    "plain_english": "Microsoft, Anthropic, and other major tech firms issued urgent advisory for companies to adopt post-quantum encryption standards after NSA disclosed a cryptographic discovery that threatens current encryption methods against future quantum computers.",
-    "why_it_matters": "BFSI firms must audit encryption infrastructure now; legacy symmetric/asymmetric schemes face obsolescence timeline; compliance pressure will cascade from regulators (FCA, OCC, ECB) within 12 months.",
-    "jargon": [
-      {
-        "term": "post-quantum encryption",
-        "def": "Cryptographic algorithms resistant to attacks by quantum computers; require migration from RSA and ECC protocols used in banking infrastructure today."
-      }
-    ],
-    "source": {
-      "name": "CNBC · 2026-12-03",
-      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
     }
   },
   {
@@ -334,6 +334,20 @@
     }
   },
   {
+    "id": "2026-12-06-anything-ai-builder-shutdown",
+    "category": "vendor",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-12-06T21:42:49Z",
+    "headline": "Anything, AI app-builder startup, shuts down service after $100M valuation peak",
+    "plain_english": "Anything, a no-code AI app builder that reached $100M valuation, is shutting down its service and directing customers to migrate to rival Replit. Marks consolidation in AI development tooling.",
+    "why_it_matters": "Signals fragility in standalone AI-coding tools; BFSI teams using Anything for rapid prototyping must migrate workflows, underscoring risk of vendor-dependent AI platforms.",
+    "source": {
+      "name": "TechCrunch · 2026-12-06",
+      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+    }
+  },
+  {
     "id": "2026-12-05-vendor-youtube-ai-music-payout",
     "category": "vendor",
     "jurisdiction": "US",
@@ -466,17 +480,21 @@
     }
   },
   {
-    "id": "2026-11-27-vendor-fintech-funding-roundup",
-    "category": "vendor",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-27T13:30:00.000Z",
-    "headline": "Fintech funding round-up: Ulys, Audun, Acorda and others raise capital",
-    "plain_english": "Multiple fintech startups closed funding rounds this week, including Ulys, Audun, and Acorda. FinTech Futures has compiled the week's capital raises; specific amounts and rounds not detailed in headline.",
-    "why_it_matters": "Track cohort-level fintech funding velocity as a leading indicator of BFSI digital-vendor M&A interest. Rising fintech capital typically precedes strategic acquisitions or partnership expansions from major banks.",
+    "id": "2026-12-06-bofoa-leadership-pressure",
+    "category": "shift",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-06T20:36:49Z",
+    "headline": "Bank of America investors privately question CEO Brian Moynihan's future",
+    "plain_english": "BofA institutional investors are confidentially questioning whether CEO Brian Moynihan should remain in office, citing strategic and performance concerns. No public ouster announcement yet, but governance pressure is mounting.",
+    "why_it_matters": "Leadership churn at mega-bank could disrupt or accelerate BofA's AI and automation roadmap; succession uncertainty complicates fintech partnerships and technology vendor negotiations.",
+    "scale": {
+      "metric": "employees",
+      "value": "167000"
+    },
     "source": {
-      "name": "FinTech Futures · 2026-11-27",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbU81LTlCZDVYaXBJSFRTVHdpNUNNd3JMcl9laHkwMWljTkVKMVRmNHUweUc4NHZkb1ZGcllCZDhZUUItbVRZSVNQXzIzOG1kRTRlTTRYWFNHNENLd2Izc0lSSTUyQlFsSGpwRGFGNk5XZTVFZzlTVzBZZlRPOXh4SGZoZHpDdnhuMDB5dVk1b2ViRm04R2dHOWM3T3gxbGNVQWpFWGh0bnlDSXY1czl5OWdn"
+      "name": "WSJ · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYlZWV0t5aFQweEotOXNULWNRMGRBdXRJakV6Q2toLWU3TmlMcnN3NW1SeHBLczhzdG01WTd4WTh3ZkdPZzJNWFZMNTIwOXdXbW1BRXN5LTVCb3psSWVhNjVzTWl2RzVPWVdDU2hzeEtieVJhY3Qtc3JCSXZYRnZhZjFrLTlrdw"
     }
   },
   {
@@ -613,20 +631,6 @@
     "source": {
       "name": "TechCrunch · 2026-11-30",
       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/"
-    }
-  },
-  {
-    "id": "2026-11-30-phonepe-ipo-15bn",
-    "category": "shift",
-    "jurisdiction": "IN",
-    "severity": "high",
-    "published_at": "2026-11-30T01:16:00Z",
-    "headline": "PhonePe targets $12–15 billion IPO valuation in Q1 2027",
-    "plain_english": "Walmart-backed Indian fintech PhonePe has restarted IPO plans, targeting Q1 2027 at $12–15B valuation. This marks a major milestone for India's fintech ecosystem and signals post-correction return to public markets.",
-    "why_it_matters": "PhonePe IPO validates Indian fintech business model at scale; demonstrates institutional appetite for BFSI-adjacent tech startups, reshaping India's fintech capital landscape and triggering similar public exits.",
-    "source": {
-      "name": "PYMNTS · 2026-11-30",
-      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/phonepe-aims-for-15-billion-valuation-as-ipo-plans-resume/"
     }
   },
   {
@@ -886,6 +890,22 @@
     }
   },
   {
+    "id": "2026-12-06-ai-researcher-security-clearance",
+    "category": "insight",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-06T20:27:34Z",
+    "headline": "NSA considers mandatory security clearances for AI researchers in encryption roles",
+    "plain_english": "US intelligence agencies are exploring whether to require security clearance vetting for researchers and engineers developing AI systems for cryptographic applications. This would be unprecedented in scale.",
+    "why_it_matters": "BFSI talent pipelines in AI-driven compliance, encryption, and risk analytics could face vetting delays; non-US teams may be excluded from sensitive US fintech projects entirely.",
+    "stat_value": "Pending",
+    "stat_label": "Implementation timeline unclear; potential effective date unclear",
+    "source": {
+      "name": "Crypto Briefing · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOHhmS0JmcjMzakxuSUJMZGU4blQ4TW1YSkJYUVNQWTJueWJ4VkhyeTdRSWk1dE83cDlPUXE1ckJncE1ZMHZJV1c2TkdBeHdFY254Rjlra0o1cnd3eGNhZ01Uc0wwMndDb2VTeEtTWmNWNElSVVZjRmI2c1A2SjVLaWJn"
+    }
+  },
+  {
     "id": "2026-12-06-ai-engineering-skills-shortage",
     "category": "insight",
     "jurisdiction": "US",
@@ -1028,19 +1048,31 @@
     }
   },
   {
-    "id": "2026-11-30-world-liberty-wlfi-collapse",
-    "category": "insight",
+    "id": "2026-12-06-nvidia-senate-testimony-markets",
+    "category": "frontier",
     "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-30T13:10:12Z",
-    "headline": "Trump-backed World Liberty crypto pool collapses; $105M liquidity pool drained to near-zero",
-    "plain_english": "World Liberty Financial's WLFI token fell >50%; a $105M lending pool had <$10M available for withdrawal by Nov 30. Lenders face near-total loss. Signals fragility of crypto lending pools in bull markets and contagion risk for BFSI exposure to unregulated crypto platforms.",
-    "stat_value": "$10M of $105M",
-    "stat_label": "liquidity remaining in WLFI pool",
-    "why_it_matters": "Credit risk teams must audit any BFSI counterparty exposure to crypto lending protocols and unregistered pools. Regulatory action likely; expect OCC guidance on crypto credit concentration limits.",
+    "severity": "med",
+    "published_at": "2026-12-06T18:41:11Z",
+    "headline": "Nvidia CEO Jensen Huang testifies to Senate; US stock market shows mixed reaction",
+    "plain_english": "Jensen Huang appeared before the US Senate to discuss AI regulation and policy. Markets moved modestly after the testimony, reflecting uncertainty over regulatory direction and AI sector valuations.",
+    "why_it_matters": "Senate AI hearings signal escalating government scrutiny of GPU supply chains and AI safety; outcomes may shape BFSI procurement rules, export controls, and AI governance frameworks.",
     "source": {
-      "name": "CNBC · 2026-11-30",
-      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+      "name": "WSJ · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw"
+    }
+  },
+  {
+    "id": "2026-12-06-ai-frontier-models-landscape",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-06T20:11:20Z",
+    "headline": "AI sector reaches inflection point amid investor recalibration and uncertainty",
+    "plain_english": "Market observers note AI is simultaneously at peak momentum and facing investor scrutiny similar to crypto cycles; valuation reset and capital flight from certain subsectors is underway.",
+    "why_it_matters": "BFSI AI investment budgets and vendor valuations may compress; fintech startups relying on venture funding face tighter scrutiny; large banks gain leverage in vendor negotiations.",
+    "source": {
+      "name": "Fortune · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDFUMDJfUXVkc295dGNvSHVXZ3Q0QlRGeHZINVB3c1lFQmg2MjdXbkk4cXJOelliWHd6c2w2aml2cFlsbEJlZ2tWWGdwNWFrWGFUZlNFZDdoSWYwbVdxWlVZeEtvNEFKRUtFeHpRSG5IMWRkOGc0Uy1nMHB2TTFjdmZzeGJWeU9vR2dwMkhnaHA2V0Y5NE9KQWZja1VkODlFWEtyVGJweGNKeHRJd0Q3WG42YWdOU2J5eVJlejZxbF8zZw"
     }
   },
   {
@@ -1168,37 +1200,23 @@
     }
   },
   {
-    "id": "2026-12-04-anthropic-nasdaq-100",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-12-04T13:20:15Z",
-    "headline": "Anthropic joins Nasdaq-100 index, marking major milestone for AI lab",
-    "plain_english": "Anthropic, the AI safety-focused company behind Claude, has been added to the Nasdaq-100 stock index. This move reflects growing recognition of frontier AI labs as significant market players and signals institutional investor confidence in the company's valuation and stability.",
-    "why_it_matters": "Index inclusion drives passive fund inflows and increases trading liquidity, lowering cost of capital for Anthropic to fund research and compete with OpenAI and Google for talent and compute resources.",
-    "source": {
-      "name": "Coinpaper · 2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnI0RXpORnFLalZzT0t0b1d5dUtOYkhhZmN4MVdCdWFGdV9uS1hCV0R2RXg4MnBDbDJPT2w4Y1dRVEwwSnlmbDE5cXlNNDhZVEpSOXNWSXBWVG0zUmVwYi1xcXJkcUNON1IwNWQwV0YxUUpBbTM0RnViU2RnbzlsNnZfeWQ0WEk4SWd1LW90Yzk0QkdQRUNkcW9Da1gwamV4YkdmVA?oc=5"
-    }
-  },
-  {
-    "id": "2026-12-04-nsa-anthropic-openai-encryption",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-04T11:51:00Z",
-    "headline": "NSA requests Anthropic and OpenAI cease encryption-breaking activities",
-    "plain_english": "The U.S. National Security Agency has formally asked Anthropic and OpenAI to stop developing or deploying AI capabilities that could break or bypass encryption systems. The request reflects emerging concerns about dual-use AI technology and national security implications.",
-    "why_it_matters": "This sets a precedent for government intervention in frontier AI development and may force labs to implement technical guardrails, impacting R&D roadmaps and creating regulatory uncertainty for AI companies operating in the US.",
+    "id": "2026-12-06-learner-rag-explainer",
+    "category": "learner",
+    "jurisdiction": "Global",
+    "severity": "low",
+    "published_at": "2026-12-06T20:30:00Z",
+    "headline": "What is RAG and why do BFSI teams keep talking about it?",
+    "plain_english": "RAG (Retrieval-Augmented Generation) is a technique where an AI model fetches relevant documents or data from a database before generating a response—like a research assistant looking up facts before writing. BFSI uses RAG to let LLMs answer compliance questions using live regulatory docs, without retraining.",
+    "why_it_matters": "RAG is the core pattern for production AI in banking: it keeps models current, reduces hallucinations, and lets compliance teams audit which sources fed each answer.",
     "jargon": [
       {
-        "term": "Dual-use technology",
-        "def": "Tools or systems that can serve both civilian and military/harmful purposes, requiring oversight."
+        "term": "Retrieval-Augmented Generation (RAG)",
+        "def": "AI system that searches external data (e.g., regulations, customer records) before generating text; ensures answers are grounded in current, auditable sources."
       }
     ],
     "source": {
-      "name": "Mezha · 2026-12-04",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNk1OdGZEUlJNOGhnQUlhMGNLM0g5YWZla1VpSlc5MVVzOTYtNzZYbzJTc1Zzd0E5a29RQzJTQkxJNmREOE82Vl9UUl9WTFZsb3UzRUdkN2pxaGR1WUx2R3VpRnB6RmFvTXNPWjV1bkprc081R3Q1LXV0azZDbkFtUE1ZdFJmSDdINElIQ0FONGF5XzFKRVcxRdIBngFBVV95cUxQVEZlWXozTV95dzhtb3E3UXR4aE02MWtmUWFQdzJySld2QjRNR0h3cVM1Wng5SDE0bzU4LUZZQTc3OWYzSFRHQzRiNTFTckFNaEptV3NjbVJ2bUJtaVRsYmM5cV92Uk9nZUhySmRaS1hYQjNQeFMzcmZVdUlJdHY5UzFsV0g4d0lkY0VKNEZISnUxMWM2clZxa1k4RXlJQQ"
+      "name": "AITechHive Editorial · 2026-12-06",
+      "url": "#"
     }
   },
   {
@@ -1335,30 +1353,6 @@
     "source": {
       "name": "AITechHive Editorial · 2026-11-28",
       "url": "https://www.aitechchive.com"
-    }
-  },
-  {
-    "id": "2026-11-27-learner-rag",
-    "category": "learner",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-27T12:00:00Z",
-    "headline": "What is RAG and why do BFSI teams keep talking about it?",
-    "plain_english": "RAG (Retrieval-Augmented Generation) is a technique that lets AI models fetch relevant information from a knowledge base before answering a question. Instead of relying only on what's in its training data, an AI with RAG can pull up recent policy documents, transaction records, or compliance rules, then generate an answer grounded in those facts. Example: a bank's compliance chatbot uses RAG to retrieve the latest AML rules, then explains them accurately without hallucinating outdated guidance.",
-    "why_it_matters": "BFSI teams prefer RAG because it reduces the risk of AI 'hallucinating' wrong answers about regulations, products, or customer data. For risk and compliance use cases, this is non-negotiable. Understanding RAG vs. fine-tuning vs. prompting helps you evaluate vendor claims.",
-    "jargon": [
-      {
-        "term": "hallucination",
-        "def": "When an AI model confidently generates false or made-up information that sounds plausible but is factually incorrect."
-      },
-      {
-        "term": "knowledge base",
-        "def": "Structured repository (database, vector store, document library) of trusted information that RAG systems search to ground AI responses."
-      }
-    ],
-    "source": {
-      "name": "AITechHive · 2026-11-27",
-      "url": "#"
     }
   },
   {
@@ -1573,6 +1567,118 @@
     "source": {
       "name": "CNBC · 2026-11-24",
       "url": "https://www.cnbc.com/2026/11/23/jensen-huang-nvidia-ceo-return.html"
+    }
+  },
+  {
+    "id": "2026-12-03-warren-nvidia-breakup",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-03T15:48:02Z",
+    "headline": "Senator Warren calls for Nvidia breakup, citing chip sales to China and alleged deception",
+    "plain_english": "Sen. Elizabeth Warren (D-MA) demanded lawmakers consider breaking up Nvidia, alleging the company concealed China chip sales, misled regulators, and exploited ties to the Trump administration to shape AI policy in its favor.",
+    "why_it_matters": "First major antitrust threat to chip sector from prominent Senate voice; forces Nvidia into defensive posture ahead of 2027 and signals Congress may weaponize AI supply-chain controversy for broader tech regulation.",
+    "source": {
+      "name": "TechCrunch · 2026-12-03",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/"
+    }
+  },
+  {
+    "id": "2026-12-03-quantum-crypto-nsa-warning",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-03T15:00:11Z",
+    "headline": "Tech giants urge post-quantum encryption adoption following NSA cryptographic breakthrough",
+    "plain_english": "Microsoft, Anthropic, and other major tech firms issued urgent advisory for companies to adopt post-quantum encryption standards after NSA disclosed a cryptographic discovery that threatens current encryption methods against future quantum computers.",
+    "why_it_matters": "BFSI firms must audit encryption infrastructure now; legacy symmetric/asymmetric schemes face obsolescence timeline; compliance pressure will cascade from regulators (FCA, OCC, ECB) within 12 months.",
+    "jargon": [
+      {
+        "term": "post-quantum encryption",
+        "def": "Cryptographic algorithms resistant to attacks by quantum computers; require migration from RSA and ECC protocols used in banking infrastructure today."
+      }
+    ],
+    "source": {
+      "name": "CNBC · 2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/tech-microsoft-anthropic-quantum-crypto-nsa-warning.html"
+    }
+  },
+  {
+    "id": "2026-11-27-vendor-fintech-funding-roundup",
+    "category": "vendor",
+    "jurisdiction": "Global",
+    "severity": "low",
+    "published_at": "2026-11-27T13:30:00.000Z",
+    "headline": "Fintech funding round-up: Ulys, Audun, Acorda and others raise capital",
+    "plain_english": "Multiple fintech startups closed funding rounds this week, including Ulys, Audun, and Acorda. FinTech Futures has compiled the week's capital raises; specific amounts and rounds not detailed in headline.",
+    "why_it_matters": "Track cohort-level fintech funding velocity as a leading indicator of BFSI digital-vendor M&A interest. Rising fintech capital typically precedes strategic acquisitions or partnership expansions from major banks.",
+    "source": {
+      "name": "FinTech Futures · 2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbU81LTlCZDVYaXBJSFRTVHdpNUNNd3JMcl9laHkwMWljTkVKMVRmNHUweUc4NHZkb1ZGcllCZDhZUUItbVRZSVNQXzIzOG1kRTRlTTRYWFNHNENLd2Izc0lSSTUyQlFsSGpwRGFGNk5XZTVFZzlTVzBZZlRPOXh4SGZoZHpDdnhuMDB5dVk1b2ViRm04R2dHOWM3T3gxbGNVQWpFWGh0bnlDSXY1czl5OWdn"
+    }
+  },
+  {
+    "id": "2026-11-30-phonepe-ipo-15bn",
+    "category": "shift",
+    "jurisdiction": "IN",
+    "severity": "high",
+    "published_at": "2026-11-30T01:16:00Z",
+    "headline": "PhonePe targets $12–15 billion IPO valuation in Q1 2027",
+    "plain_english": "Walmart-backed Indian fintech PhonePe has restarted IPO plans, targeting Q1 2027 at $12–15B valuation. This marks a major milestone for India's fintech ecosystem and signals post-correction return to public markets.",
+    "why_it_matters": "PhonePe IPO validates Indian fintech business model at scale; demonstrates institutional appetite for BFSI-adjacent tech startups, reshaping India's fintech capital landscape and triggering similar public exits.",
+    "source": {
+      "name": "PYMNTS · 2026-11-30",
+      "url": "https://www.pymnts.com/news/investment-tracker/ipo/2026/phonepe-aims-for-15-billion-valuation-as-ipo-plans-resume/"
+    }
+  },
+  {
+    "id": "2026-11-30-world-liberty-wlfi-collapse",
+    "category": "insight",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-11-30T13:10:12Z",
+    "headline": "Trump-backed World Liberty crypto pool collapses; $105M liquidity pool drained to near-zero",
+    "plain_english": "World Liberty Financial's WLFI token fell >50%; a $105M lending pool had <$10M available for withdrawal by Nov 30. Lenders face near-total loss. Signals fragility of crypto lending pools in bull markets and contagion risk for BFSI exposure to unregulated crypto platforms.",
+    "stat_value": "$10M of $105M",
+    "stat_label": "liquidity remaining in WLFI pool",
+    "why_it_matters": "Credit risk teams must audit any BFSI counterparty exposure to crypto lending protocols and unregistered pools. Regulatory action likely; expect OCC guidance on crypto credit concentration limits.",
+    "source": {
+      "name": "CNBC · 2026-11-30",
+      "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html"
+    }
+  },
+  {
+    "id": "2026-12-04-anthropic-nasdaq-100",
+    "category": "frontier",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-12-04T13:20:15Z",
+    "headline": "Anthropic joins Nasdaq-100 index, marking major milestone for AI lab",
+    "plain_english": "Anthropic, the AI safety-focused company behind Claude, has been added to the Nasdaq-100 stock index. This move reflects growing recognition of frontier AI labs as significant market players and signals institutional investor confidence in the company's valuation and stability.",
+    "why_it_matters": "Index inclusion drives passive fund inflows and increases trading liquidity, lowering cost of capital for Anthropic to fund research and compete with OpenAI and Google for talent and compute resources.",
+    "source": {
+      "name": "Coinpaper · 2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPRnI0RXpORnFLalZzT0t0b1d5dUtOYkhhZmN4MVdCdWFGdV9uS1hCV0R2RXg4MnBDbDJPT2w4Y1dRVEwwSnlmbDE5cXlNNDhZVEpSOXNWSXBWVG0zUmVwYi1xcXJkcUNON1IwNWQwV0YxUUpBbTM0RnViU2RnbzlsNnZfeWQ0WEk4SWd1LW90Yzk0QkdQRUNkcW9Da1gwamV4YkdmVA?oc=5"
+    }
+  },
+  {
+    "id": "2026-12-04-nsa-anthropic-openai-encryption",
+    "category": "frontier",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-04T11:51:00Z",
+    "headline": "NSA requests Anthropic and OpenAI cease encryption-breaking activities",
+    "plain_english": "The U.S. National Security Agency has formally asked Anthropic and OpenAI to stop developing or deploying AI capabilities that could break or bypass encryption systems. The request reflects emerging concerns about dual-use AI technology and national security implications.",
+    "why_it_matters": "This sets a precedent for government intervention in frontier AI development and may force labs to implement technical guardrails, impacting R&D roadmaps and creating regulatory uncertainty for AI companies operating in the US.",
+    "jargon": [
+      {
+        "term": "Dual-use technology",
+        "def": "Tools or systems that can serve both civilian and military/harmful purposes, requiring oversight."
+      }
+    ],
+    "source": {
+      "name": "Mezha · 2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNk1OdGZEUlJNOGhnQUlhMGNLM0g5YWZla1VpSlc5MVVzOTYtNzZYbzJTc1Zzd0E5a29RQzJTQkxJNmREOE82Vl9UUl9WTFZsb3UzRUdkN2pxaGR1WUx2R3VpRnB6RmFvTXNPWjV1bkprc081R3Q1LXV0azZDbkFtUE1ZdFJmSDdINElIQ0FONGF5XzFKRVcxRdIBngFBVV95cUxQVEZlWXozTV95dzhtb3E3UXR4aE02MWtmUWFQdzJySld2QjRNR0h3cVM1Wng5SDE0bzU4LUZZQTc3OWYzSFRHQzRiNTFTckFNaEptV3NjbVJ2bUJtaVRsYmM5cV92Uk9nZUhySmRaS1hYQjNQeFMzcmZVdUlJdHY5UzFsV0g4d0lkY0VKNEZISnUxMWM2clZxa1k4RXlJQQ"
     }
   },
   {
@@ -3191,26 +3297,6 @@
     }
   },
   {
-    "id": "2026-11-06-research-deepseek-glm-hacking-capability",
-    "category": "research",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-06T18:43:43Z",
-    "headline": "DeepSeek and GLM open-source models match OpenAI's unpublished cyber-attack capabilities",
-    "plain_english": "Researchers tested DeepSeek and GLM models (free, open-source Chinese AI) against OpenAI's advanced cyber model in a network penetration simulation. DeepSeek and GLM performed nearly as well at generating attack tactics despite being publicly available.",
-    "why_it_matters": "BFSI security depends on AI defensive tools ahead of attackers. Free, capable open-source attack models now in adversary hands globally. Banks must assume attackers have access to equivalent hacking AI and prioritize AI-native threat detection.",
-    "jargon": [
-      {
-        "term": "Network penetration simulation",
-        "def": "Controlled test where AI attempts to break into a simulated network; scoring measures hacking capability."
-      }
-    ],
-    "source": {
-      "name": "Wired · 2026-11-06",
-      "url": "https://www.wired.com/story/free-chinese-ai-models-are-getting-scary-good-at-hacking/"
-    }
-  },
-  {
     "id": "2026-11-25-consumer-ai-payment-adoption",
     "category": "insight",
     "jurisdiction": "UK",
@@ -4759,20 +4845,6 @@
     "source": {
       "name": "Sifted · 2026-11-18",
       "url": "https://sifted.eu/articles/elevenlabs-lovable-deepl-yann-lecun-eu-ai-open-letter/"
-    }
-  },
-  {
-    "id": "2026-11-06-research-citi-ai-trade-pressure",
-    "category": "research",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-06T17:32:58Z",
-    "headline": "Citi analysis: AI equity valuations face structural headwinds from regulation and power constraints",
-    "plain_english": "Citi Research issued analysis explaining why the AI sector trade may remain under pressure, citing regulatory tightening (especially around data centers), power grid limitations, and margin compression from capex overinvestment.",
-    "why_it_matters": "BFSI treasurers and CFOs tracking AI vendor valuations should expect lower multiples and slower revenue growth for AI infrastructure plays. Budget revisions for AI-as-a-service contracts may be necessary if vendor profitability deteriorates.",
-    "source": {
-      "name": "Citi / Investing.com · 2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNblJpenRwNjhIemtVa1hZYU1tcktjN3lkRzNGVUt1bFFSY1laekM1bXA5N0R5bEhmUllsS2hsbGxldjZZTUg5ZXFMQVhOME1SZi1yajBCa1RSSmNWR1laeGpVMmFDZEhBOGRTTzc1cFZxNzVzS1QzdUxVelN3Q2Vtb3NXY3JrQlI0enZ3S2JoazIzTVZlVi0zWnc0T3lFSjNRUlhfRjdlQnFEMjRDYlZMNS11aw"
     }
   },
   {
@@ -7461,26 +7533,6 @@
     }
   },
   {
-    "id": "2026-11-06-vendor-artex-ai-security-exposure",
-    "category": "vendor",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-06T18:44:38Z",
-    "headline": "Hundreds of Artex AI penetration-testing servers exposed online",
-    "plain_english": "Security researchers discovered hundreds of publicly exposed servers hosting Artex AI, a hacking and penetration-testing tool. Anyone with internet access could leverage the tool to scan networks and simulate attacks.",
-    "why_it_matters": "BFSI security teams must audit whether Artex AI was used internally or by third-party pentesters. Uncontrolled exposure of attack simulation tools raises risk of adversary reconnaissance on bank infrastructure and client data.",
-    "jargon": [
-      {
-        "term": "Penetration testing",
-        "def": "Authorized simulated cyberattack to identify vulnerabilities; Artex automates this but exposure means unauthorized actors gained access."
-      }
-    ],
-    "source": {
-      "name": "TechCrunch · 2026-11-06",
-      "url": "https://techcrunch.com/2026/11/06/hundreds-of-artex-ai-hacking-tools-found-publicly-exposed-to-the-web/"
-    }
-  },
-  {
     "id": "2026-11-07-us-inflation-outlook",
     "category": "insight",
     "jurisdiction": "US",
@@ -7517,21 +7569,6 @@
     }
   },
   {
-    "id": "2026-11-06-regulation-us-ai-bills-democrats",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-06T19:20:55Z",
-    "headline": "Democrats plan sweeping AI regulatory push as they gain control of Congress",
-    "plain_english": "Democrats, gaining significant seats in midterm elections, are preparing a flood of AI bills focusing on data center restrictions, algorithmic transparency, and worker protections. Ballot measures show 40 of 41 data center development votes favored stricter limits.",
-    "why_it_matters": "BFSI firms will face tighter compliance on data center sprawl and AI model governance starting 2027. Expect mandatory audits, geographic constraints, and potential caps on computing resource allocation.",
-    "source": {
-      "name": "Reuters · 2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSW1qclJEWjVTQTNNU0hWWndTVFlOWFpNY1RqQ1I5Z0F2anRxTE5IQnlTTDhjeU9uUGV2anlLaVBfMFdPc0k5eDJVTVk4VTlVbnVZX0VwVnBEMnhHX19fTGRvX2NrQnNJeGN5MzBBaXBLb3d3Y25JdHpjSXFQMENoa01vNk0yLXVLRVBGZjlHLVFuUmI0QWp5aFBBRzRUSDdNMkpCQ1lJVExIei0zVFFiY0x2eVBPcFJ3d2NCeGN6REF0dw"
-    },
-    "effective_date": "2027-01-15"
-  },
-  {
     "id": "2026-11-08-deployment-arm-ai-demand",
     "category": "deployment",
     "jurisdiction": "Global",
@@ -7543,20 +7580,6 @@
     "source": {
       "name": "Wall Street Journal · 2026-11-08",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRXpoNFE4WG9aNjkwazZlZEM1VWtKWlU2d21jZFRjWm12a0ZjckU0SDAxWWYwSzJhLWY1SmtQaTRSdVFoV1FvOE5KNHJMOXo5bG15amtKdGdMdmpZUFJScF9RNHNyMGFDcFhPT3ZpVDFhSVFTc0xXbnJ2blUwT3VnMHFmYUJtcWxYX0liQUhkUlc"
-    }
-  },
-  {
-    "id": "2026-11-06-vendor-meta-muse-spaces-collaboration",
-    "category": "vendor",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-06T18:44:20Z",
-    "headline": "Meta launches Spaces for agent-based collaboration within Muse AI assistant",
-    "plain_english": "Meta introduced Spaces, a new collaborative feature for its Muse AI agent platform. Users can now create shared workspaces to interact with AI helpers, expanding use cases beyond single-user chat.",
-    "why_it_matters": "BFSI firms piloting Muse for customer service or internal workflows gain team coordination capability. Potential for multi-agent, cross-department AI workflows in compliance review, trade reconciliation, or client advisory roles.",
-    "source": {
-      "name": "TechCrunch · 2026-11-06",
-      "url": "https://techcrunch.com/2026/11/06/meta-introduces-spaces-a-new-way-to-collaborate-with-your-muse-agent/"
     }
   },
   {
@@ -7636,26 +7659,6 @@
     }
   },
   {
-    "id": "2026-11-06-regulation-data-center-limits-ballot",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-06T18:00:00Z",
-    "headline": "US voters reject data center expansion in 40 of 41 ballot measures",
-    "plain_english": "On November 5, 2026, voters across US states approved restrictions on new data center development in 40 ballot measures, with only one failing. Measures target energy use, water consumption, and infrastructure strain tied to AI compute buildout.",
-    "why_it_matters": "BFSI cloud infrastructure costs will rise and deployment timelines lengthen. Banks planning AI data center co-location or hybrid setups must budget for permitting delays, environmental review layers, and potential relocation costs.",
-    "jargon": [
-      {
-        "term": "Data center sprawl",
-        "def": "Rapid, distributed buildout of compute facilities; voters now favor localized limits on new sites."
-      }
-    ],
-    "source": {
-      "name": "TechCrunch · 2026-11-06",
-      "url": "https://techcrunch.com/podcast/how-a-blue-wave-midterm-might-reshape-the-ai-industry/"
-    }
-  },
-  {
     "id": "2026-11-07-paramount-trial-ai-plaque-care",
     "category": "deployment",
     "jurisdiction": "US",
@@ -7718,40 +7721,6 @@
     }
   },
   {
-    "id": "2026-11-06-deployment-microsoft-neocloud-consolidation",
-    "category": "deployment",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-06T18:40:58Z",
-    "headline": "Microsoft consolidates AI infrastructure, reducing neocloud partnerships and favoring in-house data centers",
-    "plain_english": "Microsoft is winding down relationships with multiple neocloud partners, narrowing its supplier base and shifting focus to company-operated data centers. Move signals strain in outsourced AI infrastructure and strategic retrenchment.",
-    "why_it_matters": "BFSI firms relying on Microsoft's outsourced neocloud partners for AI workloads face potential service migration pressure. Expect consolidation costs, SLA renegotiation, and potential capex reallocation to Azure native offerings.",
-    "jargon": [
-      {
-        "term": "Neocloud",
-        "def": "Third-party data center operator partnered with hyperscalers to run distributed AI compute; Microsoft now favors owned infrastructure."
-      }
-    ],
-    "source": {
-      "name": "CNBC · 2026-11-06",
-      "url": "https://www.cnbc.com/2026/11/06/microsoft-moves-to-consolidate-its-relationships-with-neoclouds-in-ai.html"
-    }
-  },
-  {
-    "id": "2026-11-06-deployment-openai-data-center-commitment",
-    "category": "deployment",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-06T17:24:48Z",
-    "headline": "OpenAI CFO reaffirms data center investment despite midterm data center restrictions",
-    "plain_english": "OpenAI's CFO told CNBC the firm will continue aggressive data center expansion despite voter backlash. Statement signals commitment to frontier model training even as states impose new limits on facility permitting.",
-    "why_it_matters": "OpenAI's defiance of regulation tightening suggests capital pressure to keep training compute online. BFSI vendors relying on OpenAI API will face potential cost spikes and latency if OpenAI prioritizes chip scarcity over enterprise service tier SLAs.",
-    "source": {
-      "name": "CNBC · 2026-11-06",
-      "url": "https://www.cnbc.com/2026/11/06/open-ai-data-centers-election.html"
-    }
-  },
-  {
     "id": "2026-11-07-wsj-cio-ai-outcomes",
     "category": "insight",
     "jurisdiction": "US",
@@ -7779,36 +7748,6 @@
     "source": {
       "name": "TechCrunch · 2026-11-07",
       "url": "https://techcrunch.com/2026/11/07/chinese-exec-was-recruited-to-spy-on-nvidia-ceo-according-to-us-intelligence-memo/"
-    }
-  },
-  {
-    "id": "2026-11-06-frontier-microsoft-datacenter-activism-europe",
-    "category": "frontier",
-    "jurisdiction": "EU",
-    "severity": "med",
-    "published_at": "2026-11-06T17:28:19Z",
-    "headline": "Climate activists breach Microsoft data center construction site in Europe",
-    "plain_english": "Activists occupied a Microsoft data center construction site in Europe as part of broader campaign against AI infrastructure buildout. Breaches and protests are spreading across multiple EU countries.",
-    "why_it_matters": "BFSI cloud resilience plans assuming stable EU data center access face political risk. Expect protest-driven work stoppages, security incidents, and potential delays for pan-Europe cloud deployments through 2027.",
-    "source": {
-      "name": "Reuters · 2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQWlBqNDNLWm53eHI0c0JoT0pQRWhQTFZ0LU12MEFzNmV2YVNqaEdkbWNPOGl0MG93VFlfUUluLXVoV1JFMnk4OFA0dVdoNm9hU044UjNyTnBfMDdHZmlCbC1QeGZqNFk1VF9ZQ2dLRW9keVNLWl9QX0NrZE55cFU4MXJZaDRZLWJjMFI4QVoxekwybVlydDcwc01UaFJuY1RQLXNienI3eFlPSXpVZHBJX09sMnZRRktxQ2hWNFk2UmtDaGRQbndF"
-    }
-  },
-  {
-    "id": "2026-11-06-insight-citi-coherent-optics-rebound",
-    "category": "insight",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-06T18:59:24Z",
-    "headline": "Citi upgrades Coherent to $440 target amid AI optics rebound",
-    "plain_english": "Citi lifted its price target for semiconductor optics firm Coherent to $440, citing renewed demand for AI networking infrastructure. Stock rebounded 13% as analysts reassess chip supply constraints easing.",
-    "stat_value": "$440",
-    "stat_label": "new Citi price target for Coherent (13% rally)",
-    "why_it_matters": "Analyst upgrade signals chip shortage bottleneck may be easing by Q1 2027. BFSI IT buyers planning GPU/networking orders can expect more reliable delivery timelines and potentially lower spot prices.",
-    "source": {
-      "name": "Citi / TIKR.com · 2026-11-06",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWTlpV0I5VmdNanFYTENPaGZaWDdSeW5pNXFMelRva3g3eDUyUVJBejRrYUI1QW5ES0dvaEVCWkxvZnBIZDdMN0U0QnNZSjdCdTdzaDg1ZnN4cUhFdVl4NmRTbVBPZ2FvVU45MHVNeUlEU0RETHRuOUdSVWppS3dXSmxhUWRVdWFKRW1WZUdGYl9ERHNmdFVNTWFVNXNQRVRHWjdhaTRYM2xMdVE"
     }
   }
 ]
