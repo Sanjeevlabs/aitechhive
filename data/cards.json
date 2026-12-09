@@ -1,5 +1,33 @@
 [
   {
+    "id": "2026-12-09-bank-of-england-systemic-resilience-council",
+    "category": "regulation",
+    "jurisdiction": "UK",
+    "severity": "med",
+    "published_at": "2026-12-09T15:02:48.000Z",
+    "headline": "Bank of England convenes first meeting of Systemic Resilience Council",
+    "plain_english": "The Bank of England held its inaugural Systemic Resilience Council meeting. The council is expected to coordinate cross-sector oversight of systemic risks, including AI concentration and operational resilience in the financial system.",
+    "why_it_matters": "New formalized council structure signals intensified PRA/FCA focus on interconnected AI risks; expect tighter leverage limits on vendor concentration and mandatory multi-party resilience testing.",
+    "source": {
+      "name": "Bank of England · 2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPa01ybldnSm5CcEhuQjVhcUc1TWxEb2w3UEdEWVNEZF9ZRjFnakFYekppQ0tweFNzUm1URlR5YnZzVkx5SDhIN1JMWEtydno2VzB5RVd0WFRuWWU0TjYxc0d0NXg1M3R1SFlFdmlFOUZ1X1hndUN6c1U4RzdBMldoOGU1NjM1bHZ3R0RMbmxvWkdZTDZRM3ZWbVFhNGhjZ3Ny"
+    }
+  },
+  {
+    "id": "2026-12-09-ai-regulatory-era-ends",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-09T13:53:08.000Z",
+    "headline": "AI industry's era of self-regulation ends; Trump administration stiffens oversight after White House summit",
+    "plain_english": "In the 10 weeks since President Trump convened AI leaders at a White House lunch, the regulatory outlook has hardened dramatically. The administration is signaling stricter guardrails, suggesting an end to industry-led voluntary governance.",
+    "why_it_matters": "Transition from soft governance to formal enforcement frameworks will likely trigger mandatory audit, transparency, and testing mandates—forcing BFSI vendors and deployments to restructure compliance and legal teams.",
+    "source": {
+      "name": "CNBC · 2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/the-ai-industrys-era-of-tremendous-self-policing-is-over.html"
+    }
+  },
+  {
     "id": "2026-12-09-microsoft-ai-safety-regulation",
     "category": "regulation",
     "jurisdiction": "Global",
@@ -143,31 +171,37 @@
     }
   },
   {
-    "id": "2026-12-05-regulation-fbi-ai-cyberattacks",
-    "category": "regulation",
+    "id": "2026-12-09-jpmorgan-ai-foundation-models-lab",
+    "category": "deployment",
     "jurisdiction": "US",
     "severity": "high",
-    "published_at": "2026-12-05T17:27:40Z",
-    "headline": "FBI warns AI is automating cyberattacks on US targets; global hacking campaign underway",
-    "plain_english": "FBI issued alert that adversaries are using AI to accelerate and scale breaches against US agencies and critical infrastructure. China-linked hackers have already exploited AI-powered techniques in documented intrusions.",
-    "why_it_matters": "BFSI firms must audit AI-assisted threat detection and assume adversaries have equivalent or better AI tooling. Compliance teams should expect OCC/Fed guidance on AI-augmented breach scenarios within Q1 2027.",
+    "published_at": "2026-12-09T14:09:39.000Z",
+    "headline": "JPMorgan builds dedicated AI lab to train foundation models for financial markets",
+    "plain_english": "JPMorgan Chase is establishing an internal AI lab focused on developing and training proprietary foundation models optimized for capital markets. This signals a shift from vendor dependency toward in-house capability for mission-critical trading and risk infrastructure.",
+    "why_it_matters": "Banks building proprietary foundation models reduce reliance on external AI vendors and gain competitive control over quantitative trading, pricing, and risk strategies—potentially reshaping market structure.",
+    "jargon": [
+      {
+        "term": "Foundation model",
+        "def": "Large pre-trained AI model that learns broad patterns from massive data, then adapted for specific tasks like trading or fraud detection."
+      }
+    ],
     "source": {
-      "name": "Bloomberg · 2026-12-05",
-      "url": "https://www.bloomberg.com/news/articles/2026-12-05-fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
+      "name": "Bloomberg · 2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3"
     }
   },
   {
-    "id": "2026-12-05-regulation-china-hackers-us-agencies",
-    "category": "regulation",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-05T17:53:31Z",
-    "headline": "China-linked hackers exploited AI in breaches of US agencies, New York Times reports",
-    "plain_english": "Chinese state-sponsored actors deployed AI-powered tools in confirmed intrusions against multiple US government agencies. Attacks demonstrate operational maturity of adversary AI tactics.",
-    "why_it_matters": "BFSI sector faces elevated risk from sophisticated state actors now equipped with AI-assisted reconnaissance and lateral movement. OCC likely to mandate AI-specific incident response protocols.",
+    "id": "2026-12-09-mollie-nvidia-fraud-detection",
+    "category": "deployment",
+    "jurisdiction": "EU",
+    "severity": "med",
+    "published_at": "2026-12-09T14:39:00.000Z",
+    "headline": "European fintech Mollie achieves 27% improvement in card fraud detection using proprietary AI model",
+    "plain_english": "Mollie, an EU payment processor, partnered with Nvidia to build a proprietary AI model that lifts fraud detection accuracy by 27 percentage points. The model is now live on its platform handling merchant transactions across Europe.",
+    "why_it_matters": "27% fraud-detection lift is material to margin recovery at scale; validates that bespoke AI models for payments outperform one-size-fits-all tools, setting a benchmark others will chase.",
     "source": {
-      "name": "Reuters · 2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR"
+      "name": "Finextra · 2026-12-09",
+      "url": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
     }
   },
   {
@@ -307,51 +341,18 @@
     }
   },
   {
-    "id": "2026-12-02-wired-local-ai-deployment",
-    "category": "deployment",
-    "jurisdiction": "Global",
+    "id": "2026-12-09-slice-india-100m-ai",
+    "category": "vendor",
+    "jurisdiction": "IN",
     "severity": "med",
-    "published_at": "2026-12-02T11:00:00Z",
-    "headline": "Local AI models address privacy, security, and control concerns in regulated enterprises",
-    "plain_english": "Wired reports growing adoption of on-premise and local AI model execution—running inference and fine-tuning workloads entirely within corporate networks rather than via cloud APIs. Banks and fintech are testing this to eliminate external hack surfaces, avoid regulatory cross-border data flows, and retain model custody.",
-    "why_it_matters": "On-premise AI deployment reduces third-party dependency risk and simplifies data residency compliance (GDPR, MAS, PRA). However, it trades cloud cost efficiency for infrastructure capex and operational complexity—a hidden cost that may favor larger institutions and slow smaller fintech adoption.",
-    "jargon": [
-      {
-        "term": "on-premise inference",
-        "def": "Running AI model predictions within your own servers/network, not via external cloud API, so data never leaves your control"
-      },
-      {
-        "term": "data residency",
-        "def": "Regulatory requirement that customer/transaction data stay physically within specific countries or regions"
-      }
-    ],
+    "published_at": "2026-12-09T14:05:00.000Z",
+    "headline": "Indian fintech Slice secures $100 million to accelerate AI and cybersecurity infrastructure",
+    "plain_english": "Slice, an India-based fintech, raised $100M to build out AI capabilities and strengthen cybersecurity defenses. The funding reflects investor confidence in AI-first financial services in emerging markets.",
+    "why_it_matters": "Major fintech capital flowing to AI + security in India signals institutional momentum for localized LLM and fraud-defense stacks in a 1.4B-person market with thin legacy bank coverage.",
+    "amount": "$100M",
     "source": {
-      "name": "Wired · 2026-12-02",
-      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
-    }
-  },
-  {
-    "id": "2026-12-01-aws-financial-services-ai-deployment",
-    "category": "deployment",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-12-01T00:01:00Z",
-    "headline": "AWS launches pre-built AI workplace for financial services workflows",
-    "plain_english": "Amazon Web Services released a financial services industry catalogue for Quick AI, bundling pre-built plugins, agents, and connectors to domain-specific data. Enables rapid deployment of AI assistants for banking, trading, compliance, and risk workflows without custom integration.",
-    "why_it_matters": "Lowers barrier to AI adoption for mid-market and regional banks; accelerates shift from custom AI builds to vendor-managed platforms; creates new competitive pressure on incumbent BFSI software providers (e.g., Temenos, Fiserv).",
-    "jargon": [
-      {
-        "term": "Agent",
-        "def": "An AI system that can perceive its environment, reason over data, and take actions (like querying databases or triggering workflows) with minimal human intervention."
-      },
-      {
-        "term": "Connector",
-        "def": "A pre-built integration module that links an AI system to external data sources or services (e.g., market data feeds, customer systems) without custom coding."
-      }
-    ],
-    "source": {
-      "name": "Finextra · 2026-12-01",
-      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+      "name": "Finextra · 2026-12-09",
+      "url": "https://www.finextra.com/newsarticle/48875/indias-slice-raises-100m?utm_medium=rssfinextra&utm_source=finextrafeed"
     }
   },
   {
@@ -497,18 +498,37 @@
     }
   },
   {
-    "id": "2026-12-03-aikido-valuation-4b",
-    "category": "vendor",
-    "jurisdiction": "EU",
+    "id": "2026-12-09-white-house-ai-security-roundtable",
+    "category": "shift",
+    "jurisdiction": "US",
     "severity": "med",
-    "published_at": "2026-12-03T16:27:49Z",
-    "headline": "Aikido cybersecurity startup valued at $4B after quadrupling valuation in one year",
-    "plain_english": "European cybersecurity startup Aikido reached a $4 billion valuation (up from ~$1B) amid 400% revenue growth to ~$100M in 10 months, becoming Europe's most valuable cybersecurity firm.",
-    "why_it_matters": "Validates enterprise demand for AI-driven threat detection; signals 2026 fintech infra security spending accelerated; comparable valuations (CrowdStrike ~$80B) suggest Aikido has pricing power with BFSI.",
-    "amount": "$4B",
+    "published_at": "2026-12-09T14:35:28.000Z",
+    "headline": "JPMorgan, Goldman Sachs CEOs join White House AI security roundtable with Vice President Vance",
+    "plain_english": "Jamie Dimon (JPMorgan) and David Solomon (Goldman Sachs) are attending a White House AI security roundtable convened by Vice President JD Vance and former SEC Chair Jay Clayton. The meeting signals formal executive-branch engagement with BFSI on AI governance and national security.",
+    "why_it_matters": "Direct BFSI CEO participation in White House AI security discussions suggests imminent policy moves on AI guardrails, vendor vetting, or data-access rules; expect follow-on regulation or executive orders within weeks.",
     "source": {
-      "name": "TechCrunch · 2026-12-03",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+      "name": "CNBC · 2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html"
+    }
+  },
+  {
+    "id": "2026-12-09-agentic-ai-ownership-accountability",
+    "category": "shift",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-09T14:00:00.000Z",
+    "headline": "Build-vs.-buy debate on agentic AI misses real issue: operational accountability and business-team ownership",
+    "plain_english": "In banking and insurance, the pivotal question on agentic AI is not vendor selection, but governance: who is accountable when an AI agent makes a material decision? Taktile's CEO argues business teams must own agent behavior alongside engineering.",
+    "why_it_matters": "Accountability ambiguity exposes firms to regulatory liability and operational failure; institutions must shift from engineering-led deployments to hybrid business-engineering teams with clear decision ownership and audit trails.",
+    "jargon": [
+      {
+        "term": "Agent",
+        "def": "AI system that autonomously takes actions (e.g., approving loans, trading, managing claims) based on inputs, not just responding to queries."
+      }
+    ],
+    "source": {
+      "name": "Tearsheet · 2026-12-09",
+      "url": "https://tearsheet.co/ai-innovation/build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue/?utm_source=rss&utm_medium=rss&utm_campaign=build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue"
     }
   },
   {
@@ -634,40 +654,6 @@
     }
   },
   {
-    "id": "2026-12-06-healthcare-cyberattacks-patient-data",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-06T06:00:01.000Z",
-    "headline": "Healthcare cyberattacks expose sensitive patient data despite operational continuity",
-    "plain_english": "Coordinated attacks on drugmakers and IVF clinics this year show hackers routinely exfiltrate records even when systems stay operational—a pattern mirrored in BFSI. Signals that defensive posture alone is insufficient; adversaries now prioritize data theft over disruption.",
-    "why_it_matters": "BFSI and fintech firms face similar attack profiles. Rising data-exfiltration-focused breaches (vs. downtime-focused ransomware) demand zero-trust and behavioral AI monitoring; legacy incident-response playbooks built on availability-first thinking become obsolete.",
-    "jargon": [
-      {
-        "term": "data exfiltration",
-        "def": "Attackers copy sensitive records while keeping systems running, evading traditional breach detection focused on outages."
-      }
-    ],
-    "source": {
-      "name": "CNBC · 2026-12-06",
-      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
-    }
-  },
-  {
-    "id": "2026-12-05-shift-hcltech-ai-labs-1000-assignments",
-    "category": "shift",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-12-05T07:18:33Z",
-    "headline": "HCLTech AI Labs hits 1,000 live assignments; C-suite engagement drives shift from pilot to scaled production",
-    "plain_english": "HCLTech reports 1,000+ active AI consulting engagements with CEOs and CFOs now directly engaged; signals transition from isolated PoCs to enterprise-critical AI deployments across BFSI clients.",
-    "why_it_matters": "C-suite involvement accelerates AI-to-production cycles; indicates large BFSI players (likely Tier-1 banks, insurers) moving past hype into accountability; sets new bar for competing system integrators.",
-    "source": {
-      "name": "varindia · 2026-12-05",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjFwdEZSTTN0bmFzaWQwcmFzV29FQ3ExQXB4eDMyUkpDNjk0OEJ2eUlqRmxOeWlQWnhQZWRIcGMyd0xPZm1aNW1WNXNaZXhBRTZOTUM0NDAyNExZY2hxUUtaRlYwc3RLaU9xRzdpSUx1X3JRMFliX193NjlKNW5ZVDNjSEpOR1Z4Y1FieUN3OGVmTFJrWkRWM0Z1NnA4RF9MZjI1eTF2Zw=="
-    }
-  },
-  {
     "id": "2026-12-05-tool-google-pillowfort-game-ai",
     "category": "tool",
     "jurisdiction": "Global",
@@ -733,30 +719,6 @@
     "source": {
       "name": "GitHub Open Source · 2026-11-14",
       "url": "https://github.com"
-    }
-  },
-  {
-    "id": "2026-11-09-llm-prompt-caching-mcp",
-    "category": "tool",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-09T12:00:00.000Z",
-    "headline": "Prompt caching and Model Context Protocol (MCP) emerge as standard plumbing for enterprise LLM cost reduction",
-    "plain_english": "Prompt caching stores repeated LLM context (e.g., compliance docs, schemas, knowledge bases) in GPU memory so identical prefixes are not re-computed. MCP is an open protocol for LLMs to call external tools (APIs, databases, real-time feeds). Together, they cut inference latency 80% and cost 60% in production BFSI workflows.",
-    "why_it_matters": "Essential technical layer for real-time trading, fraud detection, and underwriting. Banks treating these as table-stakes; early adopters (JPMorgan, Goldman) already baked into agentic systems. OSS implementations in Claude, Llama 2+ accelerate adoption.",
-    "jargon": [
-      {
-        "term": "Prompt caching",
-        "def": "Storing frequently-used context (system instructions, documents) server-side so LLM doesn't re-process them, reducing tokens and latency."
-      },
-      {
-        "term": "Model Context Protocol (MCP)",
-        "def": "Open standard that lets LLMs safely call external APIs, databases, and real-time data sources without embedding credentials or tight coupling."
-      }
-    ],
-    "source": {
-      "name": "Anthropic & Frontier AI Labs · 2026-11-09",
-      "url": "https://www.anthropic.com"
     }
   },
   {
@@ -922,6 +884,36 @@
     }
   },
   {
+    "id": "2026-12-09-fbi-machine-speed-ai-defense",
+    "category": "insight",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-09T13:25:39.000Z",
+    "headline": "FBI warns financial institutions: AI-powered attacks now strike in under three hours",
+    "plain_english": "The FBI's Cyber Division flagged that AI is accelerating attack cycles—hackers can now compromise targets and exfiltrate data in under 180 minutes, forcing banks to shift from manual to automated detection and response at scale.",
+    "why_it_matters": "Sub-three-hour compromise windows eliminate manual triage as a viable defense layer; banks must deploy autonomous agents for threat detection and response, reshaping security ops budgets and architecture.",
+    "stat_value": "<3 hours",
+    "stat_label": "time to compromise with AI-driven attacks",
+    "source": {
+      "name": "CNBC · 2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/fbi-ai-cyberattacks-machine-speed.html"
+    }
+  },
+  {
+    "id": "2026-12-09-fraud-prevention-fundwell-growth",
+    "category": "insight",
+    "jurisdiction": "US",
+    "severity": "low",
+    "published_at": "2026-12-09T14:22:13.000Z",
+    "headline": "Fraud prevention technology unlocks SMB lending scale: Fundwell case study",
+    "plain_english": "Fundwell, a fintech lending platform, scaled onboarding by embedding real-time fraud and document verification into its application flow. Removing friction in the KYC/AML process allowed it to absorb more applicants and move from narrow lending to full-suite financial services.",
+    "why_it_matters": "AI-driven fraud prevention is now a competitive moat in lending—platforms that automate document verification and risk scoring win market share through lower onboarding friction and faster approval cycles.",
+    "source": {
+      "name": "MIT Technology Review · 2026-12-09",
+      "url": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/"
+    }
+  },
+  {
     "id": "2026-12-07-citi-nvidia-target-cut-governance",
     "category": "insight",
     "jurisdiction": "US",
@@ -1056,31 +1048,43 @@
     }
   },
   {
-    "id": "2026-12-04-compute-cost-ai-obstacle",
-    "category": "insight",
+    "id": "2026-12-09-anthropic-code-breaking-restrictions",
+    "category": "frontier",
     "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-12-04T13:00:00Z",
-    "headline": "Compute cost emerges as practical brake on AI agent proliferation",
-    "plain_english": "Despite breakthroughs in AI reasoning and autonomy, the mundane challenge of affording GPU and cloud compute is now a binding constraint on deploying AI agents at scale. This economic friction may prevent the \"runaway AI\" scenarios feared by some and reshape vendor profitability models.",
-    "why_it_matters": "BFSI firms can expect AI infrastructure costs to remain a major budget line through 2027; this favors large banks and cloud-native fintechs over mid-market players, potentially consolidating the competitive landscape in trading, risk modeling, and customer service.",
+    "severity": "high",
+    "published_at": "2026-12-09T14:31:41.000Z",
+    "headline": "Anthropic restricts Claude from helping develop code-breaking and cyberattack methods",
+    "plain_english": "Anthropic announced new guardrails on Claude to block requests for developing or improving tools for breaking code, exploiting vulnerabilities, and launching cyberattacks. The move responds to rising AI-enabled hacking threats targeting financial systems and critical infrastructure.",
+    "why_it_matters": "Frontier labs are now explicitly trading off capability breadth for security—a governance precedent that may pressure other vendors (OpenAI, Google) to match, reshaping the attack surface available to bad actors.",
+    "jargon": [
+      {
+        "term": "Guardrail",
+        "def": "Built-in safety rule that stops an AI model from completing certain requests, e.g., helping write malware or exploit code."
+      }
+    ],
     "source": {
-      "name": "TechCrunch · 2026-12-04",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+      "name": "Anthropic / Multiple outlets · 2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORUVjYlkwVTFjeHVQalBIWU51N2NKNjE5Q3NWTFVkMnhYU3lvbjFhS281MkhINDVrZkllbENuWkRxSnFPS2RSeXFQNmk0U3JvZWpzZS13Q0NIRzVVblJETmFDZzY3LU12djc3dmY2eF9wU0k5dUR1WXFsb1hlTFBHNjRldG9JWW1WY2YtRG9aa3VRa3dkeW81c3ZDMktjdmlaRFhJSGFGbVNzQnU0cklDRXUtSXBOUXRsLUVkSXh4VUFNQ1FLQjZNQXF2QXBlaHQ4UWpfRjRVZGTSAdcBQVVfeXFMUEhsM2ZQd2drUzFhaFJtT25BNExRbHNnaHVQR19zVGpMeUVDREZzR3hNeDZxYmxuNkt6TFdVZTNLM3N0bDltdnAxcm9nczFjSXZkTE1vb29PWGRDbDJuNUxuZUZBWWxaUkdodTk4SXdSYUJNSmNRU2NjQ3NETFZkMUFaUzY0YmtLbU1fTUltTGNxSEl0b2QyaWN2Nl9ua2VzZnF3NHpqNU8wZGFtd3VtVEJzLTVuWHo0akhHcG5FT1RyMXd4b29scVZ2X1Bub2l6UnFPSTl3ZTA"
     }
   },
   {
-    "id": "2026-12-04-ai-toys-ban",
-    "category": "insight",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-12-04T11:00:00Z",
-    "headline": "AI toy market faces delisting and state-level bans ahead of holiday season",
-    "plain_english": "AI-powered toys are being delisted from Amazon and face imminent bans in New York and California due to privacy and safety concerns. Manufacturers are pivoting to elderly care products, signaling a broader market shift away from AI consumer hardware in regulated jurisdictions.",
-    "why_it_matters": "Regulatory skepticism about consumer AI products is tightening; expect similar scrutiny on AI-driven financial advisory tools, robo-advisors, and credit decisioning systems, forcing BFSI to invest in explainability and consent frameworks.",
+    "id": "2026-12-09-google-gemini-minis-agents",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-09T14:46:58.000Z",
+    "headline": "Google launches Gemini 'minis'—lightweight AI agents for work across Microsoft 365, Slack, OpenAI and Anthropic models",
+    "plain_english": "Google released Gemini minis, smaller AI agents designed to operate within Microsoft 365 and Slack. Notably, Google will interoperate with models from OpenAI and Anthropic, signaling a shift from closed ecosystems toward agent-agnostic workplace integration.",
+    "why_it_matters": "Multi-model agent interoperability in enterprise workflows breaks Google's historical vendor lock-in; enterprises can now mix-and-match models for compliance, cost, or capability without rearchitecting, accelerating agentic adoption in finance.",
+    "jargon": [
+      {
+        "term": "Agent",
+        "def": "AI system that autonomously takes actions (e.g., booking a meeting, pulling data, generating reports) based on user intent, rather than just answering questions."
+      }
+    ],
     "source": {
-      "name": "Wired · 2026-12-04",
-      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+      "name": "CNBC · 2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/google-gemini-minis-ai-agents.html"
     }
   },
   {
@@ -1206,40 +1210,6 @@
     "source": {
       "name": "Fortune · 2026-12-06",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDFUMDJfUXVkc295dGNvSHVXZ3Q0QlRGeHZINVB3c1lFQmg2MjdXbkk4cXJOelliWHd6c2w2aml2cFlsbEJlZ2tWWGdwNWFrWGFUZlNFZDdoSWYwbVdxWlVZeEtvNEFKRUtFeHpRSG5IMWRkOGc0Uy1nMHB2TTFjdmZzeGJWeU9vR2dwMkhnaHA2V0Y5NE9KQWZja1VkODlFWEtyVGJweGNKeHRJd0Q3WG42YWdOU2J5eVJlejZxbF8zZw"
-    }
-  },
-  {
-    "id": "2026-12-06-deepseek-cyberattack-model-limits",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-12-06T09:55:29.000Z",
-    "headline": "DeepSeek considers limiting most powerful models after cyberattacks",
-    "plain_english": "Chinese AI lab DeepSeek may restrict access to its strongest models due to ongoing cyberattacks, potentially narrowing availability of a key open-weight alternative to US frontier labs. Move signals security-driven capacity trade-offs in competitive AI race.",
-    "why_it_matters": "If DeepSeek throttles top-tier models, it weakens non-US AI supply chain; BFSI teams relying on open alternatives for compliance or cost reasons lose optionality and may fall back to US vendors.",
-    "source": {
-      "name": "WSJ · 2026-12-06",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ"
-    }
-  },
-  {
-    "id": "2026-12-05-frontier-openai-anthropic-crypto-weakness",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-12-05T20:22:40Z",
-    "headline": "OpenAI and Anthropic identify cryptography vulnerabilities; no immediate threat flagged",
-    "plain_english": "OpenAI and Anthropic released joint findings on weaknesses in encryption systems that caught federal security attention. Both firms say the vulnerabilities pose no immediate operational risk but warrant accelerated system overhauls.",
-    "why_it_matters": "If AI systems can expose crypto flaws at scale, financial infrastructure relying on current encryption faces longer-term redesign pressure. Regulators will demand timeline clarity.",
-    "jargon": [
-      {
-        "term": "Post-quantum cryptography",
-        "def": "Encryption algorithms resistant to attacks by quantum computers; industry standard shift expected within 5–10 years."
-      }
-    ],
-    "source": {
-      "name": "TechCrunch · 2026-12-05",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
   },
   {
@@ -1606,6 +1576,193 @@
     "source": {
       "name": "WSJ · 2026-11-25",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNVZEZVVpM2pKb2t2dDktNWRNZ2xTXzc5aUN3SjNzM1dRbGRHUkZoYjFJY2hRaGZCd1dsNGNXckIxOWg1el9oZnhVVjRNSlpwcjJFLTQxSzZqSFZ1bVZGczJWR2RTT1BUU3BLenB0amhsQWFqRlJWNlNTdkR0dGRlcmNzWDg0R19lMDVwQ2lUdVF5YTQ0SnZKWElqbGwwa3VIemV3WDhVWEpiQQ"
+    }
+  },
+  {
+    "id": "2026-12-05-regulation-fbi-ai-cyberattacks",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-05T17:27:40Z",
+    "headline": "FBI warns AI is automating cyberattacks on US targets; global hacking campaign underway",
+    "plain_english": "FBI issued alert that adversaries are using AI to accelerate and scale breaches against US agencies and critical infrastructure. China-linked hackers have already exploited AI-powered techniques in documented intrusions.",
+    "why_it_matters": "BFSI firms must audit AI-assisted threat detection and assume adversaries have equivalent or better AI tooling. Compliance teams should expect OCC/Fed guidance on AI-augmented breach scenarios within Q1 2027.",
+    "source": {
+      "name": "Bloomberg · 2026-12-05",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-05-fbi-warns-ai-is-helping-hackers-automate-attacks-on-us-targets"
+    }
+  },
+  {
+    "id": "2026-12-05-regulation-china-hackers-us-agencies",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-05T17:53:31Z",
+    "headline": "China-linked hackers exploited AI in breaches of US agencies, New York Times reports",
+    "plain_english": "Chinese state-sponsored actors deployed AI-powered tools in confirmed intrusions against multiple US government agencies. Attacks demonstrate operational maturity of adversary AI tactics.",
+    "why_it_matters": "BFSI sector faces elevated risk from sophisticated state actors now equipped with AI-assisted reconnaissance and lateral movement. OCC likely to mandate AI-specific incident response protocols.",
+    "source": {
+      "name": "Reuters · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR"
+    }
+  },
+  {
+    "id": "2026-12-02-wired-local-ai-deployment",
+    "category": "deployment",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-02T11:00:00Z",
+    "headline": "Local AI models address privacy, security, and control concerns in regulated enterprises",
+    "plain_english": "Wired reports growing adoption of on-premise and local AI model execution—running inference and fine-tuning workloads entirely within corporate networks rather than via cloud APIs. Banks and fintech are testing this to eliminate external hack surfaces, avoid regulatory cross-border data flows, and retain model custody.",
+    "why_it_matters": "On-premise AI deployment reduces third-party dependency risk and simplifies data residency compliance (GDPR, MAS, PRA). However, it trades cloud cost efficiency for infrastructure capex and operational complexity—a hidden cost that may favor larger institutions and slow smaller fintech adoption.",
+    "jargon": [
+      {
+        "term": "on-premise inference",
+        "def": "Running AI model predictions within your own servers/network, not via external cloud API, so data never leaves your control"
+      },
+      {
+        "term": "data residency",
+        "def": "Regulatory requirement that customer/transaction data stay physically within specific countries or regions"
+      }
+    ],
+    "source": {
+      "name": "Wired · 2026-12-02",
+      "url": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/"
+    }
+  },
+  {
+    "id": "2026-12-01-aws-financial-services-ai-deployment",
+    "category": "deployment",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-12-01T00:01:00Z",
+    "headline": "AWS launches pre-built AI workplace for financial services workflows",
+    "plain_english": "Amazon Web Services released a financial services industry catalogue for Quick AI, bundling pre-built plugins, agents, and connectors to domain-specific data. Enables rapid deployment of AI assistants for banking, trading, compliance, and risk workflows without custom integration.",
+    "why_it_matters": "Lowers barrier to AI adoption for mid-market and regional banks; accelerates shift from custom AI builds to vendor-managed platforms; creates new competitive pressure on incumbent BFSI software providers (e.g., Temenos, Fiserv).",
+    "jargon": [
+      {
+        "term": "Agent",
+        "def": "An AI system that can perceive its environment, reason over data, and take actions (like querying databases or triggering workflows) with minimal human intervention."
+      },
+      {
+        "term": "Connector",
+        "def": "A pre-built integration module that links an AI system to external data sources or services (e.g., market data feeds, customer systems) without custom coding."
+      }
+    ],
+    "source": {
+      "name": "Finextra · 2026-12-01",
+      "url": "https://www.finextra.com/newsarticle/48836/aws-launches-specialised-ai-for-financial-services?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+  },
+  {
+    "id": "2026-12-03-aikido-valuation-4b",
+    "category": "vendor",
+    "jurisdiction": "EU",
+    "severity": "med",
+    "published_at": "2026-12-03T16:27:49Z",
+    "headline": "Aikido cybersecurity startup valued at $4B after quadrupling valuation in one year",
+    "plain_english": "European cybersecurity startup Aikido reached a $4 billion valuation (up from ~$1B) amid 400% revenue growth to ~$100M in 10 months, becoming Europe's most valuable cybersecurity firm.",
+    "why_it_matters": "Validates enterprise demand for AI-driven threat detection; signals 2026 fintech infra security spending accelerated; comparable valuations (CrowdStrike ~$80B) suggest Aikido has pricing power with BFSI.",
+    "amount": "$4B",
+    "source": {
+      "name": "TechCrunch · 2026-12-03",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/"
+    }
+  },
+  {
+    "id": "2026-12-06-healthcare-cyberattacks-patient-data",
+    "category": "shift",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-06T06:00:01.000Z",
+    "headline": "Healthcare cyberattacks expose sensitive patient data despite operational continuity",
+    "plain_english": "Coordinated attacks on drugmakers and IVF clinics this year show hackers routinely exfiltrate records even when systems stay operational—a pattern mirrored in BFSI. Signals that defensive posture alone is insufficient; adversaries now prioritize data theft over disruption.",
+    "why_it_matters": "BFSI and fintech firms face similar attack profiles. Rising data-exfiltration-focused breaches (vs. downtime-focused ransomware) demand zero-trust and behavioral AI monitoring; legacy incident-response playbooks built on availability-first thinking become obsolete.",
+    "jargon": [
+      {
+        "term": "data exfiltration",
+        "def": "Attackers copy sensitive records while keeping systems running, evading traditional breach detection focused on outages."
+      }
+    ],
+    "source": {
+      "name": "CNBC · 2026-12-06",
+      "url": "https://www.cnbc.com/2026/12/06/cyber-attacks-health-pharma-patients.html"
+    }
+  },
+  {
+    "id": "2026-12-05-shift-hcltech-ai-labs-1000-assignments",
+    "category": "shift",
+    "jurisdiction": "APAC",
+    "severity": "med",
+    "published_at": "2026-12-05T07:18:33Z",
+    "headline": "HCLTech AI Labs hits 1,000 live assignments; C-suite engagement drives shift from pilot to scaled production",
+    "plain_english": "HCLTech reports 1,000+ active AI consulting engagements with CEOs and CFOs now directly engaged; signals transition from isolated PoCs to enterprise-critical AI deployments across BFSI clients.",
+    "why_it_matters": "C-suite involvement accelerates AI-to-production cycles; indicates large BFSI players (likely Tier-1 banks, insurers) moving past hype into accountability; sets new bar for competing system integrators.",
+    "source": {
+      "name": "varindia · 2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTjFwdEZSTTN0bmFzaWQwcmFzV29FQ3ExQXB4eDMyUkpDNjk0OEJ2eUlqRmxOeWlQWnhQZWRIcGMyd0xPZm1aNW1WNXNaZXhBRTZOTUM0NDAyNExZY2hxUUtaRlYwc3RLaU9xRzdpSUx1X3JRMFliX193NjlKNW5ZVDNjSEpOR1Z4Y1FieUN3OGVmTFJrWkRWM0Z1NnA4RF9MZjI1eTF2Zw=="
+    }
+  },
+  {
+    "id": "2026-12-04-compute-cost-ai-obstacle",
+    "category": "insight",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-04T13:00:00Z",
+    "headline": "Compute cost emerges as practical brake on AI agent proliferation",
+    "plain_english": "Despite breakthroughs in AI reasoning and autonomy, the mundane challenge of affording GPU and cloud compute is now a binding constraint on deploying AI agents at scale. This economic friction may prevent the \"runaway AI\" scenarios feared by some and reshape vendor profitability models.",
+    "why_it_matters": "BFSI firms can expect AI infrastructure costs to remain a major budget line through 2027; this favors large banks and cloud-native fintechs over mid-market players, potentially consolidating the competitive landscape in trading, risk modeling, and customer service.",
+    "source": {
+      "name": "TechCrunch · 2026-12-04",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/"
+    }
+  },
+  {
+    "id": "2026-12-04-ai-toys-ban",
+    "category": "insight",
+    "jurisdiction": "US",
+    "severity": "low",
+    "published_at": "2026-12-04T11:00:00Z",
+    "headline": "AI toy market faces delisting and state-level bans ahead of holiday season",
+    "plain_english": "AI-powered toys are being delisted from Amazon and face imminent bans in New York and California due to privacy and safety concerns. Manufacturers are pivoting to elderly care products, signaling a broader market shift away from AI consumer hardware in regulated jurisdictions.",
+    "why_it_matters": "Regulatory skepticism about consumer AI products is tightening; expect similar scrutiny on AI-driven financial advisory tools, robo-advisors, and credit decisioning systems, forcing BFSI to invest in explainability and consent frameworks.",
+    "source": {
+      "name": "Wired · 2026-12-04",
+      "url": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/"
+    }
+  },
+  {
+    "id": "2026-12-06-deepseek-cyberattack-model-limits",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "high",
+    "published_at": "2026-12-06T09:55:29.000Z",
+    "headline": "DeepSeek considers limiting most powerful models after cyberattacks",
+    "plain_english": "Chinese AI lab DeepSeek may restrict access to its strongest models due to ongoing cyberattacks, potentially narrowing availability of a key open-weight alternative to US frontier labs. Move signals security-driven capacity trade-offs in competitive AI race.",
+    "why_it_matters": "If DeepSeek throttles top-tier models, it weakens non-US AI supply chain; BFSI teams relying on open alternatives for compliance or cost reasons lose optionality and may fall back to US vendors.",
+    "source": {
+      "name": "WSJ · 2026-12-06",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOY0ZnNlJ5Q3ZqQ05QNnNtZ3Bma1EzYTBKZE96aGMtb2tqcDVzV3JJZmEzbDdqMTlDX21DRHl0NUpOT29RZEFGbjZ0aUVSeHVHcloxT0RJbHlhellSaTlTM2lXd3lxb2ZuMkYzVGxQYlRJZmxseXFrUTlmazdYSmxLbW53SlZXUDBrd18xOWdYaWVhSS1YQzM0ZGhzQ1llRWJKYVZ2OQ"
+    }
+  },
+  {
+    "id": "2026-12-05-frontier-openai-anthropic-crypto-weakness",
+    "category": "frontier",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-05T20:22:40Z",
+    "headline": "OpenAI and Anthropic identify cryptography vulnerabilities; no immediate threat flagged",
+    "plain_english": "OpenAI and Anthropic released joint findings on weaknesses in encryption systems that caught federal security attention. Both firms say the vulnerabilities pose no immediate operational risk but warrant accelerated system overhauls.",
+    "why_it_matters": "If AI systems can expose crypto flaws at scale, financial infrastructure relying on current encryption faces longer-term redesign pressure. Regulators will demand timeline clarity.",
+    "jargon": [
+      {
+        "term": "Post-quantum cryptography",
+        "def": "Encryption algorithms resistant to attacks by quantum computers; industry standard shift expected within 5–10 years."
+      }
+    ],
+    "source": {
+      "name": "TechCrunch · 2026-12-05",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/"
     }
   },
   {
@@ -3632,20 +3789,6 @@
     "source": {
       "name": "The New York Times · 2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ0ZENzdyVk5TQkMwN05tS3VmQXVZOUo1c2g5LTRQenB1RzB1RFo4OTdTdDA3XzRPZEFpLS1PRUZRQWw1NXhmZlZZNWU2NkdJQWFEUlhOZkppQW9YRHFVUzNOVFBkNnlZdmpkVDNwTFRadG5Cd1I3RmR3VXNTYnZ6Yi15VEszSUxKVnZrenExMm1HekZf"
-    }
-  },
-  {
-    "id": "2026-11-09-small-biz-ai-no-employees",
-    "category": "learner",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-09T14:27:45.000Z",
-    "headline": "What is 'solopreneur' vs. 'AI-augmented indie operator'? Why startup formation spiked in 2026",
-    "plain_english": "A solopreneur is a one-person business founder. An AI-augmented operator uses LLMs, agents, and automation tools to handle finance, marketing, design, and ops tasks that would normally require hiring. 2026 saw boom in zero-employee ventures because frontier AI now handles $50K/year workflows at $20/month SaaS cost.",
-    "why_it_matters": "For BFSI: massive TAM shift in small-biz lending, invoice financing, and payroll. Banks pursuing SME segments must now compete with AI-native fintechs (like Stripe, Mercury) that natively understand solopreneurs' zero-headcount, high-cash-volatility model.",
-    "source": {
-      "name": "CNBC · 2026-11-09",
-      "url": "https://www.cnbc.com/2026/11/07/americas-new-no-employee-small-business-owners-start-hot-in-ai-era.html"
     }
   },
   {
@@ -6929,26 +7072,6 @@
     }
   },
   {
-    "id": "2026-11-09-nvidia-jensen-huang-foreign-intelligence",
-    "category": "trending",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-09T13:46:19.000Z",
-    "headline": "Nvidia board launches independent investigation after CEO Jensen Huang targeted by alleged Chinese foreign intelligence operation",
-    "plain_english": "Nvidia's board announced a probe into whether CEO Huang was targeted by a foreign intelligence effort linked to alleged Chinese espionage. Reports claim a woman connected to Huang pitched AI chip deals to investors; Nvidia stock fell 5% on news. SEC, DOJ scrutiny expected.",
-    "why_it_matters": "Highest-profile nexus of US AI vendor leadership + geopolitical risk + capital markets impact. Likely to trigger congressional hearings on AI supply-chain security, export controls, and board governance—affecting M&A, hiring, and Nvidia's regulatory standing for years.",
-    "jargon": [
-      {
-        "term": "Foreign intelligence effort",
-        "def": "Coordinated attempt by a nation-state to gather proprietary/strategic information through social engineering, espionage, or influence operations."
-      }
-    ],
-    "source": {
-      "name": "CNBC · 2026-11-09",
-      "url": "https://www.cnbc.com/2026/11/09/nvidia-jensen-huang-chinese-spy-investigation.html"
-    }
-  },
-  {
     "id": "2026-11-13-sec-ai-enforcement-modernization",
     "category": "regulation",
     "jurisdiction": "US",
@@ -7106,20 +7229,6 @@
     "source": {
       "name": "TechCrunch · 2026-11-13",
       "url": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/"
-    }
-  },
-  {
-    "id": "2026-11-09-trending-nvidia-jensen-huang-investigation",
-    "category": "trending",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-09T02:10:30Z",
-    "headline": "Nvidia board launches investigation into CEO Jensen Huang amid espionage allegations",
-    "plain_english": "Nvidia's board has opened an investigation into CEO Jensen Huang after he disclosed to the company that he had been in an intimate relationship with a business executive whom U.S. intelligence identified as a Chinese national. Multiple news outlets report the matter is under review.",
-    "why_it_matters": "Governance and reputational risk at the chip architect supplying AI infrastructure to BFSI globally; any leadership vacuum at Nvidia ripples through enterprise AI deployment timelines. Market monitoring the outcome and potential successor naming.",
-    "source": {
-      "name": "Bloomberg · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeU5sZExFMm9PT0FDekcxMEVUWTFWVEJVNUNBcmx0bFlzNkI2SnZYLWVlanJfdEtxN0lMV1RMZ2lfRHlYVHMwMm05dU1lNlQzS21OQlJwY1J2VThCVUpxZU5hcmxRWE8yTUNaVzlnZzRCTUJUNFFfSERTZ0RQaU9QdmRTMUZ1dEwxVDR5MzFOOXNBVmt4eW0zbHlEaWVRWWdFQUYydXVXWFIxcE5scC05YlZ4ckw1VkNtUDd1UXBGa2I2cjg?oc=5"
     }
   },
   {
@@ -7342,20 +7451,6 @@
     }
   },
   {
-    "id": "2026-11-09-credit-agricole-banco-bpm-merger",
-    "category": "shift",
-    "jurisdiction": "EU",
-    "severity": "med",
-    "published_at": "2026-11-09T13:49:00.000Z",
-    "headline": "Crédit Agricole proposes merger of Italian subsidiary with Banco BPM, reshaping Southern Europe banking",
-    "plain_english": "France's Crédit Agricole announced plans to merge its Italian retail/commercial arm with Banco BPM, creating a top-three Italian bank by deposits. Deal consolidates fragmented Southern European retail banking and signals deeper France–Italy banking integration post-Brexit.",
-    "why_it_matters": "Largest Italian M&A in years; forces ECB/BaFin to re-examine consolidated liquidity, capital, and AI governance across merged entity. Precedent for cross-border EU bank tie-ups amid regulatory pressure to cut non-performing loan ratios and modernize tech stacks.",
-    "source": {
-      "name": "Wall Street Journal · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQkhaZmFuSnhNbHVfUGRnVzFCOGR0RHQ3Tk15bnlqSGtTVE00cnd2ZFpQUGh0OW5uY3RGQmFXTVB4MGN2NGVTbjB3R2NqWmMtRk1xTjdrVG5FZlhMT1kzRGY1cjZGeGpqb1oxR1JKd2NsYkFhT0hQUjJmTEFKamhHUnVoZnl6ZGNsTS1JMmdheVpmWUJYNXBQQzhvRjVCaE44dHlEOUlIYnZBVkNTNWhz"
-    }
-  },
-  {
     "id": "2026-11-10-banks-rein-ai-agent-costs",
     "category": "insight",
     "jurisdiction": "Global",
@@ -7426,26 +7521,6 @@
     }
   },
   {
-    "id": "2026-11-09-apra-ai-pricing-insurance-pools",
-    "category": "regulation",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-11-09T14:00:43.000Z",
-    "headline": "APRA warns AI-driven pricing could exclude high-risk customers from insurance pools",
-    "plain_english": "Australia's prudential regulator (APRA) flagged that algorithmic pricing by insurers using AI may inadvertently push riskier segments out of the market entirely, reducing competition and access. The concern: adverse selection spirals if AI automates exclusion at scale.",
-    "why_it_matters": "Signals emerging regulatory scrutiny of AI's role in systemic insurance market fragmentation; expect similar guidance from FCA, BaFin, and US state regulators within 6 months.",
-    "jargon": [
-      {
-        "term": "Adverse selection",
-        "def": "When high-risk customers exit a market because premiums rise, leaving only low-risk pools—reducing an insurer's diversification and profit margin."
-      }
-    ],
-    "source": {
-      "name": "Insurance Business · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUWRhNEZCd3ZzNnRVQ1pva3FBN3QtVW4xTWtld1NXVk1ZNDF0cDN0WnV6SC1HdnhGVTFmcy1hMlphUXQtX2xTYXB4dzIxTW11X2UwR0xnRVdXcUNIWlN3Qk53 Nl9WSWdxVDM3blBYWFZackJUOG1UNDFqLVBLRzJhemc1WDktNHh4Q2FxSVlMQ25uVmhBbUg1WFVSQl9iZHpIQWdib3NxRXV3ZllkVmJnN1hOeVBKdEJudjdqdTZFS29UeXBpMHNaQ2ItVkw1ek5UVFVv"
-    }
-  },
-  {
     "id": "2026-11-12-deployment-aton-agentsign",
     "category": "deployment",
     "jurisdiction": "APAC",
@@ -7473,22 +7548,6 @@
     "source": {
       "name": "BCG via GovMedia · 2026-11-10",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xOV8tR0hFdElVa29nMDJORGtQY1ZWZ2RkNURfOW85elJRT0xfRDNEcWUtNGhZNkstbXVaOHl3U1J4MGU4TGlDZGtrdjBmS0V3SVUzZGQwcUR4Y1lNakNxdlVFZkQ2bnNUWkR3b3R3"
-    }
-  },
-  {
-    "id": "2026-11-09-jpm-alums-ai-hedge-fund-test",
-    "category": "insight",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-09T13:30:42.000Z",
-    "headline": "JPMorgan alumni-led hedge fund's concentrated AI stock bet faces volatility as mega-cap tech corrections loom",
-    "plain_english": "Former JPMorgan technologists running a hedge fund made oversized bets on AI-adjacent mega-cap stocks (Nvidia, etc.). Recent market swings and the Nvidia CEO scandal expose concentration risk. Pattern mirrors 2021 SPAC frenzy: founder pedigree ≠ market timing or risk management.",
-    "why_it_matters": "Real-time lesson for BFSI: recruitment of top AI talent into hedge funds and fintechs is accelerating, but turnover risk and execution risk remain high. Signals broader flight of quants/engineers from traditional banks to AI-native shops—hollowing bank tech teams.",
-    "stat_value": "Nvidia down ~5%",
-    "stat_label": "on foreign intelligence investigation news",
-    "source": {
-      "name": "Wall Street Journal · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzhlalhpa09sQ25wWmlUb3BNMnFIM1ZKT3JuVU16Y1N5Skk4T3lrT0xCLU5UanBLN0VpUFJ5YkN5SjJGM2xUNzVtYUFqeUZoaldlWFZrRTZOZWo4WVhpeVVZendRUjNOMFlycl9WYWtCV2dtOG1wdXdhNkRxZV94aDZQZ2pDYldlRnhhRjBKNmlNamtLaGZUczItcG16LXU1eGxoOEhKTFVwck1NU2VPT29HUjRYbE5r"
     }
   },
   {
@@ -7595,50 +7654,6 @@
     "source": {
       "name": "Hubbis · 2026-11-10",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNkR2bU1EU3BjdTZTLWVQTmstZ2ZUajZHUUtzZUZPakJKdHgwMFlaU3BwZmczRTNxSEZES3lUc2FoNTFRNE96ZVVsamNYT3V5MmVzeUJ5Sk5sS0NKdlNkWVlWbHotTmxLSG9LaGtaMDBFLTgwV0ljRXdNUXd0bmcxZWlzbEJ6RVVJQ1pCVzdaQjFJQzZiNGFSb2dLV2I"
-    }
-  },
-  {
-    "id": "2026-11-09-automattic-spacefast-low-code-platform",
-    "category": "vendor",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-09T14:00:00.000Z",
-    "headline": "Automattic launches Spacefast, low-code platform to compete with Lovable in AI-assisted app development",
-    "plain_english": "WordPress parent Automattic unveiled Spacefast, a no-code/low-code IDE that uses LLMs to auto-generate web apps from natural-language prompts. Targets small teams and enterprises reducing custom dev cycles. Direct competitor to Lovable, Replit, and Cursor.",
-    "why_it_matters": "Signals accelerating commoditization of junior-level coding. BFSI shops should expect >30% of internal tooling and dashboard work to shift to LLM-assisted platforms within 18 months; headcount pressure on mid-tier developers and QA.",
-    "source": {
-      "name": "TechCrunch · 2026-11-09",
-      "url": "https://techcrunch.com/2026/11/09/automattic-debuts-a-platform-to-deploy-vibe-coding-apps-amid-a-changing-internet/"
-    }
-  },
-  {
-    "id": "2026-11-09-cios-ai-outcomes-focus",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-09T02:14:21Z",
-    "headline": "CIOs tighten focus on measurable AI outcomes as pilot-stage deployments mature",
-    "plain_english": "Enterprise technology leaders are pivoting from experimental AI pilots to demanding concrete ROI metrics and production-grade governance before scaling large language models and automation solutions. Vendor 'AI-washing' is facing heightened scrutiny.",
-    "why_it_matters": "BFSI CIOs will demand proof-of-concept on credit risk modeling, compliance automation, and operations before committing capex. This raises bar for AI vendors pitching to banking and insurance: hand-waving on transformative potential no longer sufficient.",
-    "source": {
-      "name": "WSJ · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVQtTzAwb1p2aEd4STFlUkdMNmh2SFZMVFR2T0xGMl8tcVhhU1czRUpqNFBBU0lnVXRZOFAxWk5kTUUyWUM0ZnFGVGdLam8wNlpZVElmQldwV0pDZTY2elhrZ0V6ZEZpT0xLNGhUNnF5MS1VUEFEaUZyenVaV0dHOERDZTBpRi1rRV9vNW9aeFFPQQ?oc=5"
-    }
-  },
-  {
-    "id": "2026-11-09-wsj-cyber-hackers-ai-advantage",
-    "category": "insight",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-09T01:04:10Z",
-    "headline": "Hackers gaining edge from AI-powered attack tooling; enterprise defenses lag",
-    "plain_english": "Sophisticated threat actors are leveraging AI to automate reconnaissance, social engineering, and exploit delivery at scale; enterprise security teams report detection and response capabilities are falling behind attacker velocity.",
-    "why_it_matters": "BFSI firms face accelerating attack surface: AI-assisted credential stuffing, adversarial ML against fraud models, and synthetic identity fraud. Incident response playbooks built on pre-AI assumptions are becoming obsolete.",
-    "stat_value": "Accelerating gap",
-    "stat_label": "between attacker AI capability and defense automation",
-    "source": {
-      "name": "WSJ · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOb2VLOEtpeld1ZS1wWllUb0l5REtqLUc5SDFRYjZNYVl5N1lWNnpHY0FvcUkxU2Jpa0R6OXBGandubmMzcS1LY1FfZWduc01lYnZSRlBwU2NBZk5oSWY3czhkM3YwNUpUdUJRdDN6MmhtLXBrNWxDdjNEclFjZkQxMGlfUGVnX0QwX3ZKMVg1Sk9LdkJfWE1tbFQ1SGNmenZ4dGUwNmd5Q3IzbnNCTGVDQW9WVWhPcmpLbm5nME1IWTFoNUhjbzVUQ2xxRmE?oc=5"
     }
   },
   {
@@ -7763,62 +7778,6 @@
     "source": {
       "name": "CoinMarketCap · 2026-11-09",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNG5abElrU3pPQlZrVTlmd2JmX3RrUFY0ZlFhT3ZOWHNBcjZtRHhnWE5TVXhQLVNhT3BRbHZqbWt0VUR6T0Q5S1dtTEhzM2hpY2VON2hkbDFGVmY3OGNWbzgyNU5JZW5GX2hyUWN6dVFuTmY2VmtRYU14aXpqcnJQaEx0SnRtMGtqV2pJeVFRdW1LQnowS1AzMnNpdw"
-    }
-  },
-  {
-    "id": "2026-11-09-mit-tech-review-ai-climate-empty-claims",
-    "category": "frontier",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-09T13:15:00.000Z",
-    "headline": "MIT Technology Review publishes UCLA legal expert's critique: AI's climate impact case remains unproven",
-    "plain_english": "Mary Nichols (UCLA Law, ex-California Air Resources Board chair) argues that claims AI will cut emissions are not grounded in empirical evidence. Data centers powering LLMs consume enormous electricity; offsetting claims (carbon credits, renewables) are notional. Greenwashing risk high.",
-    "why_it_matters": "Undermines ESG narratives used by banks and asset managers to justify AI capex and justify to stakeholders. Forces BFSI to decompose AI carbon/emissions accounting separately from sustainability claims—regulatory friction ahead from EU Climate Transition Taxonomy, SEC climate disclosure rules.",
-    "source": {
-      "name": "MIT Technology Review · 2026-11-09",
-      "url": "https://www.technologyreview.com/2026/11/09/1148176/the-download-empty-ai-climate-claims-and-an-nvidia-investigation/"
-    }
-  },
-  {
-    "id": "2026-11-09-alrayan-bank-monument-core-migration",
-    "category": "deployment",
-    "jurisdiction": "UK",
-    "severity": "low",
-    "published_at": "2026-11-09T13:13:46.000Z",
-    "headline": "AlRayan Bank completes UK core banking system migration to Monument Technology platform",
-    "plain_english": "Islamic bank AlRayan moved its UK operations to Monument's cloud-native core banking engine, replacing legacy monolith. Monument handles deposits, lending, payments—modernizing compliance and operational efficiency for Sharia-compliant retail/commercial banking.",
-    "why_it_matters": "Testament to Monument's traction in mid-tier UK BFSI; signals acceleration of cloud core adoption as legacy vendors lose share to API-first platforms that speed regulatory reporting and AI-ready data pipelines.",
-    "source": {
-      "name": "FinTech Futures · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZm1QdFQ1akpFZENUODd2NjRxXzZSVzBlSFFsaHUxOVZKTmlQQUxlR0JwWldFNUUzbzRjZ2NGeW9vLXdTd3AteW1WcDNYMWoyb25BY3dNa1hkSm11c3RKazhsN240SWRrZHhGVFdqTG5UbkxxeUduenU4NmtZNkltS2dfYk5EdjZiNzVwTEJPUElsS0ZWdTkxY09ZSkFKQzRHeklDa1VRaWE"
-    }
-  },
-  {
-    "id": "2026-11-09-npci-ai-blockchain-subsidiary",
-    "category": "deployment",
-    "jurisdiction": "IN",
-    "severity": "med",
-    "published_at": "2026-11-09T02:30:31Z",
-    "headline": "NPCI launches AI and blockchain subsidiary to build financial infrastructure",
-    "plain_english": "India's National Payments Corporation (NPCI), which operates the UPI payment rails, has launched TNGlobal as a dedicated subsidiary focused on AI and blockchain technology development. This signals strategic pivot toward next-gen payment and settlement infrastructure.",
-    "why_it_matters": "NPCI's digital payments infrastructure touches 500M+ Indians; a dedicated AI/blockchain unit suggests major investment in real-time settlement, fraud detection, and cross-border rails—capabilities other central banks are racing to build.",
-    "source": {
-      "name": "TNGlobal · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbG5VWHFLN2VnY1M5a1U4ZEg1cWVHWDZjNlpOMVBxaTdad3B1ZC1feUF1NGlTVWtxb3o2VjQySEFGZy1MZzd4aVVhRUg1Yk9Nb0JpT0NLSHhUYVZlLVE1X0FiTHFjVEZxdmQ0VTJsejFfOS0xZ1pSR1RwSFJHWXBwdA?oc=5"
-    }
-  },
-  {
-    "id": "2026-11-09-openai-cybersecurity-hire-driscoll",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-09T02:18:17Z",
-    "headline": "OpenAI appoints former U.S. Army Secretary Dan Driscoll to lead cybersecurity",
-    "plain_english": "OpenAI has hired Dan Driscoll, former U.S. Secretary of the Army, to a senior cybersecurity role. The move signals increased focus on securing frontier AI systems and government stakeholder confidence.",
-    "why_it_matters": "Hiring ex-military/government security officials reflects AI labs' urgency to build institutional credibility on dual-use risk; BFSI regulators will scrutinize whether frontier labs have adequate governance and insider-threat controls.",
-    "source": {
-      "name": "WSJ · 2026-11-09",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQWmRFM0NiT29ENURKdXhSMjBHaU9MS25FUGd2dnJHeXh6Q2lPd1FpUXpJWHBUU0FpRVdqcnh3QzhuLWZDRlVqRmVVQVIyaWhKdVZ2MFFXU0t5U2EteGNwamMxV0FEUU83WTZpQnFhODA5M3JsdldoaEI4Wjk2dDdpV1owY3lPUU1JS0RuUmJmNUFCa3Q5TE1RLTExX1lKOUpXQlhmTFY2cjVGSDIyWEszWkZOMU5HTW81Q1ktdzhKTktUVU0?oc=5"
     }
   }
 ]
