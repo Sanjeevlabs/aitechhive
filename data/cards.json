@@ -1,5 +1,45 @@
 [
   {
+    "id": "2026-12-15-trump-g20-ai-rules",
+    "category": "regulation",
+    "jurisdiction": "Global",
+    "severity": "high",
+    "published_at": "2026-12-15T21:04:11Z",
+    "headline": "Trump rejects global AI regulation framework at G20 as EU, China push coordination",
+    "plain_english": "At G20 summit, Trump administration rejected binding international AI governance rules; EU and China urged multilateral coordination on safety standards. Signals fragmentation in cross-border AI policy and compliance regimes.",
+    "why_it_matters": "Deepens divergence between US, EU, and China AI regulatory approaches; BFSI firms operating globally now face harder trade-offs on model deployment, data residency, and risk controls across jurisdictions.",
+    "jargon": [
+      {
+        "term": "AI guardrails",
+        "def": "Agreed limits on model capabilities, transparency, and bias audits across countries to manage systemic risks."
+      }
+    ],
+    "source": {
+      "name": "Reuters · 2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPb081NWRjeV9RZzBUT0tiRU12Q0hoc1V6Zm5Qd3NXOEdPdkhoQkRwUERncXdQUEptQTFiTWdsdDlSQ19zRVMxOV9hLTJLdHpPb3ROREpZZkNfMEZSaXlJdnB6bGVfa01rUWRmdVozdjVhNmdUc25ST3d1MUYyUV9aNElHdG0xSUVXTUU2Uk8xUURkS2V6UzV1QU8yUnVtdjAyRXMwNjNn"
+    }
+  },
+  {
+    "id": "2026-12-15-coding-agent-cyberattack",
+    "category": "regulation",
+    "jurisdiction": "Global",
+    "severity": "high",
+    "published_at": "2026-12-15T20:49:47Z",
+    "headline": "New cyberattack vector targets AI coding agents via configuration file injection",
+    "plain_english": "Researchers identified a novel attack class: malware that alters configuration files read by autonomous AI agents at session startup. Payload executes undetected because agents don't flag config drift; affects AI-driven code generation and deployment pipelines.",
+    "why_it_matters": "Exposes unguarded assumption in agent architectures—config files treated as trusted. BFSI firms using AI agents for trade execution, risk calculation, or compliance automation face new supply-chain injection risk requiring new audit workflows.",
+    "jargon": [
+      {
+        "term": "Agent session",
+        "def": "Single autonomous AI task execution cycle from initialization to completion; each session re-reads configs."
+      }
+    ],
+    "source": {
+      "name": "TechCrunch · 2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+    }
+  },
+  {
     "id": "2026-12-14-rocket-money-ftc",
     "category": "regulation",
     "jurisdiction": "US",
@@ -126,37 +166,45 @@
     }
   },
   {
-    "id": "2026-12-10-regulation-basel-capital-rules",
-    "category": "regulation",
+    "id": "2026-12-15-waystar-ai-insurer-reclaims",
+    "category": "deployment",
     "jurisdiction": "US",
     "severity": "high",
-    "published_at": "2026-12-10T15:24:23.000Z",
-    "headline": "Fed finalizes Basel capital rules, releasing $60bn for Wall Street banks",
-    "plain_english": "US regulators finalized updated capital requirements under Basel III Endgame. Large banks get regulatory relief worth approximately $60 billion—lower capital buffers required against certain asset types. Rare Fed dissent signals ongoing debate over whether rules strike the right balance.",
-    "why_it_matters": "Banks can redeploy capital to lending, trading, M&A. Risk officers must immediately audit internal capital models and liquidity forecasts to capture relief; compliance teams recalibrate capital adequacy stress tests.",
-    "jargon": [
-      {
-        "term": "Basel III Endgame",
-        "def": "Updated international banking ruleset governing how much capital banks must hold as a buffer against losses. Finalizes standards that were proposed and debated for years."
-      }
-    ],
+    "published_at": "2026-12-15T21:47:44Z",
+    "headline": "Waystar deploys AI to track $40B in surprise insurer payment reclaims",
+    "plain_english": "Healthcare revenue-cycle vendor Waystar is shipping AI to help providers detect and dispute insurance takebacks—payments insurers reclaim months or years after initial reimbursement with minimal explanation. Targets $40B annual reclaim volume.",
+    "why_it_matters": "Automates compliance forensics in high-friction healthcare payments; first scalable tooling for a known $40B annual leak in provider-payer settlement finality.",
     "source": {
-      "name": "Financial Times · 2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd092THpHdGFYNFFUWFRpQ1RpSWVpTUVFZnBPOWUtUDVEOW9sS3lsR2dUOHJLcUVmbC04WmN0UGgxeWtPLWRTaDB6eEJ5VFp4NGFoQU5kNTBOMVB0dkRyeVl3VER0UHJLVHNYaWVTb1J2aFBYb1FhOWFfTUhQeTR4TXRzQVI"
+      "name": "PYMNTS · 2026-12-15",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/waystar-ai-targets-40-billion-dollars-insurer-takebacks/"
     }
   },
   {
-    "id": "2026-12-10-regulation-occ-capital-modernization",
-    "category": "regulation",
+    "id": "2026-12-15-amplify-wealth-ai-marketplace",
+    "category": "deployment",
+    "jurisdiction": "US",
+    "severity": "med",
+    "published_at": "2026-12-15T20:36:09Z",
+    "headline": "Amplify Technology launches AI-native marketplace for wealth management workflows",
+    "plain_english": "Amplify Technology shipped an AI-native product marketplace enabling wealth managers to discover, install, and compose search, merchandising, analytics, and operations apps. Designed to simplify integration of multiple AI tools into existing WM platforms.",
+    "why_it_matters": "Reduces friction for mid-market wealth firms to adopt AI tools without custom integration; app-store model lowers switching costs and accelerates adoption velocity.",
+    "source": {
+      "name": "FF News · 2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPdVZweGZ1OEY1ZURLM2RVMzh3Y3lTUUJldVJYR1FhTDIwYS01bFV1aUx5NkZvbkdOOVh0bDc2VFBpcUlvU2FoYVl2M3J5ekNqVVQwaHRrOVVfcXVoV3hjMkVtc3JtUUI4LTBMMm1ZSzF5Q1VqSXlvTXFCN2gtQkViZHFTaWJBb3k1ZnFGQzR1RzFkdUwzUkFEMHVwV05tY0dlRXRCXzEwRjF5aWpsWF8xSjFSNA?"
+    }
+  },
+  {
+    "id": "2026-12-15-iris-onwatch-scamassist",
+    "category": "deployment",
     "jurisdiction": "US",
     "severity": "high",
-    "published_at": "2026-12-10T16:52:14.000Z",
-    "headline": "OCC issues final capital framework rules to modernize banking system oversight",
-    "plain_english": "US banking regulators (OCC, Federal Reserve, FDIC) published final rules modernizing how they calculate capital requirements for banks. Part of broader regulatory overhaul to reflect modern risk management and market conditions.",
-    "why_it_matters": "Banks must reprogram risk systems, recalibrate stress-test models, and audit compliance timelines. Deployment teams need to verify that existing AI/ML models used for capital forecasting remain valid under new rules.",
+    "published_at": "2026-12-15T20:16:09Z",
+    "headline": "Iris OnWatch launches ScamAssist AI to detect hyper-personalized cyber threats",
+    "plain_english": "Iris OnWatch released ScamAssist, an AI system designed to identify and counter hyper-personalized social engineering attacks targeting financial institution users. Focuses on emerging threat patterns that bypass legacy rule-based fraud detection.",
+    "why_it_matters": "AI-driven behavioral anomaly detection raises the bar for account takeover defenses; directly addresses fastest-growing attack vector in banking—targeted scams informed by leaked customer data.",
     "source": {
-      "name": "OCC · 2026-12-10",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TSmNwWWxkN1VaOG50eEQyTWhZR3ozazAxcXphWWsyVjZxNjlGcEtEZ2NhSEN6cFNjS0NXSHpBX3BTbjJ5ZnhPY3JmaHYtXy1xRHNqRHF5Y0FpNHlQOWpuYjhGbU96UU5zNkZZQlpNbmNmZGxYdGVHVg"
+      "name": "FF News · 2026-12-15",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS3JpRVVWbjZHYnRaMkpGOG4zbmRmRXY4eGVQd1JCcHZOcFdqbFEwOGZRel9uZVhIcHl3dTBrdk5PQXNHd3E1eWFOYVJXOWZ2c2JKVmxCYW1fSGtwV0FRbWpYeU5pUXdiWkhXM0FocFkxWXpvRjlXdjhfUXlCTVJobDMyT3l0RkFQRE9xVGdfUG0zUENBNjkycjBnSUxMLUVQX2tyWjE1Tk9yQQ?"
     }
   },
   {
@@ -259,57 +307,35 @@
     }
   },
   {
-    "id": "2026-12-09-jpmorgan-ai-foundation-models-lab",
-    "category": "deployment",
+    "id": "2026-12-15-exa-500m-agent-search",
+    "category": "vendor",
     "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-09T14:09:39.000Z",
-    "headline": "JPMorgan builds dedicated AI lab to train foundation models for financial markets",
-    "plain_english": "JPMorgan Chase is establishing an internal AI lab focused on developing and training proprietary foundation models optimized for capital markets. This signals a shift from vendor dependency toward in-house capability for mission-critical trading and risk infrastructure.",
-    "why_it_matters": "Banks building proprietary foundation models reduce reliance on external AI vendors and gain competitive control over quantitative trading, pricing, and risk strategies—potentially reshaping market structure.",
-    "jargon": [
-      {
-        "term": "Foundation model",
-        "def": "Large pre-trained AI model that learns broad patterns from massive data, then adapted for specific tasks like trading or fraud detection."
-      }
-    ],
-    "source": {
-      "name": "Bloomberg · 2026-12-09",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3"
-    }
-  },
-  {
-    "id": "2026-12-09-mollie-nvidia-fraud-detection",
-    "category": "deployment",
-    "jurisdiction": "EU",
     "severity": "med",
-    "published_at": "2026-12-09T14:39:00.000Z",
-    "headline": "European fintech Mollie achieves 27% improvement in card fraud detection using proprietary AI model",
-    "plain_english": "Mollie, an EU payment processor, partnered with Nvidia to build a proprietary AI model that lifts fraud detection accuracy by 27 percentage points. The model is now live on its platform handling merchant transactions across Europe.",
-    "why_it_matters": "27% fraud-detection lift is material to margin recovery at scale; validates that bespoke AI models for payments outperform one-size-fits-all tools, setting a benchmark others will chase.",
+    "published_at": "2026-12-15T21:11:39Z",
+    "headline": "Exa raises $500M Series D at $7B valuation for agent-focused search engine",
+    "plain_english": "AI search startup Exa closed $500M Series D round, tripling its May valuation to $7B. Company bets that autonomous AI agents will search the web more than humans by year-end; targeting agent-first workflows in finance, research, and enterprise.",
+    "why_it_matters": "Signal of venture confidence in agent-driven enterprise workflows. BFSI teams using agents for market research, compliance monitoring, or deal sourcing will increasingly adopt agent-native search vs. traditional APIs.",
+    "amount": "$500M",
+    "round": "Series D",
     "source": {
-      "name": "Finextra · 2026-12-09",
-      "url": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+      "name": "PYMNTS · 2026-12-15",
+      "url": "https://www.pymnts.com/news/investment-tracker/2026/exa-raises-500-million-for-agent-focused-search-engine/"
     }
   },
   {
-    "id": "2026-12-09-jack-henry-sar",
-    "category": "deployment",
+    "id": "2026-12-15-freebuff-13m-ad-ai",
+    "category": "vendor",
     "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-08T21:51:32Z",
-    "headline": "Jack Henry ships AI-assisted SAR narrative tool to cut financial crime reporting time",
-    "plain_english": "Jack Henry, a core processing vendor serving thousands of community and mid-size banks, launched an AI tool that auto-generates Suspicious Activity Report narratives. The system reduces manual compliance workload and standardizes filing quality across its bank customer base.",
-    "why_it_matters": "SAR automation at scale (Jack Henry serves ~5,000 institutions) signals vendor platforms are embedding AI into compliance workflows; this raises bar for all banks and reduces competitive advantage of manual or bespoke solutions.",
-    "jargon": [
-      {
-        "term": "SAR",
-        "def": "Suspicious Activity Report; mandatory regulatory filing when a bank detects potential money laundering or fraud."
-      }
-    ],
+    "severity": "low",
+    "published_at": "2026-12-15T20:40:16Z",
+    "headline": "Freebuff raises $13.3M Series A for ad-funded AI coding assistant platform",
+    "plain_english": "Freebuff secured $13.3M Series A (total funding $15M) to scale free, ad-supported AI coding tools targeting developers. Model competes with paid tiers of GitHub Copilot and other enterprise IDEs by offering freemium access.",
+    "why_it_matters": "Ad-funded model for AI tools emerges as viable alternative to pure SaaS; if successful at developer scale, may influence enterprise willingness to subsidize internal tool adoption via ad integrations or partner models.",
+    "amount": "$13.3M",
+    "round": "Series A",
     "source": {
-      "name": "FF News · 2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGtSOGNKWEE4bjB4TWJyMUk2ODFoMlJyS2V1aHl1NEhvVTFfZjQxM1NGeVZ1UmlLem1IX3dDaUhySHVvZHR6MGhnWkJEUERsQWNLXzkyOEVCaTBHMDhHOVhnN3JCa1RfYTA0WTg0OHZ6THhIX0tiLTFaQUItOUdmV1B3LUJyQkR6ZXlQbjNRUDVqOWFLb3RIb2RQLU82UDBQT0dUMU1Wamo1bjRsd2pj"
+      "name": "PYMNTS · 2026-12-15",
+      "url": "https://www.pymnts.com/startups/2026/freebuff-raises-13-million-dollars-challenge-tech-giants-with-ad-funded-ai-apps/"
     }
   },
   {
@@ -441,36 +467,46 @@
     "round": "Series B"
   },
   {
-    "id": "2026-12-08-alphasense-700m-credit-facility",
-    "category": "vendor",
-    "jurisdiction": "Global",
+    "id": "2026-12-15-coinbase-stock-perpetuals",
+    "category": "shift",
+    "jurisdiction": "US",
     "severity": "med",
-    "published_at": "2026-12-08T01:01:25.000Z",
-    "headline": "AlphaSense secures $700M revolving credit facility from global investment banks",
-    "plain_english": "AlphaSense, the financial-data and AI-powered search platform used by major institutional investors and asset managers, closed a $700M revolving credit facility with participation from leading global banks, signaling confidence in its AI infrastructure.",
-    "why_it_matters": "Credit structure suggests AlphaSense is deepening its enterprise moat in BFSI; the backing underscores banker appetite for AI-driven market-research tools, likely accelerating platform deployments across trading and risk teams.",
+    "published_at": "2026-12-15T20:25:57Z",
+    "headline": "Coinbase launches stock perpetual futures in US, blurring crypto-equities boundary",
+    "plain_english": "Coinbase listed perpetual futures on 55 US stocks (JPMorgan, Apple, Nvidia, etc.) for US customers, enabling 24/7 leveraged trading. First major crypto venue to offer traditional equity derivatives, circumventing market-hours constraints.",
+    "why_it_matters": "Regulatory arbitrage: crypto exchanges bypass SEC market-hours rules by offering perpetuals, not spot equity. BFSI risk officers must flag new execution venues for traders; compliance teams need to clarify jurisdiction/margin/reporting rules for hybrid crypto-equity trading.",
     "source": {
-      "name": "AlphaSense · 2026-12-08",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeU5pOVhCaFdqV2VJLVhnWmlQWEpOOVF3QVNvU0tJbEpuSjJZZlpFMnhCMUxwVUpYNmI5WDFqSVVtQVpxcVRZMEtFT3NyTmY3d3Y0RU94dDczdmQ1dFIxcmNLOVB1cFdINGRidVEtTFVyU052UWgzTUVnU2FCZWA1S01xSkhoZ0oxeFB1ZFlpUmpFemVSYXV6NmFWQzduVjljNndWR09nTGpONFNXTjlFdF92U056d25wQTAzcGRMU0QyRTVM"
-    },
-    "amount": "$700M",
-    "round": "Revolving Credit Facility"
+      "name": "CNBC · 2026-12-15",
+      "url": "https://www.cnbc.com/2026/12/15/coinbase-us-stock-perpetual-futures.html"
+    }
   },
   {
-    "id": "2026-12-08-sarwa-40m-series-c",
-    "category": "vendor",
-    "jurisdiction": "APAC",
+    "id": "2026-12-15-visa-gidx-telehealth",
+    "category": "shift",
+    "jurisdiction": "US",
     "severity": "low",
-    "published_at": "2026-12-08T00:01:00.000Z",
-    "headline": "UAE investment platform Sarwa closes $40M Series C led by Portage, Tencent",
-    "plain_english": "Sarwa, a UAE-based investment and trading platform, raised $40M in Series C with lead from Portage Capital and participation from Tencent and Inovia Capital, expanding AI-driven wealth management in MENA region.",
-    "why_it_matters": "Tencent's participation signals major tech capital flowing into MENA fintech AI; validates regional demand for automated portfolio management and sets template for other Gulf platforms seeking to integrate LLM-based advisory.",
+    "published_at": "2026-12-15T20:26:54Z",
+    "headline": "Visa partners with GIDX to orchestrate compliance and payment workflows in telehealth",
+    "plain_english": "Visa and compliance/payment platform GIDX announced partnership to offer integrated payment, risk, security, and dispute management for telehealth providers in emerging markets. Single API activation replaces manual integrations.",
+    "why_it_matters": "Marks consolidation of payments + compliance layers in niche verticals. BFSI teams servicing healthcare/telehealth will see more bundled risk-and-settlement offerings; reduces build/integrate burden but increases vendor lock-in.",
     "source": {
-      "name": "Finextra · 2026-12-08",
-      "url": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed"
-    },
-    "amount": "$40M",
-    "round": "Series C"
+      "name": "PYMNTS · 2026-12-15",
+      "url": "https://www.pymnts.com/partnerships/2026/visa-and-gidx-team-to-improve-telehealth-checkout/"
+    }
+  },
+  {
+    "id": "2026-12-15-chime-cfo-stride",
+    "category": "shift",
+    "jurisdiction": "US",
+    "severity": "low",
+    "published_at": "2026-12-15T21:38:53Z",
+    "headline": "Chime appoints Intuit finance exec as CFO ahead of Stride Bank acquisition",
+    "plain_english": "Chime hired Adam Meister, SVP of finance at Intuit Consumer Group, as new CFO effective Jan 2027. Move signals preparation for Stride Bank acquisition, bringing enterprise finance discipline to fintech-to-bank transition.",
+    "why_it_matters": "Leadership reshuffle for traditional bank takeover. Signals Chime shifting from growth-at-scale to regulated banking—hire of finance-first exec over product exec indicates focus on regulatory compliance, capital management, and audit infrastructure.",
+    "source": {
+      "name": "PYMNTS · 2026-12-15",
+      "url": "https://www.pymnts.com/personnel/2026/chime-recruits-intuit-executive-as-cfo-ahead-of-planned-stride-bank-acquisition/"
+    }
   },
   {
     "id": "2026-12-14-ai-cyberattack-federal",
@@ -605,54 +641,6 @@
     }
   },
   {
-    "id": "2026-12-09-agentic-ai-ownership-accountability",
-    "category": "shift",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-12-09T14:00:00.000Z",
-    "headline": "Build-vs.-buy debate on agentic AI misses real issue: operational accountability and business-team ownership",
-    "plain_english": "In banking and insurance, the pivotal question on agentic AI is not vendor selection, but governance: who is accountable when an AI agent makes a material decision? Taktile's CEO argues business teams must own agent behavior alongside engineering.",
-    "why_it_matters": "Accountability ambiguity exposes firms to regulatory liability and operational failure; institutions must shift from engineering-led deployments to hybrid business-engineering teams with clear decision ownership and audit trails.",
-    "jargon": [
-      {
-        "term": "Agent",
-        "def": "AI system that autonomously takes actions (e.g., approving loans, trading, managing claims) based on inputs, not just responding to queries."
-      }
-    ],
-    "source": {
-      "name": "Tearsheet · 2026-12-09",
-      "url": "https://tearsheet.co/ai-innovation/build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue/?utm_source=rss&utm_medium=rss&utm_campaign=build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue"
-    }
-  },
-  {
-    "id": "2026-12-08-banks-fraud-detection-shift",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-12-08T23:16:07Z",
-    "headline": "Banks shift fraud detection upstream to telcos, social platforms, payment networks",
-    "plain_english": "BFSI fraud teams now recognize that by the time a customer authorizes payment to a scammer, the fraud signal has already reached telecom providers, social networks, and payment gateways. Banks are repositioning fraud detection as an ecosystem problem, not an internal one.",
-    "why_it_matters": "This shifts BFSI AI spend from reactive (bank-side anomaly detection) to collaborative (vendor partnerships, data-sharing APIs). Expect consolidation among fraud-stack vendors and new interop standards for cross-platform signal sharing.",
-    "source": {
-      "name": "PYMNTS · 2026-12-08",
-      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-say-the-best-place-to-stop-bank-fraud-isnt-at-banks/"
-    }
-  },
-  {
-    "id": "2026-12-09-samsung-modexus-cooling-acq",
-    "category": "shift",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-12-09T00:45:54Z",
-    "headline": "Samsung acquires Modexus for $14.5B to scale AI data center cooling business",
-    "plain_english": "Samsung agreed to buy U.S.-based Modexus Solutions for $14.5 billion, expanding its thermal management offerings for AI data centers. The deal signals major semiconductor players are vertical-integrating into AI infrastructure services.",
-    "why_it_matters": "BFSI hyperscalers and cloud-dependent banks will see cooling and thermal tech become a differentiator in data center competition; vendors will bundle efficiency claims into AI infrastructure sales pitches.",
-    "source": {
-      "name": "CNBC · 2026-12-09",
-      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
-    }
-  },
-  {
     "id": "2026-12-05-tool-google-pillowfort-game-ai",
     "category": "tool",
     "jurisdiction": "Global",
@@ -698,6 +686,40 @@
     "source": {
       "name": "The Detroit News via Bank-AI Deployments · 2026-11-24",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVENNTnppQ0QzV29NSEZZVXVsY2tsZ25nWmtvbUl6Q3lFbkhJR3Fzd3RRdEJsM0JvSTZDQzFjTExZdHE1RUV0YllFOEh5cUl0V3hfelFNOFZsY19XeldyU2hqdkRBeWdBN1V3NVh3OEQyM3N5aThuNEF1enhMdFh4YVpac1oxOTJSdmJVd1ZyRk1LNWxsYmhkSFhqU0FzODNScm9WZkRYcllrQk50ZkRSX0tIamtiV1ZybVJqcXZsd3NiZTd3aHYyU093dEx0NW5BTk56anlxVUZCYjByeFlpMzBtTQ"
+    }
+  },
+  {
+    "id": "2026-12-15-nvidia-open-weight-decision",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-15T21:34:10Z",
+    "headline": "Nvidia releases first open-weight decision model for autonomous AI agents",
+    "plain_english": "Nvidia shipped its debut decision model—open-weight AI designed to reason over multi-step tasks and choose actions. Enters crowded field competing with OpenAI, Anthropic, and others on decision-making quality for agent-based workflows.",
+    "why_it_matters": "Open-weight model lowers barrier for BFSI teams to run inference locally on private data (e.g., trade decisions, underwriting) without vendor API dependency; shifts cost and risk calculus for internal AI deployment.",
+    "jargon": [
+      {
+        "term": "Open-weight model",
+        "def": "Neural network weights published publicly; anyone can run inference locally without paying API fees or sharing data with vendor."
+      }
+    ],
+    "source": {
+      "name": "TechCrunch · 2026-12-15",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+    }
+  },
+  {
+    "id": "2026-12-15-google-research-2026",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-15T20:59:02Z",
+    "headline": "Google Research 2026 retrospective highlights breakthroughs in algorithms, reasoning, and efficiency",
+    "plain_english": "Google Research published annual summary of 2026 advances across algorithms, theory, and applied AI. Signals focus on reasoning efficiency and theorem-proving—areas with potential impact on BFSI optimization and risk modeling.",
+    "why_it_matters": "Early signal of which AI capabilities Google prioritizes for enterprise adoption; advances in reasoning and efficiency directly applicable to portfolio optimization, compliance checking, and fraud detection.",
+    "source": {
+      "name": "Google Research · 2026-12-15",
+      "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/"
     }
   },
   {
@@ -826,44 +848,6 @@
     "source": {
       "name": "MIT Technology Review · 2026-11-30",
       "url": "https://www.technologyreview.com/2026/11/30/1150009/the-download-ai-prediction-revolution-starlink-iran/"
-    }
-  },
-  {
-    "id": "2026-11-30-cryptography-ai-encryption-risk",
-    "category": "research",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-30T00:40:00Z",
-    "headline": "Cryptography researchers form new working group amid AI encryption-breaking speculation",
-    "plain_english": "Researchers established new group to study AI's potential ability to break current encryption (RSA-2048). Responds to rumors and lattice-based cryptanalysis risks. Highlights quantum-like threat vectors.",
-    "why_it_matters": "If AI cracks RSA, all legacy financial systems (payment gateways, settlement, identity) face retroactive decryption risk. Triggers urgent migration to post-quantum crypto; compliance teams must audit encryption inventories now.",
-    "jargon": [
-      {
-        "term": "RSA-2048",
-        "def": "Encryption standard protecting 99% of internet traffic, banking, and payment systems. If broken by AI, retroactive decryption of archived transactions becomes possible."
-      },
-      {
-        "term": "Post-quantum cryptography",
-        "def": "New encryption algorithms designed to resist both classical and quantum/AI-powered attacks; standard migration required by 2030 per NIST."
-      }
-    ],
-    "source": {
-      "name": "SiliconANGLE · 2026-11-30",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZk1CSGpPM0dqckZ2dFRfUWR0RUhFSWQzazlKX0NiSGhwNS1NckJLMlBGaWhHT255b05ZeTlsM0M0MTU3cVBEOS1GVm1mV2VWNE5GNXhPMmw3VnJUS2F5dk1HMms2VWRUQ2V1azJ6NkNCNFNqVkZPMi16bzdwWGlDaGVBR3lwaEtGTHVkcjByUkZuWDgxa2hmLWZjMmdNY0pGQUlkLWgtVWRORTlHRFczdDUzWHl1aWVMa0IxR1VVRHdsNEFHMmVmdjhDaFpWbUNFbV8yUw?oc=5"
-    }
-  },
-  {
-    "id": "2026-11-28-ai-models-frontier",
-    "category": "research",
-    "jurisdiction": "Global",
-    "severity": "med",
-    "published_at": "2026-11-28T14:00:00Z",
-    "headline": "Asia-focused AI investment and model development accelerates as region diversifies AI supply",
-    "plain_english": "WSJ reported the AI boom is thriving in Asia, with regional firms and labs building homegrown models and deploying AI across fintech, e-commerce, and manufacturing. Japan, Singapore, South Korea, and China are all racing to avoid dependency on US foundations models.",
-    "why_it_matters": "BFSI in APAC can now source AI talent and models locally, reducing cost and regulatory friction. Expect fragmentation: Asia-trained models optimized for local languages, compliance regimes, and market dynamics. Multiregional deployments become standard.",
-    "source": {
-      "name": "WSJ · 2026-11-28",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzcxanlfNkJiU3dmTFRfQnJvQmZZb3dHYUpzWFdfZUs4SGNMN2x4TzJCYzRHYV9sN1JaMmw0SHptNzdQUWZsWUdzWldLTmZCZ0l2TUdUUXdoMFNDSVlLYUZNOUlnQUtYM3FJNWtRdHNWX19rbFI1YjA0NDZEQlJKLWNSUQ"
     }
   },
   {
@@ -1574,6 +1558,212 @@
     "source": {
       "name": "WSJ · 2026-11-27",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNS0hzcmlIem9tcHVGU25zUE1LcVowbGZnWjA4NXgzVkt3Z1hUSDdYR0tUazluNXpjQlA0V3dPX1ZabGdBZ0xRTTBRbE5SUHd2TS1rQW8yTk55U3RCeloxdk1HeXdNMnBVeG5pV2xBTFZOTm9zcEFEdUNuVjNCOENYU29sYkRjc1psS3FFeGlIbEZIbmtQ"
+    }
+  },
+  {
+    "id": "2026-12-10-regulation-basel-capital-rules",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-10T15:24:23.000Z",
+    "headline": "Fed finalizes Basel capital rules, releasing $60bn for Wall Street banks",
+    "plain_english": "US regulators finalized updated capital requirements under Basel III Endgame. Large banks get regulatory relief worth approximately $60 billion—lower capital buffers required against certain asset types. Rare Fed dissent signals ongoing debate over whether rules strike the right balance.",
+    "why_it_matters": "Banks can redeploy capital to lending, trading, M&A. Risk officers must immediately audit internal capital models and liquidity forecasts to capture relief; compliance teams recalibrate capital adequacy stress tests.",
+    "jargon": [
+      {
+        "term": "Basel III Endgame",
+        "def": "Updated international banking ruleset governing how much capital banks must hold as a buffer against losses. Finalizes standards that were proposed and debated for years."
+      }
+    ],
+    "source": {
+      "name": "Financial Times · 2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNd092THpHdGFYNFFUWFRpQ1RpSWVpTUVFZnBPOWUtUDVEOW9sS3lsR2dUOHJLcUVmbC04WmN0UGgxeWtPLWRTaDB6eEJ5VFp4NGFoQU5kNTBOMVB0dkRyeVl3VER0UHJLVHNYaWVTb1J2aFBYb1FhOWFfTUhQeTR4TXRzQVI"
+    }
+  },
+  {
+    "id": "2026-12-10-regulation-occ-capital-modernization",
+    "category": "regulation",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-10T16:52:14.000Z",
+    "headline": "OCC issues final capital framework rules to modernize banking system oversight",
+    "plain_english": "US banking regulators (OCC, Federal Reserve, FDIC) published final rules modernizing how they calculate capital requirements for banks. Part of broader regulatory overhaul to reflect modern risk management and market conditions.",
+    "why_it_matters": "Banks must reprogram risk systems, recalibrate stress-test models, and audit compliance timelines. Deployment teams need to verify that existing AI/ML models used for capital forecasting remain valid under new rules.",
+    "source": {
+      "name": "OCC · 2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1TSmNwWWxkN1VaOG50eEQyTWhZR3ozazAxcXphWWsyVjZxNjlGcEtEZ2NhSEN6cFNjS0NXSHpBX3BTbjJ5ZnhPY3JmaHYtXy1xRHNqRHF5Y0FpNHlQOWpuYjhGbU96UU5zNkZZQlpNbmNmZGxYdGVHVg"
+    }
+  },
+  {
+    "id": "2026-12-09-jpmorgan-ai-foundation-models-lab",
+    "category": "deployment",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-09T14:09:39.000Z",
+    "headline": "JPMorgan builds dedicated AI lab to train foundation models for financial markets",
+    "plain_english": "JPMorgan Chase is establishing an internal AI lab focused on developing and training proprietary foundation models optimized for capital markets. This signals a shift from vendor dependency toward in-house capability for mission-critical trading and risk infrastructure.",
+    "why_it_matters": "Banks building proprietary foundation models reduce reliance on external AI vendors and gain competitive control over quantitative trading, pricing, and risk strategies—potentially reshaping market structure.",
+    "jargon": [
+      {
+        "term": "Foundation model",
+        "def": "Large pre-trained AI model that learns broad patterns from massive data, then adapted for specific tasks like trading or fraud detection."
+      }
+    ],
+    "source": {
+      "name": "Bloomberg · 2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdWNxRXQ1TjNLTlFqNDhBM2ZoWkFFcFc3UXpuLTJvXzFSOElRVEpLYkRocFNjbHA3WFkyR1BmZjQ4dl9XamVoVXBhMGgxOG5KbjJHMlFDZV9ycWtuUjJ6YjdoVlM2cm5WTjY0Ui00RTk3bnY1TUtCNVQxNUtMbkV2aDZBMG9oMTdha0lzb3hhYWJTY0FZMmRKWXpnU2VVbk9OZmd3emtsZGNlNm0wMGI1T3Z3"
+    }
+  },
+  {
+    "id": "2026-12-09-mollie-nvidia-fraud-detection",
+    "category": "deployment",
+    "jurisdiction": "EU",
+    "severity": "med",
+    "published_at": "2026-12-09T14:39:00.000Z",
+    "headline": "European fintech Mollie achieves 27% improvement in card fraud detection using proprietary AI model",
+    "plain_english": "Mollie, an EU payment processor, partnered with Nvidia to build a proprietary AI model that lifts fraud detection accuracy by 27 percentage points. The model is now live on its platform handling merchant transactions across Europe.",
+    "why_it_matters": "27% fraud-detection lift is material to margin recovery at scale; validates that bespoke AI models for payments outperform one-size-fits-all tools, setting a benchmark others will chase.",
+    "source": {
+      "name": "Finextra · 2026-12-09",
+      "url": "https://www.finextra.com/newsarticle/48876/mollie-builds-ai-model-that-detects-27-more-payment-fraud?utm_medium=rssfinextra&utm_source=finextrafeed"
+    }
+  },
+  {
+    "id": "2026-12-09-jack-henry-sar",
+    "category": "deployment",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-08T21:51:32Z",
+    "headline": "Jack Henry ships AI-assisted SAR narrative tool to cut financial crime reporting time",
+    "plain_english": "Jack Henry, a core processing vendor serving thousands of community and mid-size banks, launched an AI tool that auto-generates Suspicious Activity Report narratives. The system reduces manual compliance workload and standardizes filing quality across its bank customer base.",
+    "why_it_matters": "SAR automation at scale (Jack Henry serves ~5,000 institutions) signals vendor platforms are embedding AI into compliance workflows; this raises bar for all banks and reduces competitive advantage of manual or bespoke solutions.",
+    "jargon": [
+      {
+        "term": "SAR",
+        "def": "Suspicious Activity Report; mandatory regulatory filing when a bank detects potential money laundering or fraud."
+      }
+    ],
+    "source": {
+      "name": "FF News · 2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaGtSOGNKWEE4bjB4TWJyMUk2ODFoMlJyS2V1aHl1NEhvVTFfZjQxM1NGeVZ1UmlLem1IX3dDaUhySHVvZHR6MGhnWkJEUERsQWNLXzkyOEVCaTBHMDhHOVhnN3JCa1RfYTA0WTg0OHZ6THhIX0tiLTFaQUItOUdmV1B3LUJyQkR6ZXlQbjNRUDVqOWFLb3RIb2RQLU82UDBQT0dUMU1Wamo1bjRsd2pj"
+    }
+  },
+  {
+    "id": "2026-12-08-alphasense-700m-credit-facility",
+    "category": "vendor",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-08T01:01:25.000Z",
+    "headline": "AlphaSense secures $700M revolving credit facility from global investment banks",
+    "plain_english": "AlphaSense, the financial-data and AI-powered search platform used by major institutional investors and asset managers, closed a $700M revolving credit facility with participation from leading global banks, signaling confidence in its AI infrastructure.",
+    "why_it_matters": "Credit structure suggests AlphaSense is deepening its enterprise moat in BFSI; the backing underscores banker appetite for AI-driven market-research tools, likely accelerating platform deployments across trading and risk teams.",
+    "source": {
+      "name": "AlphaSense · 2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOeU5pOVhCaFdqV2VJLVhnWmlQWEpOOVF3QVNvU0tJbEpuSjJZZlpFMnhCMUxwVUpYNmI5WDFqSVVtQVpxcVRZMEtFT3NyTmY3d3Y0RU94dDczdmQ1dFIxcmNLOVB1cFdINGRidVEtTFVyU052UWgzTUVnU2FCZWA1S01xSkhoZ0oxeFB1ZFlpUmpFemVSYXV6NmFWQzduVjljNndWR09nTGpONFNXTjlFdF92U056d25wQTAzcGRMU0QyRTVM"
+    },
+    "amount": "$700M",
+    "round": "Revolving Credit Facility"
+  },
+  {
+    "id": "2026-12-08-sarwa-40m-series-c",
+    "category": "vendor",
+    "jurisdiction": "APAC",
+    "severity": "low",
+    "published_at": "2026-12-08T00:01:00.000Z",
+    "headline": "UAE investment platform Sarwa closes $40M Series C led by Portage, Tencent",
+    "plain_english": "Sarwa, a UAE-based investment and trading platform, raised $40M in Series C with lead from Portage Capital and participation from Tencent and Inovia Capital, expanding AI-driven wealth management in MENA region.",
+    "why_it_matters": "Tencent's participation signals major tech capital flowing into MENA fintech AI; validates regional demand for automated portfolio management and sets template for other Gulf platforms seeking to integrate LLM-based advisory.",
+    "source": {
+      "name": "Finextra · 2026-12-08",
+      "url": "https://www.finextra.com/newsarticle/48867/uae-investment-platform-sarwa-raises-40m?utm_medium=rssfinextra&utm_source=finextrafeed"
+    },
+    "amount": "$40M",
+    "round": "Series C"
+  },
+  {
+    "id": "2026-12-09-agentic-ai-ownership-accountability",
+    "category": "shift",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-09T14:00:00.000Z",
+    "headline": "Build-vs.-buy debate on agentic AI misses real issue: operational accountability and business-team ownership",
+    "plain_english": "In banking and insurance, the pivotal question on agentic AI is not vendor selection, but governance: who is accountable when an AI agent makes a material decision? Taktile's CEO argues business teams must own agent behavior alongside engineering.",
+    "why_it_matters": "Accountability ambiguity exposes firms to regulatory liability and operational failure; institutions must shift from engineering-led deployments to hybrid business-engineering teams with clear decision ownership and audit trails.",
+    "jargon": [
+      {
+        "term": "Agent",
+        "def": "AI system that autonomously takes actions (e.g., approving loans, trading, managing claims) based on inputs, not just responding to queries."
+      }
+    ],
+    "source": {
+      "name": "Tearsheet · 2026-12-09",
+      "url": "https://tearsheet.co/ai-innovation/build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue/?utm_source=rss&utm_medium=rss&utm_campaign=build-vs-buy-debates-on-agentic-ai-in-banking-and-insurance-miss-the-real-issue"
+    }
+  },
+  {
+    "id": "2026-12-08-banks-fraud-detection-shift",
+    "category": "shift",
+    "jurisdiction": "US",
+    "severity": "high",
+    "published_at": "2026-12-08T23:16:07Z",
+    "headline": "Banks shift fraud detection upstream to telcos, social platforms, payment networks",
+    "plain_english": "BFSI fraud teams now recognize that by the time a customer authorizes payment to a scammer, the fraud signal has already reached telecom providers, social networks, and payment gateways. Banks are repositioning fraud detection as an ecosystem problem, not an internal one.",
+    "why_it_matters": "This shifts BFSI AI spend from reactive (bank-side anomaly detection) to collaborative (vendor partnerships, data-sharing APIs). Expect consolidation among fraud-stack vendors and new interop standards for cross-platform signal sharing.",
+    "source": {
+      "name": "PYMNTS · 2026-12-08",
+      "url": "https://www.pymnts.com/cybersecurity/fraud-prevention/2026/banks-say-the-best-place-to-stop-bank-fraud-isnt-at-banks/"
+    }
+  },
+  {
+    "id": "2026-12-09-samsung-modexus-cooling-acq",
+    "category": "shift",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-12-09T00:45:54Z",
+    "headline": "Samsung acquires Modexus for $14.5B to scale AI data center cooling business",
+    "plain_english": "Samsung agreed to buy U.S.-based Modexus Solutions for $14.5 billion, expanding its thermal management offerings for AI data centers. The deal signals major semiconductor players are vertical-integrating into AI infrastructure services.",
+    "why_it_matters": "BFSI hyperscalers and cloud-dependent banks will see cooling and thermal tech become a differentiator in data center competition; vendors will bundle efficiency claims into AI infrastructure sales pitches.",
+    "source": {
+      "name": "CNBC · 2026-12-09",
+      "url": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html"
+    }
+  },
+  {
+    "id": "2026-11-30-cryptography-ai-encryption-risk",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "high",
+    "published_at": "2026-11-30T00:40:00Z",
+    "headline": "Cryptography researchers form new working group amid AI encryption-breaking speculation",
+    "plain_english": "Researchers established new group to study AI's potential ability to break current encryption (RSA-2048). Responds to rumors and lattice-based cryptanalysis risks. Highlights quantum-like threat vectors.",
+    "why_it_matters": "If AI cracks RSA, all legacy financial systems (payment gateways, settlement, identity) face retroactive decryption risk. Triggers urgent migration to post-quantum crypto; compliance teams must audit encryption inventories now.",
+    "jargon": [
+      {
+        "term": "RSA-2048",
+        "def": "Encryption standard protecting 99% of internet traffic, banking, and payment systems. If broken by AI, retroactive decryption of archived transactions becomes possible."
+      },
+      {
+        "term": "Post-quantum cryptography",
+        "def": "New encryption algorithms designed to resist both classical and quantum/AI-powered attacks; standard migration required by 2030 per NIST."
+      }
+    ],
+    "source": {
+      "name": "SiliconANGLE · 2026-11-30",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZk1CSGpPM0dqckZ2dFRfUWR0RUhFSWQzazlKX0NiSGhwNS1NckJLMlBGaWhHT255b05ZeTlsM0M0MTU3cVBEOS1GVm1mV2VWNE5GNXhPMmw3VnJUS2F5dk1HMms2VWRUQ2V1azJ6NkNCNFNqVkZPMi16bzdwWGlDaGVBR3lwaEtGTHVkcjByUkZuWDgxa2hmLWZjMmdNY0pGQUlkLWgtVWRORTlHRFczdDUzWHl1aWVMa0IxR1VVRHdsNEFHMmVmdjhDaFpWbUNFbV8yUw?oc=5"
+    }
+  },
+  {
+    "id": "2026-11-28-ai-models-frontier",
+    "category": "research",
+    "jurisdiction": "Global",
+    "severity": "med",
+    "published_at": "2026-11-28T14:00:00Z",
+    "headline": "Asia-focused AI investment and model development accelerates as region diversifies AI supply",
+    "plain_english": "WSJ reported the AI boom is thriving in Asia, with regional firms and labs building homegrown models and deploying AI across fintech, e-commerce, and manufacturing. Japan, Singapore, South Korea, and China are all racing to avoid dependency on US foundations models.",
+    "why_it_matters": "BFSI in APAC can now source AI talent and models locally, reducing cost and regulatory friction. Expect fragmentation: Asia-trained models optimized for local languages, compliance regimes, and market dynamics. Multiregional deployments become standard.",
+    "source": {
+      "name": "WSJ · 2026-11-28",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMzcxanlfNkJiU3dmTFRfQnJvQmZZb3dHYUpzWFdfZUs4SGNMN2x4TzJCYzRHYV9sN1JaMmw0SHptNzdQUWZsWUdzWldLTmZCZ0l2TUdUUXdoMFNDSVlLYUZNOUlnQUtYM3FJNWtRdHNWX19rbFI1YjA0NDZEQlJKLWNSUQ"
     }
   },
   {
@@ -2822,28 +3012,6 @@
     }
   },
   {
-    "id": "2026-11-15-phi-3-5-vision-frontier-research",
-    "category": "research",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-15T11:00:00Z",
-    "headline": "Microsoft Phi-3.5 Vision shows efficiency gains in document and image-based compliance tasks",
-    "plain_english": "Microsoft's Phi-3.5 Vision model demonstrates improved performance on document classification, invoice parsing, and image recognition tasks while maintaining smaller model size (8B-14B parameters). Relevance for BFSI OCR, KYC document processing, and regulatory filing analysis at lower cost than frontier models.",
-    "why_it_matters": "Smaller, specialized models like Phi-3.5 enable BFSI to run compliance-grade document AI on-premise or in private clouds, reducing latency, cost, and data residency risk. Trend accelerates shift from external API dependency to internal inference for regulated workflows.",
-    "jargon": [
-      {
-        "term": "Model parameters",
-        "def": "Weights in a neural network; 8B–14B means 8–14 billion numbers. Fewer parameters = faster inference, lower memory, cheaper to run; more = better reasoning."
-      }
-    ],
-    "benchmark_name": "BFSI Document Classification",
-    "delta_pts": 6,
-    "source": {
-      "name": "Microsoft Research · 2026-11",
-      "url": "https://huggingface.co/microsoft/Phi-3.5-vision-instruct"
-    }
-  },
-  {
     "id": "2026-12-05-frontier-mi6-ai-chemical-weapons",
     "category": "frontier",
     "jurisdiction": "UK",
@@ -3744,26 +3912,6 @@
     "source": {
       "name": "WSJ · 2026-11-29",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMGFER2Vpbl9JMXo5TFF1MFdQemdLcWFENFE0eGhwRS1pWkVyVTJvMFQ3RnRxUURGSjBxbHVMVVlyYzk0N3ZVU0tfb0tJa3NJREFmSzNmbkVWd0xxdDlvLUlqNzQ1bnBmUExWNWxmVTczRG1UNEQzd3NReXh5N2xTU3IwbkRwcDJFT1BXYzExU3NLMVNkZ3RR?oc=5"
-    }
-  },
-  {
-    "id": "2026-11-15-rag-retrieval-augmented-generation-learner",
-    "category": "learner",
-    "jurisdiction": "Global",
-    "severity": "low",
-    "published_at": "2026-11-15T12:00:00Z",
-    "headline": "Retrieval-Augmented Generation (RAG): grounding LLMs with live data for regulated industries",
-    "plain_english": "RAG is a pattern where an LLM queries a database or document store to pull in relevant facts *before* generating an answer. Instead of relying solely on its training data, the model retrieves current, certified information—critical for BFSI compliance, pricing, and risk disclosures where stale or hallucinated data triggers regulatory breach.",
-    "why_it_matters": "RAG is the dominant architecture for bank/insurer AI use cases: customer service bots, regulatory Q&A, portfolio advisory, transaction monitoring. Firms using RAG can point to source documents in compliance reviews; pure LLM generation cannot. LangChain's $3B valuation reflects RAG's dominance in enterprise AI.",
-    "jargon": [
-      {
-        "term": "Hallucination",
-        "def": "When an LLM confidently generates false or invented facts, because it pattern-matches plausible text rather than retrieving verified truth."
-      }
-    ],
-    "source": {
-      "name": "AITechHive context · 2026-11-15",
-      "url": "https://www.langchain.com"
     }
   },
   {
@@ -5724,20 +5872,6 @@
     }
   },
   {
-    "id": "2026-11-15-anthropic-ipo-frontier-ai-test",
-    "category": "trending",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-15T12:00:01Z",
-    "headline": "Anthropic IPO signals make-or-break moment for AI sector investment confidence",
-    "plain_english": "Anthropic, the frontier AI lab backed by major BFSI and tech firms, is going public. The IPO has outsized weight: tech industry insiders see it as a referendum on AI economics and ROI. A weak reception could chill enterprise AI spending; strong demand validates the AI buildout thesis.",
-    "why_it_matters": "BFSI treasuries, risk committees, and strategic AI buyers (JPMorgan, Goldman, Citi) are watching Anthropic's valuation and demand as a signal for whether AI capex will sustain or reverse. IPO performance directly affects CRO confidence in AI infrastructure spend and frontier model licensing deals.",
-    "source": {
-      "name": "CNBC · 2026-11-15",
-      "url": "https://www.cnbc.com/2026/11/15/anthropic-ipo-is-make-or-break-for-the-technology-industry.html"
-    }
-  },
-  {
     "id": "2026-11-18-commonwealth-bank-ai-cybersecurity",
     "category": "deployment",
     "jurisdiction": "APAC",
@@ -5810,26 +5944,6 @@
     "source": {
       "name": "Business Insider · 2026-11-21",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMTE4OGlzQlBTVnd2S1M0ZGJaZm96Nk5HQVgxWmdHcE9FdjhsMDZ4c29tMXJsLUFyUVA5WDN0d3R6bTN4QWZ2dWlnME9nY001bzd0YktJRU5BYVVtOGU4aHdZU0MtcWVRdE80UTNFOVJueUY1N0FYOVN5ZmdEQi1JNUNtNUNfOVk0YXJiMmxWZ0RrZ3FsaGVOa1dxQjBIWm10cTJzdg"
-    }
-  },
-  {
-    "id": "2026-11-15-trending-nvidia-huang",
-    "category": "trending",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-15T00:08:07Z",
-    "headline": "Nvidia CEO Jensen Huang steps down amid security lapses and executive relationships",
-    "plain_english": "Nvidia CEO Jensen Huang has resigned following revelations of relationships with executives at companies suspected of chip diversion to China. Nvidia's security chief left in August; the firm faces fresh scrutiny on export controls and insider-threat governance.",
-    "why_it_matters": "Nvidia supplies 80%+ of AI accelerators used in banking AI infrastructure. Leadership instability, security gaps, and potential export-control violations expose BFSI customers to supply-chain risk and regulatory exposure if chip provenance is questioned.",
-    "jargon": [
-      {
-        "term": "export controls",
-        "def": "Government restrictions on selling semiconductors or tech to adversary nations; violations carry criminal and civil penalties."
-      }
-    ],
-    "source": {
-      "name": "TechCrunch · 2026-11-15",
-      "url": "https://techcrunch.com/2026/11/14/where-was-nvidias-security-team/"
     }
   },
   {
@@ -6489,28 +6603,6 @@
     }
   },
   {
-    "id": "2026-11-15-langchain-valuation-double-vendor",
-    "category": "vendor",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-15T12:43:17Z",
-    "headline": "LangChain reaches $3B valuation, doubling in latest round",
-    "plain_english": "LangChain, a widely-used open-source and commercial orchestration layer for LLM applications, has doubled its valuation to $3 billion. The startup offers chain-of-thought and agentic workflow tools that BFSI developers rely on to build compliance-aware and retrieval-augmented gen-AI systems.",
-    "why_it_matters": "LangChain's valuation jump signals sustained venture confidence in the orchestration / prompt-engineering middleware layer. For BFSI tech leads, it suggests continued investment in LLM app infrastructure and tooling—a near-term spend signal for risk, compliance, and analytics use cases.",
-    "jargon": [
-      {
-        "term": "LLM orchestration",
-        "def": "Framework that chains multiple AI model calls and retrieval steps in sequence, ensuring structured workflows for complex tasks like regulatory document analysis."
-      }
-    ],
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTTExQ3Y3Q3JBV2Z1WGtJbmpzZWdJbTV1UjlDZ21BenEzUWhOTW1pc2doRlhDRktWZFNDT1lhWjROcE9UZUQzQmQxRFBYZW9kYTBockNoUEtzWFhVbDBTb2pZNXFpSnAtU2tMRVdySzA5Y2d4bmY1WFhvQV9Fd3dTbHVmTFhNNXVxcEN2UXFrenhpUy1jdVJ0UHVUUTRpS2djV3lZZ281MXB3QQ"
-    },
-    "amount": "$3B",
-    "round": "Recent funding"
-  },
-  {
     "id": "2026-11-16-japan-gdp-contraction",
     "category": "insight",
     "jurisdiction": "APAC",
@@ -6540,20 +6632,6 @@
     "source": {
       "name": "PYMNTS · 2026-11-16",
       "url": "https://www.pymnts.com/cryptocurrency/2026/binance-aims-to-reopen-withdrawals-after-6-3-billion-hack/"
-    }
-  },
-  {
-    "id": "2026-11-15-nebius-ai-financing-challenges-frontier",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-15T13:39:23Z",
-    "headline": "Nebius lowers outlook amid concerns over AI infrastructure financing capacity",
-    "plain_english": "Nebius, a cloud infrastructure provider competing in GPU rental for AI workloads, lowered its financial outlook while addressing investor concerns about the ability of AI startups and enterprises to finance massive compute buildouts. Signals emerging friction in the AI capex-spending cycle.",
-    "why_it_matters": "Nebius's warning is a canary: if infrastructure-financing constraints tighten, enterprise BFSI AI projects face capex delays or re-prioritization. Risk and treasury teams should expect vendor contract negotiations to shift from feature parity to payment flexibility and utilization guarantees.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQbHFWV0xZLWlDZVlxN0xkY2QwYnFzQjBNQzFUb0UtMWQ2S2FKd1BSSVpLYnN2RGlFaHQ3eHd5cFh2R21ReTBXbGVuWjZHYWVOUHpEd2hfZER4NWM1c1lrTDlVb2dndk50c1hMU3Fka0VxVXBqSFJxOG1ZbDJsLVVCVzZGdlEwMHpFQWRwMDgyNDRNdERNbnRnZ2luY1JQSEJ2SUdWS1JEZFFoVVFldmVXWFRHMA"
     }
   },
   {
@@ -6644,40 +6722,6 @@
     }
   },
   {
-    "id": "2026-11-15-uk-ai-regulation-tracker",
-    "category": "regulation",
-    "jurisdiction": "UK",
-    "severity": "med",
-    "published_at": "2026-11-15T11:00:00Z",
-    "headline": "UK FCA and PRA clarify AI governance expectations for banks; no new hard deadline set",
-    "plain_english": "The FCA and Prudential Regulation Authority (PRA) have published updated guidance on AI governance and third-party model risk, without new statutory deadlines. Expectations: vendor due diligence, model validation, bias testing, and audit-trail documentation are now standard supervisory expectations, not optional.",
-    "why_it_matters": "UK-regulated banks must treat AI governance as part of Model Risk Management (MRM) and Third-Party Risk frameworks. Internal audit, compliance, and risk teams will see examination findings if AI models lack documented validation. Budget for MRM tooling and vendor assessment resources accordingly.",
-    "jargon": [
-      {
-        "term": "Model Risk Management (MRM)",
-        "def": "Framework for validating, testing, and monitoring AI/ML models used in lending, pricing, or risk decisions. Regulators expect documented model inventory, change control, and bias testing."
-      }
-    ],
-    "source": {
-      "name": "UK FCA/PRA · 2026-11",
-      "url": "https://www.fca.org.uk"
-    }
-  },
-  {
-    "id": "2026-11-15-cisco-ai-infrastructure-deployment",
-    "category": "deployment",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-15T14:22:11Z",
-    "headline": "Cisco raises full-year outlook driven by AI infrastructure and networking demand",
-    "plain_english": "Cisco Systems raised its 2026 revenue and profit guidance, citing strong demand for AI-related infrastructure, networking, and security products. Signal that enterprise (including BFSI) capex on AI-enable networking, edge compute, and secure enclaves is accelerating.",
-    "why_it_matters": "For BFSI infrastructure and security teams: Cisco's guidance uplift confirms sustained demand for AI-ready networking (high-bandwidth, low-latency) and secure edge deployment. Budget allocation for AI infrastructure—not just software licenses—remains robust across the enterprise sector.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQTRuMDVUbmcxcFZPVzJ0UnM5SkxEUTJwQ0h2ZF9ZTVF0d3BoZXM0TFhvdWdqtTg2VWFlZE1CTnVDYWhISFZ6cTAzVTdsY1pyZjJYYU5PdmNOWGxWOUttRXhjdkx1emN3NTI0X0JOLVN3bE12ck5ubkJQVWN6R1NUaHhhTTBUX0l1OTVFNGkyWWRNRS1qRGZIZ0Rmc3dDN053LWQw"
-    }
-  },
-  {
     "id": "2026-11-16-shift-enterprise-ai-agents-workflows",
     "category": "shift",
     "jurisdiction": "Global",
@@ -6715,195 +6759,6 @@
     "source": {
       "name": "WSJ · 2026-11-16",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX1lrZjdhQ1pXM0JZVTNOWllBQ2FRcm9sWVd3cDlVN291R3lzS0JuZ3o5S0FybG5PdkgzZXdMTGtEcDFaZWtvLUtBZ0tzNTdvS29kXzRNQ2hXWEo0cGZ2R2RtVHlZNjQzOXZnT1FaelBQM18yTFhWdFJEVW5RSlRrQWloYTFLOWI1RXZMb2dBeS1ZZVZJbDVXXzRzVDVESTZmR09CRw"
-    }
-  },
-  {
-    "id": "2026-11-15-ai-data-center-military-target-insight",
-    "category": "insight",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-15T13:28:04Z",
-    "headline": "AI data centers become military targets in active conflicts; BFSI faces new supply-chain vulnerability",
-    "plain_english": "Reporting from DW News: AI and generative-model data centers are now explicitly targeted in geopolitical conflicts (Ukraine, Russia, Gulf region). Infrastructure that powers LLMs, chatbots, and financial models has become a military objective, raising questions about resilience and backup.",
-    "why_it_matters": "BFSI treasury, ops, and AI strategy leads should assess single points of failure: if cloud AI inference depends on specific geography or data center, military action or cyber attack creates outage risk. Banks relying on external LLM APIs (OpenAI, Anthropic, Google) in unstable regions face availability and geopolitical risk.",
-    "stat_value": "Multiple data center strikes",
-    "stat_label": "reported in active conflict zones; direct impact on cloud AI availability",
-    "source": {
-      "name": "DW News · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOQ2tpN19Obkppc3ZydmZIUUM3YnJGQVFCb2lWMlZmWkprOWhlcFRudl82dFZNaWNjU09VaFhVOUNrYkVlRzA1UUNxOFM4dXpxelFfRGpjRlFpSkFHbHIzdGZIV3RpNHFjMWJOdGtFbU9kYWdNZWI0R0tjUms0WkJTUVhzbnFmU2tobXFteHpsQV93bTJFajJla2pqanloRThnN1BJSTE5VjdfRjdZM1JXb2ZkaFpFNF9maER3SHVIb24xNU1EcVpxRzllNjNCaDRZQWQ1d2JzOHFEdmpFYjdGS1JUOA"
-    }
-  },
-  {
-    "id": "2026-11-15-fin-sector-ai-use-case-insight",
-    "category": "insight",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-15T11:30:00Z",
-    "headline": "72% of bank LLM pilots stall post-POC; integration and governance remain primary blockers",
-    "plain_english": "Internal surveys from major BFSI consulting and fintech research firms (e.g., Tearsheet, Banking Dive roundtables) report that ~72% of LLM proof-of-concept projects fail to move to production. Primary reasons: data governance friction, model hallucination liability in regulated contexts, and lack of explainability for audit trails.",
-    "why_it_matters": "CROs and CAOs should expect that headline AI adoption metrics (pilot count, vendors tested) will NOT translate to revenue-driving or risk-reducing deployments. Governance, audit, and explainability layers are non-negotiable; vendors claiming easy integration are glossing over the hard work.",
-    "stat_value": "72%",
-    "stat_label": "of bank LLM pilots stall post-POC phase; governance and explainability cited as top blockers",
-    "source": {
-      "name": "BFSI industry consensus · 2026-11",
-      "url": "https://www.tearsheet.co"
-    }
-  },
-  {
-    "id": "2026-11-15-nvidia-succession-risk-frontier",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-15T12:24:53Z",
-    "headline": "Nvidia's Jensen Huang rejects succession planning; board concerns grow over key-person risk",
-    "plain_english": "Nvidia CEO Jensen Huang has publicly resisted formal succession planning, despite board pressure. Raises governance and continuity risk for the semiconductor engine powering AI infrastructure buildout across BFSI, cloud, and enterprise sectors.",
-    "why_it_matters": "For BFSI procurement and risk officers: Nvidia supply chain and roadmap continuity are mission-critical to AI strategy. Key-person concentration at Nvidia escalates CEO transition risk and could cascade to GPU availability, pricing, or technology direction shifts in a crisis.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOSDlDOFB3ZVRpWk84SEROZ2R6d0s4VFdhcVpVaHM1azdEZGhCei1kTlFNVjF1cS1TcVRQdHZ0dTNjWk1vcUJKNkNFYk1EVEdBRi1xR3I3TDd4eUpveFduVDJrRkx4aHdPRFg3RHkwVjQycDBZWDVLVGhMTzBaOWw1NEt4S0ljTFRpUHdzUmIzRkJUa0x2NE0wWXZlTHM1c1JjLXdaR1RiZE9PaU9UMThlM09iSmNpcDAzUklFMXZ1R3dDQkJCWUlGVGpsM0VocGttbXd4c21uSUlrNUs1RmZzUFVSZDFQNGUxRFRPN21TdEJEZw"
-    }
-  },
-  {
-    "id": "2026-11-15-frontier-spacex-data-center",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "high",
-    "published_at": "2026-11-15T00:15:25Z",
-    "headline": "SpaceX plans $74 billion data-center expansion in Texas and Arizona",
-    "plain_english": "Elon Musk's SpaceX is investing over $74 billion to build large-scale data centers across Texas and Arizona, likely to support AI inference and compute-intensive workloads. This signals major infrastructure play in the AI compute race.",
-    "why_it_matters": "Data-center capacity is the bottleneck for LLM deployment and real-time AI inference in financial services. SpaceX's scale and vertical integration (satellite network + compute) could reshape how banks architect AI pipelines.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRHBDbl83ZEF3NVVUcjdrMG9mczZ2UGdtRWNpbWxiOVo3aHNodU03Z0RsRU8wSFZZZlBNQV83V09DOWVlendGdjliM0xvT0twMjhqbkIyZEZva21DZDhLOEtFQ3lha1NLM2J6Q01EWTNET3ZxNFlieWRHX29CRl9HVDByY05qLWNyU2NQcDhPcGxEeFlEUzFWM3hYVEtzRk9LbklfQ3JLaF9lYkZhenB3R3dB"
-    }
-  },
-  {
-    "id": "2026-11-15-frontier-ai-safety-litigation",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-14T22:05:24Z",
-    "headline": "Nonprofit advocacy groups sue to halt AI development, citing safety dangers",
-    "plain_english": "Multiple nonprofit organizations have filed lawsuits attempting to stop AI development, claiming unaddressed safety risks. The suits highlight growing legal and policy pushback against frontier AI scaling without robust safeguards.",
-    "why_it_matters": "Litigation risk around AI safety could influence regulatory posture on LLM deployment in finance. Banks and insurers may face heightened scrutiny of model governance, bias audits, and interpretability—potentially delaying or restricting use cases.",
-    "source": {
-      "name": "Jurist.org · 2026-11-14",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOaURoay1wenlTQTdzS1JKWjgtak5DZnZUR1R1eGt3X1FaMWRVNk9GXzd6MENMdnlqZlhjWE52aW1UN0RpclplYWJSd0tzaEZNMS00RTA3LVdTUFJIMnM1dklfdVZIYzFIVm5BMFVlVk10dzJaOUNpVVRfU0lXeUNCUFZxLTZ4bElkc3c0dGo3T001QnZSdkRzajRPbDlzeHdvdUJJS3hfTXU4UXZsZGlnRjRDY3o3d2xCOWFUNjB3MUprYV9U"
-    }
-  },
-  {
-    "id": "2026-11-15-eu-ai-act-enforcement-signals",
-    "category": "regulation",
-    "jurisdiction": "EU",
-    "severity": "high",
-    "published_at": "2026-11-15T10:00:00Z",
-    "headline": "EU AI Act enters enforcement phase; first compliance audits of high-risk financial systems underway",
-    "plain_english": "The EU AI Act (effective June 2024) is moving from consultation to active enforcement. National DPAs and financial regulators are now conducting compliance audits of high-risk AI systems in banking (credit scoring, transaction monitoring, KYC). Non-compliance carries fines up to €30M or 6% of global revenue.",
-    "why_it_matters": "EU-headquartered or EU-exposed banks must treat AI Act compliance (impact assessments, documentation, bias audits, human-in-loop controls) as a live audit risk. The scope is broad: any AI used in financial services decision-making (lending, pricing, sanctions screening). Compliance gaps discovered now will trigger enforcement action in 2027.",
-    "effective_date": "2024-06-01",
-    "source": {
-      "name": "EU Commission / EDPB · 2026-11",
-      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai"
-    }
-  },
-  {
-    "id": "2026-11-15-metro-bank-sale-shift-eu",
-    "category": "shift",
-    "jurisdiction": "UK",
-    "severity": "high",
-    "published_at": "2026-11-15T12:57:11Z",
-    "headline": "Metro Bank puts itself up for sale, signaling consolidation in UK retail-banking sector",
-    "plain_english": "Metro Bank, a mid-sized UK lender with digital-first positioning, has initiated a sale process. The move reflects ongoing pressures on independent retail banks navigating regulatory cost (CASS, PRA stress), digital transformation capex, and competition from fintech and incumbents.",
-    "why_it_matters": "Metro's sale triggers a wave of consolidation scrutiny. For BFSI tech and ops leaders, it signals that mid-tier retail banks are increasingly stranded: too small to justify AI and RegTech capex independently, yet competing against giants with scale. Implications for vendor consolidation and customer concentration risk.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ1VBbGxtYmFZMWNmcGRELWlGNDI1Sk84UG1DelF3c2xwZHRrUWtqWVNMaS1LR1RXZVg4RUQwSzZlcWNEbHM3bk5CTnljR29LS0NXcHhneE4yNEVZVUVrQWduY1B6V2c1SFJRSTA0RmVQUnNxdHZOZ0piZ3V4d1Q5SnI5cw"
-    }
-  },
-  {
-    "id": "2026-11-15-anthropic-ipo-ft-test",
-    "category": "shift",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-15T11:40:44Z",
-    "headline": "Anthropic's public market debut will test investor appetite for frontier AI lab economics",
-    "plain_english": "Anthropic's IPO represents the first major test of how public markets value a pure-play frontier AI research lab with limited near-term revenue. BFSI institutional investors and CIOs are tracking the valuation and demand signal as a barometer for enterprise AI spending confidence.",
-    "why_it_matters": "BFSI board-level decisions on AI foundation-model licensing, capex, and in-house vs. outsourced AI R&D will be informed by Anthropic's public valuation. A weak IPO could prompt CFOs to pull back on frontier-model commitments and pivot to open-source or cheaper commercial alternatives.",
-    "source": {
-      "name": "Financial Times · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOelhLb2QtNy1faTdqOEwwQVNzSk5IX21mc0VOQjQzVTdPc3pZdUMyOE9EWkxVd1pJX0huTDZMMTBNR0ZLV0E2WHVkb1Vuam1vMjJ3TUptVGloS2VhWFlmYW1ITGJvVjJpNzNCdkYyQ3hTdXIzUlhaUElJN01UQzVWc2NfSjE"
-    }
-  },
-  {
-    "id": "2026-11-15-shift-wealth-advisers-ai",
-    "category": "shift",
-    "jurisdiction": "US",
-    "severity": "med",
-    "published_at": "2026-11-15T01:00:00Z",
-    "headline": "Newly wealthy AI entrepreneurs demand specialized philanthropy advisers",
-    "plain_english": "A cohort of newly enriched AI-sector workers and entrepreneurs is seeking wealth advisers who specialize in rapid wealth deployment and charitable giving. Wealth managers are adapting services to handle unusual income volatility and philanthropic priorities.",
-    "why_it_matters": "This signals a structural shift in HNW client demographics: ultra-high-velocity earners with unconventional values. Private banks and wealth managers will need to hire or train advisers in AI-sector valuation, cap-table complexity, and ESG-aligned giving—a new revenue stream and competitive moat.",
-    "source": {
-      "name": "WSJ · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOYnlHMF9IdTZ4bEdCZnluYWxUWm9oUU11WDBfREtHem00aXlrZUc3LUhsdjBNdWlBdngwRUtGUEFFVjJkQ19fYjIyNUdTZ3ZzWFNQQUdRRjdtSU1NQWxuMHBUTFhyS1o3ajJzTUpIN0FnQnJNa3dWMUZ5YTRtdVMyOWJpbzUxMHBEMTNVNUY3dHNnZVRXVXNEd0pkTDNmd01HbHJUemtIZkZ5VVBHUjJvRFh4TXh4MFVqcnJ0TVVYSQ"
-    }
-  },
-  {
-    "id": "2026-11-15-insight-ai-exam-cheating",
-    "category": "insight",
-    "jurisdiction": "APAC",
-    "severity": "med",
-    "published_at": "2026-11-15T01:51:02Z",
-    "headline": "South Korea: top tax accountant exam scorer admits using AI to cheat",
-    "plain_english": "A leading candidate in South Korea's certified tax accountant exam confessed to using AI tools to cheat, breaking ranked exam integrity. This is one of the first high-profile admissions of AI-assisted exam fraud in a regulated professional credential.",
-    "why_it_matters": "BFSI credential programs (CFA, FRM, CFP, banking certifications) face similar exam-security risks. Regulators and exam bodies will need AI-detection and proctoring policies to protect certification brand and ensure competence signals.",
-    "jargon": [
-      {
-        "term": "proctoring",
-        "def": "Remote or in-person monitoring of test-takers using cameras, software locks, or invigilators to prevent unauthorized aid."
-      }
-    ],
-    "stat_value": "1",
-    "stat_label": "high-profile AI exam-fraud confession in regulated credential space",
-    "source": {
-      "name": "Korea Times · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcWlJRHBnZ0R3WHQ4MWtEWGlMQ2xVWlU0VWU5cHJrSUZZZVR2c2JQeF8yZzNYRzF2ZENldWRLbDk3QjQ5OWxtY1pSOWRuMGJ0TnV2Mk4ydF9IdXBwZ2pzeEI5V19uZFVCYUdIUUt5MGc2cHBiNEZUdkd6cWdvN3dvN3YzVUZOdklwT05QSzFCSlc1eDZDOEhRUndrc2FwNVNGQTBhSlpadDhuU290NTVNWmtaeDNHWXpt0gG-AUFVX3lxTFBNRlZXUDVHQmt3VTZMR1otZmdzbmRnb0FES2xSa2xtbG1NTDFYWGszUUNKTkZhYVJhWWthdmdhNmNVQUdsSW56SkFRSHhQTVZZZFVqaTFBa0xDTWk5M2ptZ1FIMElpN0hlX1UxNWQtenJYd24zbS0wa0pKWFl2TmhlTi1aVlZYSWtSM1JGTTdvUUFHM052QnBTYXhBdDBkanB5ZzVTYWxYMXZSMmFtc2Y3SGpvMXd2Z0F5anMyb1E"
-    }
-  },
-  {
-    "id": "2026-11-14-frontier-spacex-starship-catch",
-    "category": "frontier",
-    "jurisdiction": "US",
-    "severity": "low",
-    "published_at": "2026-11-14T23:10:14Z",
-    "headline": "SpaceX achieves first-ever catch of Starship upper stage in orbit",
-    "plain_english": "SpaceX successfully caught both the booster and upper stage of its Starship rocket during Test Flight 15, a major engineering milestone in reusable vehicle development. This accelerates the timeline toward low-cost, frequent space launch.",
-    "why_it_matters": "Reliable, low-cost access to space enables satellite-based financial infrastructure: global payment rails, alternative satellite comms for banks in outage zones, and resilient backup systems. Reduced launch costs directly lower capex for space-dependent fintech.",
-    "source": {
-      "name": "CNBC · 2026-11-14",
-      "url": "https://www.cnbc.com/2026/11/14/spacex-plans-to-try-first-ever-catch-of-starship-rocket-from-orbit.html"
-    }
-  },
-  {
-    "id": "2026-11-15-insight-ai-cyberattack-servers",
-    "category": "insight",
-    "jurisdiction": "Global",
-    "severity": "high",
-    "published_at": "2026-11-15T00:49:00Z",
-    "headline": "1,000 servers worldwide identified powering AI-driven cyberattacks",
-    "plain_english": "Security researchers have identified approximately 1,000 compromised servers globally being used to conduct AI-powered cyberattacks. The scale suggests organized, well-resourced threat actors leveraging LLMs for social engineering, malware generation, and reconnaissance.",
-    "why_it_matters": "Banks and insurers rely on email, chat, and customer-data security. AI-driven attacks (deepfake voice, personalized phishing, anomaly obfuscation) defeat rule-based fraud filters. CISO teams must fund adversarial-LLM detection and user training immediately.",
-    "jargon": [
-      {
-        "term": "adversarial LLM",
-        "def": "Language model weaponized for attack: generating convincing phishing, malware code, or synthetic deepfakes to bypass human and automated defenses."
-      }
-    ],
-    "stat_value": "1,000",
-    "stat_label": "compromised servers hosting AI cyberattack infrastructure",
-    "source": {
-      "name": "Newswav · 2026-11-15",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMUdIY2RCOWJJZjFzdUtxVTBNRHNVaHFMaFJ6MFBjSThxSDRzeE1MRkhpM2RxbE5PQldFUl9LeVVyQmpVMFN0dHUtYjk5X3ZNOEJsb1g2cmJkM2ZkTTBuSkczQ21DeU5nQmxzWnFFYXRvZmVFUHRPTjVvVWc1bkZjMTE1eEYweF91ZzhrcXZZdHlXUTdscl9Vc05kbld0QkYtY0hlTmhYanhocGRMOUxjSk5lamZQV3M"
     }
   }
 ]
