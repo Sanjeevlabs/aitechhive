@@ -48,12 +48,14 @@ jobs:
         run: node scripts/fetch-feeds.mjs
 
       - name: Enrich with LLM
-        # Soft-fail: a flaky LLM call should NOT fail the whole workflow
-        # (and email the maintainer). Existing cards.json keeps serving.
+        id: enrich
+        # Keep going so the remaining steps still run and the existing
+        # cards.json keeps serving; the final step fails the job if this did.
         continue-on-error: true
         run: node scripts/enrich.mjs
         env:
           LLM_PROVIDER: ${{ secrets.LLM_PROVIDER }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           BRAVE_API_KEY: ${{ secrets.BRAVE_API_KEY }}
@@ -86,3 +88,24 @@ jobs:
             git commit -m "chore: refresh $(date -u +%Y-%m-%dT%H:%MZ)"
             git push
           fi
+
+      # Make outages visible. Before this, a failed enrich step left the run
+      # green and the site silently served stale stories for days.
+      - name: Fail if no fresh content
+        if: always()
+        env:
+          ENRICH_OUTCOME: ${{ steps.enrich.outcome }}
+        run: |
+          if [ "$ENRICH_OUTCOME" = "failure" ]; then
+            echo "::error::All LLM providers failed. Check provider credit and model names in the enrich log."
+            exit 1
+          fi
+          node -e '
+            const e = require("./data/edition.json");
+            const ageH = (Date.now() - Date.parse(e.published_at)) / 36e5;
+            console.log(`Latest edition is ${ageH.toFixed(1)}h old.`);
+            if (!(ageH <= 36)) {
+              console.log(`::error::Latest edition is ${ageH.toFixed(1)}h old (limit 36h).`);
+              process.exit(1);
+            }
+          '
