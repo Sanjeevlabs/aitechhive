@@ -31,7 +31,9 @@ const PROVIDERS = {
   },
   groq: {
     label: "Groq",
-    defaultModel: "llama-3.3-70b-versatile",
+    // llama-3.3-70b-versatile was retired by Groq on 2026-08-16 (404s since).
+    // gpt-oss-120b is Groq's recommended production replacement.
+    defaultModel: "openai/gpt-oss-120b",
     baseURL: "https://api.groq.com/openai/v1",
     webSearch: false,
     rates: { in: 0.59, out: 0.79 },
@@ -42,6 +44,14 @@ const PROVIDERS = {
     baseURL: "https://api.deepseek.com/v1",
     webSearch: false,
     rates: { in: 0.27, out: 1.1 },
+  },
+  // Any OpenAI-compatible endpoint. Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL.
+  custom: {
+    label: "OpenAI-compatible endpoint",
+    defaultModel: "auto",
+    baseURL: process.env.LLM_BASE_URL,
+    webSearch: false,
+    rates: { in: 0, out: 0 },
   },
   openrouter: {
     label: "OpenRouter",
@@ -65,6 +75,7 @@ const PROVIDER_KEYS = {
   gemini:    process.env.GEMINI_API_KEY,
   deepseek:  process.env.DEEPSEEK_API_KEY,
   openrouter: process.env.OPENROUTER_API_KEY,
+  custom:    process.env.LLM_API_KEY,
 };
 const API_KEY = PROVIDER_KEYS[PROVIDER] || process.env.LLM_API_KEY;
 
@@ -75,7 +86,7 @@ function looksValidForProvider(model, provider) {
   if (!model) return false;
   const m = model.toLowerCase();
   if (provider === "anthropic") return m.includes("claude");
-  if (provider === "groq")      return m.includes("llama") || m.includes("mixtral") || m.includes("gemma");
+  if (provider === "groq")      return m.includes("gpt-oss") || m.includes("qwen") || m.includes("llama") || m.includes("kimi");
   if (provider === "openai")    return m.startsWith("gpt") || m.startsWith("o");
   if (provider === "gemini")    return m.includes("gemini");
   if (provider === "deepseek")  return m.includes("deepseek");
@@ -89,6 +100,9 @@ if (!PROVIDERS[PROVIDER]) {
 }
 if (!API_KEY) {
   throw new Error(`LLM_API_KEY missing for provider "${PROVIDER}"`);
+}
+if (PROVIDER === "custom" && !process.env.LLM_BASE_URL) {
+  throw new Error(`LLM_BASE_URL is required when LLM_PROVIDER=custom`);
 }
 
 export function getProviderInfo() {
@@ -274,7 +288,13 @@ export async function generateCards({ systemPrompt, items, doWebSearch = false }
 export async function generateCardsViaGroq({ systemPrompt, items, apiKey }) {
   if (!apiKey) throw new Error("GROQ_API_KEY missing — Groq fallback unavailable");
   const cfg = PROVIDERS.groq;
-  const model = process.env.GROQ_MODEL || cfg.defaultModel;
+  // Ignore a GROQ_MODEL secret that still names a retired model.
+  const RETIRED_GROQ_MODELS = new Set(["llama-3.3-70b-versatile"]);
+  const requested = process.env.GROQ_MODEL;
+  const model = requested && !RETIRED_GROQ_MODELS.has(requested) ? requested : cfg.defaultModel;
+  if (requested && requested !== model) {
+    console.warn(`[groq-fallback] GROQ_MODEL "${requested}" is retired; using ${model}. Update the repo secret.`);
+  }
   const client = new OpenAI({ apiKey, baseURL: cfg.baseURL, timeout: 240_000, maxRetries: 0 });
 
   const userContent = `Raw items (newest first):\n\n${JSON.stringify(items, null, 2)}\n\nReturn a JSON object with key "cards" containing the array.`;
@@ -286,13 +306,11 @@ export async function generateCardsViaGroq({ systemPrompt, items, apiKey }) {
       { role: "user", content: userContent },
     ],
     response_format: { type: "json_object" },
-    // Groq's 12K TPM ceiling counts max_tokens against the limit.
-    // Input runs ~7.6K (system prompt is longer than estimated +
-    // 25 trimmed items + JSON wrapper). 5000 was 603 tokens over
-    // at runtime (Requested 12603, Limit 12000 — PR #106 log).
-    // 4000 lands at ~11.6K total, comfortable headroom under TPM.
-    // recoverTruncatedCards handles the truncated JSON tail.
-    max_tokens: 4000,
+    // gpt-oss is a reasoning model: reasoning tokens count toward
+    // max_tokens and the 8K TPM free-tier ceiling, so keep effort low.
+    // enrich.mjs sends at most 10 items to stay under that ceiling.
+    max_tokens: 2500,
+    ...(model.includes("gpt-oss") ? { reasoning_effort: "low" } : {}),
   });
   const text = resp.choices?.[0]?.message?.content || "";
 
