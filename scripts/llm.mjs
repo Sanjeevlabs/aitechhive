@@ -45,8 +45,7 @@ const PROVIDERS = {
     webSearch: false,
     rates: { in: 0.27, out: 1.1 },
   },
-  // Any OpenAI-compatible endpoint, e.g. a self-hosted gateway such as
-  // OmniRoute. Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL.
+  // Any OpenAI-compatible endpoint. Set LLM_BASE_URL, LLM_API_KEY and LLM_MODEL.
   custom: {
     label: "OpenAI-compatible endpoint",
     defaultModel: "auto",
